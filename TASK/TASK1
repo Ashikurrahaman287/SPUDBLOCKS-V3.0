@@ -162,3 +162,5 @@ Explicitly confirm:
 
 "No files were created, modified, or deleted. No packages were installed. No Git, database, deployment, environment, or DNS changes were made."
 
+done
+

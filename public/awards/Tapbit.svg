@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 250 250">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-2, .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-7 {
+        fill: #e6e6e7;
+      }
+
+      .cls-8 {
+        letter-spacing: -.05em;
+      }
+
+      .cls-9 {
+        letter-spacing: 0em;
+      }
+
+      .cls-10 {
+        font-size: 25px;
+      }
+
+      .cls-10, .cls-3, .cls-11 {
+        font-family: Exo-Bold, Exo;
+        font-weight: 700;
+      }
+
+      .cls-10, .cls-11 {
+        fill: #231f20;
+      }
+
+      .cls-3 {
+        font-size: 13px;
+      }
+
+      .cls-11 {
+        font-size: 35px;
+      }
+
+      .cls-12 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-13 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-14 {
+        fill: #f3f3f3;
+      }
+
+      .cls-15 {
+        letter-spacing: -.02em;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="22.96" y1="137.45" x2="227.2" y2="137.45" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7750a1"/>
+      <stop offset=".52" stop-color="#525fab"/>
+      <stop offset="1" stop-color="#41abe1"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="125" y1="77.35" x2="125" y2="17.56" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="125" y1="77.35" x2="125" y2="17.56" xlink:href="#linear-gradient"/>
+    <image id="image" width="360" height="314" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAE6CAYAAAA7o8gpAAAACXBIWXMAABYlAAAWJQFJUiTwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAA4GSURBVHgB7d3tdRvHFQbgi5z8N0uAKzBVQaAKolQgqAJJFRiswHIFpipIUoGQCkxXILiCKBUgM8LSlkhRojBD4e7u85wzZ2lZRySWixez83F3EUzGfr8/K4fnpa2Gxue9K+2qtNeLxeIyIJlFMAklnJfl8Ka0ZXCMbWnPSlDvApIQ0BMgnLu5KgH9KCCJvwRTsAnh3MN5+bDbBCShBz1yQ+/5bdDLrvSivw9IQA96/JZBT8vhQw9OTkCP3zKASRLQAEkJaICkBDRAUgIaICkBDZCUgAZISkADJCWgAZIS0ABJCWiApAQ0QFICGiApAQ2QlIAGSEpAAyQloAGSEtAASQlogKQENEBSAhogKQENkJSABkhKQAMkJaABkhLQAEkJaICkBDRAUgIaICkBDZCUgAZISkADJCWgAZIS0ABJCWiApAQ0QFICGiApAQ2QlIAGSEpAAyQloAGSEtAASQlogKQENEBSAhogKQENkJSABkhKQAMkJaABkhLQAEkJaICkBDRAUgIaICkBDZCUgAZISkADJCWgAZIS0ABJCWiApAQ0QFICGiApAQ2QlIAGSEpAAyQloAGSEtAASQlogKQENEBSAhogKQENkJSABkhKQAMkJaABkhLQ43cVdLVYLHYBCQjokSthUgP6XdDLZUASAnoaLoJenEvSENATUHrRr0Kw9HBheINMFsFk7Pf7TTk8LW0ZfI1dac9KOG8DEhHQE1NC+qwcVqWdB/ex/VIwl3O6isP5PIvxqXMUV+4MgEmpwVza2/00/BiMjh40fEIJtNpj/jWmZVN60uYqRkRAwyeUgH4b0xzLf2ysfTys4oAbSjg/ielOtD4JRkNAw21TnmD9LhgNAQ3z8nswGgIaICkBDZCUgAZISkADJCWgAZIS0ABJCWiApAQ0QFICGiApAQ2QlIAGSEpAAyQloAGSEtAASQlogKQENEBSAhogKQENkJSABkhKQAMkJaABkhLQAEkJaICkBDRAUgIaICkBDZCUgAZISkADJCWgAZIS0ABJCWiApAQ0QFICGiApAQ2QlIAGSEpAAyQloAGSEtAASQlogKQENEBSAhogKQENkJSABkhKQAMkJaDhtvOABAQ03PZDTNdVMBoCGj6w3+9/LIdlTNNusVj8KxgNAQ2DEs7Py2ET0/UyGJVFwAMpgbeMcahjzjWcVzFNu9Keld7zNhgVAU1XJZRX5VCHCVYxDe9Kq8MCv8c4bUu7KuH8LoD5quO3+2l5VdpZAIxZCbL1flo2ASdmiIMuSqC9iekMa9QhgUcBJ2YVB832h2GAVUzHzwEJCGh6mNo4rc0cpCCg4TYrHkhBQAMkJaABkhLQAEkJaICkBDRAUgIaICkBDZCUgAZISkADJCWgAZIS0ABJCWiApAR0AOQkoAGSEtAASQlogKQENEBSAhogKQENkJSABkhKQAMkJaABkhLQAEkJaICkBDRAUgIaICkBDZCUgAZISkADJCWgAZIS0ABJCWiApAQ0QFICGiApAQ2QlIAGSEpAAyQloAGSEtAASQloengX0zK118NICWiaLRaLGmhXMQ274fXAyQloevk5puEiAKZmv99v9uP2KgCmqoTcurS3+3H5b2kvApJZBDyAEnjn5XAW+dUx510AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMFGLfRHTdrlYLJ7FAymnb10Ov0S7i/JzbiKR8tpW5fAmTutdabvh+FtpV7WVc3UVJ9Lxd94i3XmpOpyb78tr2N3nL5bvdVkOT2PC/hq0eh59/C34lLPSzoevV9d/WN6cu3LYlva6vKG3MT/Oywz8JThaeTPUN8h59LEaeqzcz7K0dWlvynl7O/TccF4mRUC3eRF9PQmOsSztF4F0yzL+PC/LYHQEdJvewxJPyxvpLDjWMg6B9ItA+siytBrSPwajIqCPNPTUltFXDed10Godh1v8XsNPU7EZPrx0AkZCQB/voWaP/x70sCzt1xJGk57lP8I6Dh9eQnoEBPQRhtvnVTyMldvzri6F9C31zuLUyye5BwF9nN6Tgzetg54urZC55byck5+C1AT0cR56GKLX2mr+9E93Jre8KOfEyqHEBPRXGnpiy3hYZ3p83dUx138GN5k0TExAf711fBuWRPVXb+s3wYdqOD/0kB1HEtBfYbhF/lYTTis9mwfx3Hm9xZBaUmpxfJ1VfFu1Z7MJerruMW7idOr3/18cZ1naD3FYibGMPt4PqandkU8N6N6V3lbR1svs/fPsop9vPexQJyM3MV4Xcfz5Pxta3a25ir5qL/pVCaR3cRr/vm/Fts8ZNkvVa3IZ7epk4TbG5TL6/8wtlfguS/tPZFYvmn2DSKr2MPansYoT6fCaV9FB+XdqD69eV2/3/Rw97rpvvMb3HVeT1H9r3+e8/Bod7BOdmyN//hbr6MwY9P2t4zRmvwyq9nRLuyxfPi7tX9HHJHZsDj3xel5a7wZsi09IQN/fqd7QT/cmtd6rYVTaP8qXr6Pd+VTO6xDSP0ejU/deuU1A38Nw69LyZn4Ux1NA6bY6PNH65JAPC95PwatgcgT0/bRMem6HxxBt43gKKH1gmNx7Ge0mE9DDOdkFkyKgv2DfXhjp+nb833G8OllnjPADw5KwbbRZxrTsgkkR0F+2iTbb4XgZbRM5aibc1vKhVy1jWprG1Hss/aMvAf1lLU9N+WO963AL2rJG0m6v21rHob+LiRgmPFvuslrPJQ9AQH/G/lDpaxnHu7zx3y0TOQoo3baLNlNaHdN6hyWgExLQn7eO49UlYR+t2R3GTVuGORRQ4pah99x6bfRYukhnAvoOw+Rgy+qJ7R1/3vJGUEDpY8toc6qt3t0M10PdnryM4+3U4chJQN9tFW3uCuLWnXBHb1GeoFl/WA1DXttoH964CFJSze5uLbeMd/ZI6p+XN9Yuju/x1DXZm6BqDaZdnMZ5w669+qG0jMPd3Sra7YZt9CQkoD9h3/7UlC8t/6q962M/AGpxnNmXhuwwBFX9HqeR6ckuj4O0DHF82jrafGm1xmW0sSb6sOywdYhj7isXXlr7nJuAvmGYdGnpmV196aIf/v82jjfrAkrD8sceY/FzDuiLch2q35GcgL6tvvlbwu++VcVadsHNtoDSEM4tRdWvXc209/i+jkl57ZsgPQF9W+szB7f3/HuX0WZWBZT2h6L9P8Vh/LbH3UPuJ188jN9Ke6znPB4mCT/QoTDSvR9lVLd+l++3bfh+qylPFg6/i+vty3W7feudzU1zCqnaazakMUIC+mObaPO1a5zr+tNVHG8VuZ8j92af8ylm25kNb7x/tmP5XbyzpG5cDHF8rKUw0jEXf52katnN9tzOwqPMcWPG+7H7/eH5hetgFAT0oENhpK/eIThUuGvZ+t1awWyOLme+hnwZh6D+xSOu8hPQf1pHm2ODtnXrtwJK97cL25qvreMwBOUDPjEBHV12pR1dbKZDhTsFlO7vwsaMjyxDSKcmoA9W0WYbbVqfyNxj08bUXZgg+6T64S6kkxLQB63DBK0Bu402nrbyea9tzPis65BeBqnMfpldh8JIdXjivEMPZNfwc5wpoHSnGs7ryKUWKNpFm2UcgnUVh+G5ZbS5riuteFIi1kG3Tw5eX9inVndAboMPXSTtOe86jIXvhmOdZH4xLJ2rd4LLOF6dz3hhQ0sesx7iGCbXWrd2Z/HEZOEf6l3NszkNawzj67X321oA6kfXUR5zH4N+EtMx2wJKN2xLezTHCcGhV946fOI6SmTuAT2V3vO1WRVQumEbh0JAj+e8lG7Y/PQs2sz5OkpltgHdoTBSRqth0nMuahjVFTTXwbwNrtfWb+N41tYnMece9CamaUrDNjfVQN7GEMqlfV/C6IVg/qSWeuPVlK+j0ZjzKo6WwkiZPS29n81wq3tqdVv1Lo73bmi7OBSjyvCaxmIXbWxcSWCWAT0sSVrGNF2vjW2t8dHDVu/2ZFo/zL4LTm6uQxxTmxy8yc5CWi2Dk5tdQE90cvAmkzz4/U/AHHvQc5n8UEBp3lbB6M0xoOdy+2+YY95a1zL/Lzi5WQV0h8JIY3I2szXRDDpNgrduGaeDua3iWEebbWn/iW+nLgVcxfFqL3obzMYwx/JTtBPQCcwmoIcLt3X1xsW3XDY29IBXcbz3k4XWD8/DcL3Uyoo9JggFdAJzGuJYRZvdt17T2+FxWArfzED9EC6t9prfRJ8hvCuPBsthTkMcrZNmrVtnj1W3Nbc88aVOFqnvm8vfS6C2TsLVD99laT9E/xUbrU8IopNZBPTwtJPWraunCrn6fVsCeuVpK+lk/sDchXmLNOYyxNG6Jnh7qlu+Yfx4G20UvuG+XhveyGMuAd1aGOl1nFbr8MpTOwu5h52H6+Yy+YDutCb01IWHLqN9slAvmi/5R5DKHHrQrUvrLk+9TG34/q29+KkXiKJNXUJqaV0ykw7oToWRTj28ca21F6+AEnfJ+vTz2Zt6D3odbb752ue7dFgTXSmgxE3CObGpB3Trbf2p1j7fpXV9qgJKfOilcM5tsgHdqTBStvWqrT+PAkpUuzg8aNcGpuSm3INeR5uTrX2+S6c10S2bXhi3ev3U50Q+snFpHCa5k7BTYaQsk4M31WGXVRzvXAGl2am/6zo8dmkTyrhMtQe9inYZHrr6KZfRvibaZOH0Xd9tvSzt+zrWLJzHZ6q1OFonw06+9vku9ecqPeDau295ja07K8ljNxzrGuZ6zf42fH3lLmn8/g+EBLYsvYtLTgAAAABJRU5ErkJggg=="/>
+  </defs>
+  <g>
+    <g>
+      <polygon class="cls-2" points="211.22 185.59 125 235.59 38.78 185.59 38.78 14.41 211.22 14.41 211.22 185.59"/>
+      <polygon class="cls-14" points="211.22 185.59 125 235.59 38.78 185.59 211.22 14.41 211.22 185.59"/>
+      <path class="cls-7" d="M207.22,18.41V183.28l-82.22,47.68-82.22-47.68V18.41H207.22m4-4H38.78V185.59l86.22,50,86.22-50V14.41h0Z"/>
+    </g>
+    <g>
+      <polygon class="cls-13" points="217.2 153.53 32.96 153.53 22.96 137.45 32.96 121.38 217.2 121.38 227.2 137.45 217.2 153.53"/>
+      <text class="cls-3" transform="translate(46.75 143.01)"><tspan x="0" y="0">BUSINESS DE</tspan><tspan class="cls-6" x="80.49" y="0">V</tspan><tspan x="89.07" y="0">E</tspan><tspan class="cls-5" x="96.84" y="0">L</tspan><tspan x="103.73" y="0">OP</tspan><tspan class="cls-15" x="120.89" y="0">M</tspan><tspan class="cls-9" x="132.1" y="0">ENT</tspan></text>
+    </g>
+    <text class="cls-10" transform="translate(83.9 109.62)"><tspan class="cls-8" x="0" y="0">T</tspan><tspan class="cls-4" x="13.43" y="0">APBIT</tspan></text>
+    <text class="cls-11" transform="translate(82.85 192.2)"><tspan x="0" y="0">2022</tspan></text>
+    <g>
+      <polygon class="cls-1" points="153.25 58.45 125 73 96.75 58.45 96.75 14.41 153.25 14.41 153.25 58.45"/>
+      <use transform="translate(106.15 21.62) scale(.1)" xlink:href="#image"/>
+    </g>
+  </g>
+  <g>
+    <g>
+      <polygon class="cls-2" points="211.22 185.59 125 235.59 38.78 185.59 38.78 14.41 211.22 14.41 211.22 185.59"/>
+      <polygon class="cls-14" points="211.22 185.59 125 235.59 38.78 185.59 211.22 14.41 211.22 185.59"/>
+      <path class="cls-7" d="M207.22,18.41V183.28l-82.22,47.68-82.22-47.68V18.41H207.22m4-4H38.78V185.59l86.22,50,86.22-50V14.41h0Z"/>
+    </g>
+    <g>
+      <polygon class="cls-13" points="217.2 153.53 32.96 153.53 22.96 137.45 32.96 121.38 217.2 121.38 227.2 137.45 217.2 153.53"/>
+      <text class="cls-3" transform="translate(46.75 143.01)"><tspan x="0" y="0">BUSINESS DE</tspan><tspan class="cls-6" x="80.49" y="0">V</tspan><tspan x="89.07" y="0">E</tspan><tspan class="cls-5" x="96.84" y="0">L</tspan><tspan x="103.73" y="0">OP</tspan><tspan class="cls-15" x="120.89" y="0">M</tspan><tspan class="cls-9" x="132.1" y="0">ENT</tspan></text>
+    </g>
+    <text class="cls-10" transform="translate(83.9 109.62)"><tspan class="cls-8" x="0" y="0">T</tspan><tspan class="cls-4" x="13.43" y="0">APBIT</tspan></text>
+    <text class="cls-11" transform="translate(82.85 192.2)"><tspan x="0" y="0">2022</tspan></text>
+    <g>
+      <polygon class="cls-12" points="153.25 58.45 125 73 96.75 58.45 96.75 14.41 153.25 14.41 153.25 58.45"/>
+      <use transform="translate(106.15 21.62) scale(.1)" xlink:href="#image"/>
+    </g>
+  </g>
+</svg>

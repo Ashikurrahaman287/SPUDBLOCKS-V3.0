@@ -116,3 +116,5 @@ Report:
 8. Type-check and lint results.
 9. Any unresolved issues.
 10. Confirmation that existing documentation and `TASK/` files were preserved.
+
+done
