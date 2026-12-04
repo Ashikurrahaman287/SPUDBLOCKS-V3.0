@@ -1,0 +1,160 @@
+# TASK 18 — Software Engineering Service Page
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer specializing in enterprise software websites.
+
+## Objective
+Design and implement the Spudblocks Software Engineering service page, presenting its software development capabilities, engineering principles, and business applications.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage, About page, AI & Automation page, routing structure, shared components, and design system.
+
+Reuse existing implementations. Do not duplicate components or styles.
+
+## 2. Page Structure
+
+### A. Service Hero
+
+**Eyebrow:** SOFTWARE ENGINEERING
+
+**Headline:** Software Built for What's Next.
+
+**Description:**
+We engineer reliable, scalable software products and digital platforms designed around real business needs.
+
+**Primary CTA:** Discuss Your Project
+
+Link to the approved Contact route.
+
+**Secondary CTA:** Explore Our Capabilities
+
+Link to the capabilities section or route.
+
+Create a distinctive visual representing software architecture, connected systems, modular components, or structured digital infrastructure.
+
+### B. Introduction
+
+Explain how thoughtful software engineering transforms business requirements into dependable digital products.
+
+Emphasize maintainability, usability, scalability, and engineering quality without making unsupported performance claims.
+
+### C. Software Engineering Capabilities
+
+Present the following capability categories:
+
+1. **Custom Software Development** — Purpose-built software designed around specific business requirements.
+2. **Web Application Development** — Modern, responsive web applications and digital platforms.
+3. **API & System Integration** — Connecting applications and services through reliable integrations.
+4. **SaaS Product Engineering** — Engineering software products with maintainability and future growth in mind.
+5. **Backend & Infrastructure Engineering** — Designing dependable application logic, data systems, and technical foundations.
+6. **Software Modernization** — Improving existing applications and adapting software to evolving requirements.
+
+Describe these as service capabilities, not evidence of completed client projects.
+
+### D. Engineering Principles
+
+Present these five principles:
+
+- **Purpose-Driven Design:** Start with the actual problem and business requirements.
+- **Maintainable Architecture:** Build software that can evolve without unnecessary complexity.
+- **Scalability:** Consider future growth and changing demands.
+- **Security by Design:** Include security considerations throughout engineering.
+- **Quality & Reliability:** Prioritize testing, consistency, and dependable behavior.
+
+### E. Our Development Approach
+
+Present a clear process:
+
+1. Discovery & Requirements
+2. Architecture & Planning
+3. Design & Engineering
+4. Testing & Quality Assurance
+5. Deployment Preparation & Continuous Improvement
+
+Do not imply that every project follows an identical process.
+
+### F. Related Capabilities
+
+Introduce links to:
+
+- AI & Automation.
+- Cybersecurity.
+
+Explain how software engineering provides the foundation for intelligent and secure digital solutions.
+
+### G. Final CTA
+
+**Headline:** Let's Engineer Your Next Product.
+
+**Description:** Have a software idea or a complex technical challenge? Let's discuss how to turn it into a reliable digital solution.
+
+**CTA:** Start a Conversation
+
+Link to the Contact route.
+
+## 3. Visual Direction
+
+Follow the approved Spudblocks identity:
+
+- Modern Enterprise foundation.
+- Selected futuristic technology elements.
+- Brand navy, blue, and purple.
+- Strong editorial typography.
+- Structured grids and clean layouts.
+- Abstract software architecture and connected-system visuals.
+- Restrained transitions and motion.
+
+Avoid generic coding stock photos, fake code editors, fabricated dashboards, excessive neon, and unnecessary decoration.
+
+## 4. Responsive & Accessibility Requirements
+
+- Support mobile, tablet, and desktop.
+- Prevent horizontal overflow.
+- Use semantic HTML.
+- Ensure accessible links and keyboard focus.
+- Maintain readable typography and sufficient contrast.
+- Respect `prefers-reduced-motion`.
+
+## 5. Technical Requirements
+
+- Reuse shared components and layout utilities.
+- Keep sections modular and maintainable.
+- Follow existing route conventions.
+- Optimize visual assets.
+- Avoid unnecessary dependencies.
+- Do not introduce backend functionality.
+
+## 6. Scope Restrictions
+
+Do NOT:
+
+- Redesign existing homepage or About sections.
+- Redesign the AI & Automation page.
+- Build the Cybersecurity page.
+- Add fake client projects, case studies, testimonials, or metrics.
+- Integrate Supabase, APIs, or authentication.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 7. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+

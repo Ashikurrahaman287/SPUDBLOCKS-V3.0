@@ -1,0 +1,164 @@
+# TASK 24 — Individual Article Detail Pages
+
+**Role:** Act as a Senior UI/UX Designer, Editorial Web Architect, and Senior Frontend Engineer.
+
+## Objective
+Build a reusable article detail page system for Spudblocks Insights, providing a polished reading experience for technology articles and engineering perspectives.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+
+Inspect the existing Insights listing page, routing structure, shared components, design tokens, and article data structure.
+
+Reuse existing implementations. Do not duplicate components or styles.
+
+## 2. Article Detail Page Structure
+
+Create a reusable article template containing:
+
+### A. Article Header
+- Article category.
+- Article title.
+- Short introduction or excerpt.
+- Author name and profile image, when verified.
+- Publication date, when verified.
+- Reading time, when available.
+- Cover image, when available.
+
+### B. Article Content
+Support well-structured editorial content, including:
+
+- Paragraphs.
+- Headings and subheadings.
+- Ordered and unordered lists.
+- Quotes.
+- Images with captions.
+- Code blocks.
+- Links.
+- Tables, when appropriate.
+
+Maintain excellent readability and a comfortable content width.
+
+### C. Reading Experience
+Implement:
+
+- Clear typography hierarchy.
+- Appropriate paragraph spacing.
+- Responsive images.
+- Accessible links.
+- Optional table of contents for sufficiently long articles.
+- Optional reading progress indicator if lightweight and useful.
+
+Avoid unnecessary visual distractions.
+
+### D. Article Footer
+Include:
+- Article category.
+- Author information, when verified.
+- Related articles, when available.
+- Back to Insights link.
+- Final Contact CTA.
+
+### E. Related Articles
+
+Display related published articles based on category or explicit editorial relationships.
+
+Do not show unpublished articles.
+
+If no related articles exist, omit this section rather than inventing content.
+
+## 3. Dynamic Routing & Data Structure
+
+Follow the approved architecture and existing routing conventions.
+
+Requirements:
+- Support unique article slugs.
+- Use a reusable article template.
+- Keep article content separate from presentation components.
+- Handle unknown slugs gracefully.
+- Prevent unpublished drafts from being publicly accessible.
+- Prepare the data structure for future CMS integration.
+- Support future article metadata and SEO fields.
+
+Do not introduce a database or CMS in this task.
+
+## 4. Content Integrity
+
+- Do not invent published articles.
+- Do not fabricate author names, biographies, or publication dates.
+- Do not expose draft content publicly.
+- Use internal development fixtures only when necessary for testing.
+- Preserve the honest empty state on the Insights listing page if no published articles exist.
+
+## 5. Visual Direction
+
+Follow the approved Spudblocks identity:
+
+- Modern Enterprise foundation.
+- Premium editorial reading experience.
+- Brand navy, blue, purple, and neutral surfaces.
+- Strong typography and generous whitespace.
+- Restrained visual accents.
+- Consistent header and footer styling.
+
+The article page should prioritize readability over decorative effects.
+
+## 6. Responsive & Accessibility Requirements
+
+- Support mobile, tablet, and desktop.
+- Ensure readable content widths.
+- Make images and code blocks responsive.
+- Use semantic article structure.
+- Maintain logical heading order.
+- Provide meaningful image alt text.
+- Ensure keyboard accessibility and visible focus states.
+- Respect `prefers-reduced-motion`.
+
+## 7. Technical Requirements
+
+- Reuse existing shared components.
+- Follow existing route conventions.
+- Keep the article template modular.
+- Optimize article images.
+- Avoid unnecessary dependencies.
+- Do not introduce backend functionality.
+
+## 8. Scope Restrictions
+
+Do NOT:
+
+- Redesign the Insights listing page unnecessarily.
+- Create fabricated published articles.
+- Implement a CMS or admin panel.
+- Integrate Supabase or APIs.
+- Implement newsletter functionality.
+- Redesign other corporate pages.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 9. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Verify:
+- Valid article routes work.
+- Unknown slugs show an appropriate not-found experience.
+- Unpublished content is not publicly accessible.
+- Responsive reading layouts work correctly.
+
+Fix issues introduced by this task.
+

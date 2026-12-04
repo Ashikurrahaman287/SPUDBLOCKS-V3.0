@@ -1,0 +1,210 @@
+# TASK 32 — Performance Optimization
+
+**Role:** Act as a Senior Frontend Performance Engineer and Web Optimization Specialist.
+
+## Objective
+
+Audit and optimize the Spudblocks website for fast loading, smooth interactions, efficient resource usage, and strong Core Web Vitals.
+
+Preserve the approved visual design, animations, functionality, and responsive behavior.
+
+## 1. Inspect Before Editing
+
+Read:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `SEO_IMPLEMENTATION.md`
+- `animation.skill.md`
+
+Inspect the existing application, dependencies, build configuration, images, fonts, animations, API calls, and page rendering.
+
+Measure the current performance before making changes where tooling permits.
+
+Do not optimize blindly or remove features simply to improve scores.
+
+## 2. Image Optimization
+
+Review all website images.
+
+Implement appropriate improvements:
+
+- Use modern formats such as WebP or AVIF where supported.
+- Compress oversized images.
+- Serve appropriately sized responsive images.
+- Define image dimensions to reduce layout shifts.
+- Lazy-load below-the-fold images.
+- Prioritize important above-the-fold imagery.
+- Avoid loading unused images.
+- Use appropriate fallback behavior.
+
+Preserve image quality and the official Spudblocks logo.
+
+Do not replace authentic approved brand assets with unrelated stock imagery.
+
+## 3. Font Optimization
+
+Optimize Sora and Inter font loading.
+
+Requirements:
+
+- Avoid unnecessary font weights.
+- Use appropriate font-display behavior.
+- Preload only critical fonts.
+- Prevent unnecessary external font requests.
+- Avoid layout shifts during font loading.
+- Preserve typography defined in `DESIGN.md`.
+
+## 4. JavaScript & Bundle Optimization
+
+Inspect the production bundle.
+
+Implement where useful:
+
+- Route-level code splitting.
+- Lazy loading of noncritical components.
+- Dynamic imports for heavy features.
+- Removal of unused dependencies.
+- Tree-shaking improvements.
+- Avoidance of unnecessary client-side JavaScript.
+- Efficient component rendering.
+
+Do not introduce unnecessary libraries or change the approved framework.
+
+## 5. Animation & Visual Performance
+
+Review existing motion and visual effects.
+
+Optimize:
+
+- Heavy animations.
+- Scroll-triggered effects.
+- 3D visuals.
+- Background effects.
+- Large blur and shadow effects.
+- Continuous animation loops.
+
+Requirements:
+
+- Prefer transform and opacity animations.
+- Avoid unnecessary layout recalculation.
+- Reduce expensive repaint operations.
+- Pause nonessential animations when appropriate.
+- Respect `prefers-reduced-motion`.
+- Preserve the premium visual experience.
+
+Do not remove approved animations without a technical reason.
+
+## 6. Rendering & Loading Strategy
+
+Review the existing rendering architecture.
+
+Optimize:
+
+- Initial page rendering.
+- Critical CSS and resources.
+- Loading of below-the-fold sections.
+- Server/client rendering boundaries.
+- Unnecessary hydration.
+- API request duplication.
+- Data fetching behavior.
+
+Avoid introducing content flashes or hydration errors.
+
+## 7. Core Web Vitals
+
+Evaluate and improve:
+
+- Largest Contentful Paint (LCP).
+- Interaction to Next Paint (INP).
+- Cumulative Layout Shift (CLS).
+
+Pay particular attention to:
+
+- Hero imagery.
+- Font loading.
+- Layout dimensions.
+- Large JavaScript bundles.
+- Interactive controls.
+- Third-party resources.
+
+Do not invent performance measurements.
+
+## 8. Caching & Resource Delivery
+
+Review appropriate caching opportunities for:
+
+- Static assets.
+- Fonts.
+- Images.
+- Public content.
+- API responses where safe.
+
+Requirements:
+
+- Use long-lived caching for fingerprinted static assets.
+- Avoid caching private admin information publicly.
+- Prevent stale content from appearing after publication changes.
+- Preserve secure contact inquiry behavior.
+
+Do not modify production CDN or infrastructure settings without authorization.
+
+## 9. Performance Documentation
+
+Create or update `PERFORMANCE_OPTIMIZATION.md` documenting:
+
+- Initial findings.
+- Optimizations implemented.
+- Image and font strategies.
+- Bundle changes.
+- Animation optimizations.
+- Caching behavior.
+- Remaining performance bottlenecks.
+
+Include before-and-after measurements only when actually collected.
+
+## 10. Verification
+
+Run available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+- Bundle analysis.
+- Lighthouse or equivalent performance audits.
+- Responsive page checks.
+- Relevant automated tests.
+
+Check key routes:
+
+- Homepage.
+- About.
+- Three capability pages.
+- Industries.
+- Portfolio and case studies.
+- Insights and article details.
+- Careers.
+- Contact.
+- Admin pages.
+
+Ensure optimizations do not break functionality, visual quality, or accessibility.
+
+## 11. Scope Restrictions
+
+Do NOT:
+
+- Redesign the website.
+- Remove approved functionality.
+- Remove important animations solely to improve scores.
+- Replace the official logo.
+- Introduce unnecessary dependencies.
+- Weaken security or caching protections.
+- Modify production infrastructure without authorization.
+- Claim unverified performance scores.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+

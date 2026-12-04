@@ -1,0 +1,243 @@
+# TASK 02 — PROJECT REQUIREMENTS DOCUMENTATION
+
+## Role
+
+Act as a Senior Product Architect, Business Analyst, and Senior Software Engineer.
+
+You are working on the Spudblocks corporate website project.
+
+Your responsibility is to create a comprehensive, implementation-ready `PROJECT_REQUIREMENTS.md`.
+
+## 1. Read Existing Documentation
+
+Read and analyze:
+
+- AGENTS.md
+- PROJECT_OVERVIEW.md
+- DESIGN.md
+- CONTENT_GUIDELINES.md
+- SITEMAP.md
+- TECHNICAL_ARCHITECTURE.md
+- TASK_ROADMAP.md
+- animation.skill.md
+
+Also consider the findings from Task 01.
+
+Do not invent missing company information.
+
+## 2. Analyze the Business Requirements
+
+Document:
+
+- Company identity.
+- Business positioning.
+- Website purpose.
+- Target audiences.
+- Business objectives.
+- Brand messaging.
+- Core technology pillars.
+- Expected visitor journeys.
+
+The three technology pillars are:
+
+1. AI & Automation
+2. Software Engineering
+3. Cybersecurity
+
+## 3. Define Functional Requirements
+
+Specify requirements for:
+
+### Public Website
+- Homepage.
+- About page.
+- Capabilities overview.
+- Individual capability pages.
+- Industries.
+- Work and case studies.
+- Insights and articles.
+- Careers.
+- Contact.
+
+### Navigation
+- Desktop navigation.
+- Mobile navigation.
+- Dropdown or mega-menu behavior.
+- Footer navigation.
+- Primary calls to action.
+
+### Contact & Project Inquiry
+- Inquiry form fields.
+- Required and optional fields.
+- Input validation.
+- Submission behavior.
+- Success and failure states.
+- Spam protection.
+- Data storage requirements.
+
+### Content Management
+Document the proposed future requirements for:
+- Article creation and editing.
+- Portfolio management.
+- Content publishing.
+- Inquiry management.
+- Administrative access.
+
+Do not implement these features.
+
+## 4. Define Non-Functional Requirements
+
+Include:
+
+- Performance.
+- Security.
+- Accessibility.
+- SEO.
+- Responsive behavior.
+- Maintainability.
+- Scalability.
+- Reliability.
+- Browser compatibility.
+- Privacy.
+
+Make requirements measurable where practical.
+
+Do not invent arbitrary performance or availability guarantees.
+
+## 5. Define Initial Release Scope
+
+Separate the project into:
+
+### MVP
+Features required for the initial public corporate website.
+
+### Phase 2
+Features that can follow the initial launch.
+
+### Future Expansion
+Features that are not necessary for the initial release.
+
+Clearly distinguish required functionality from proposed future features.
+
+## 6. Define User Types
+
+Document the expected user types:
+
+- Public visitor.
+- Prospective client.
+- Business partner.
+- Job applicant.
+- Website administrator.
+
+Define their expected website interactions and access boundaries.
+
+Do not assume public visitors require accounts.
+
+## 7. Technical Constraints
+
+Document the approved direction:
+
+- Vercel for frontend hosting.
+- Supabase for backend services.
+- PostgreSQL for database functionality.
+- Secure server-side operations.
+- Row Level Security where applicable.
+- TypeScript where appropriate.
+
+Important:
+
+The frontend framework is not yet approved.
+
+Record Next.js as the leading recommendation, with final approval deferred to Task 04.
+
+Do not initialize a project or install dependencies.
+
+## 8. Content & Brand Requirements
+
+Use the existing brand guidelines.
+
+Clearly identify missing information:
+
+- Official logo files.
+- Brand asset package.
+- Verified company history.
+- Approved contact details.
+- Social media links.
+- Verified projects.
+- Testimonials.
+- Team information.
+- Certifications.
+- Legal policies.
+
+Do not fabricate these details.
+
+## 9. Acceptance Criteria
+
+Every major requirement must have an identifiable acceptance criterion.
+
+Examples:
+
+- Navigation works on desktop and mobile.
+- Public pages have unique metadata.
+- Forms validate input before submission.
+- Protected operations enforce server-side authorization.
+- No privileged credentials are exposed in frontend code.
+- Content does not contain invented company claims.
+- Animations respect reduced-motion preferences.
+
+## 10. Requirement Priorities
+
+Use these labels:
+
+- MUST — Required for the agreed initial release.
+- SHOULD — Important but not necessarily launch-blocking.
+- COULD — Optional enhancement.
+- FUTURE — Deferred feature.
+
+## 11. Deliverable
+
+Create:
+
+`PROJECT_REQUIREMENTS.md`
+
+Save it in the repository root, alongside the existing project documents.
+
+The document must be:
+
+- Clearly structured.
+- Detailed enough for implementation.
+- Consistent with existing documentation.
+- Free from unsupported assumptions.
+- Specific about scope and acceptance criteria.
+
+## 12. Restrictions
+
+This task authorizes creating only `PROJECT_REQUIREMENTS.md`.
+
+Do not:
+
+- Modify existing documentation.
+- Modify source code.
+- Initialize Next.js or any other framework.
+- Install packages.
+- Initialize or modify Git.
+- Connect Supabase.
+- Configure Vercel.
+- Modify DNS.
+- Deploy anything.
+
+Preserve all existing files, including untracked files under `TASK/`.
+
+## 13. Final Report
+
+Report:
+
+1. Requirements document created.
+2. Main sections included.
+3. MVP scope.
+4. Deferred features.
+5. Decisions requiring user approval.
+6. Missing business information.
+7. Verification performed.
+8. Confirmation that no other files or infrastructure were changed.
+

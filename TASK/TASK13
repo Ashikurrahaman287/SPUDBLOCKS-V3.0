@@ -1,0 +1,127 @@
+# TASK 13 — Company Introduction & Core Capabilities
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer.
+
+## Objective
+
+Implement the homepage sections introducing Spudblocks and presenting its three core technology capabilities.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage, hero section, design system, responsive layout, and shared components.
+
+Reuse existing implementations. Do not rebuild or duplicate them.
+
+## 2. Company Introduction Section
+
+Create a premium company introduction section that communicates:
+
+**Spudblocks**
+
+We are a technology company focused on engineering intelligent software, AI-powered solutions, and secure digital infrastructure.
+
+Our mission is to help businesses transform complex challenges into practical, reliable technology solutions.
+
+Requirements:
+
+- Establish a clear visual relationship with the hero section.
+- Use strong editorial typography.
+- Present the company's purpose and positioning clearly.
+- Use restrained brand accents and visual details.
+- Avoid generic corporate stock imagery.
+
+## 3. Core Technology Capabilities
+
+Introduce the three official technology pillars:
+
+### AI & Automation
+
+We develop intelligent solutions and automation systems that help businesses streamline operations, improve workflows, and unlock new possibilities.
+
+### Software Engineering
+
+We engineer reliable, scalable software products and digital platforms designed around real business needs.
+
+### Cybersecurity
+
+We focus on building and strengthening secure digital environments through security-conscious engineering and technology practices.
+
+Each capability should have:
+
+- A distinctive heading.
+- Concise supporting description.
+- A relevant visual or abstract graphic.
+- A clear link to its future detail page.
+- Consistent card or layout treatment.
+- Accessible hover and focus states.
+
+Use the existing brand identity to create three related but visually distinguishable capability presentations.
+
+## 4. Visual Direction
+
+Follow the approved design:
+
+- Modern Enterprise foundation.
+- Selected futuristic technology elements.
+- Premium, clean composition.
+- Strong typography and whitespace.
+- Navy, blue, purple, and neutral surfaces.
+- Subtle visual depth and restrained motion.
+
+Avoid excessive neon, glassmorphism, generic AI imagery, and decorative clutter.
+
+## 5. Responsive Requirements
+
+Ensure both sections work properly across mobile, tablet, laptop, and desktop.
+
+- Stack capability cards appropriately on smaller screens.
+- Maintain consistent spacing.
+- Prevent horizontal overflow.
+- Keep descriptions readable.
+- Preserve visual hierarchy at every breakpoint.
+
+## 6. Technical Requirements
+
+- Use existing shared components.
+- Keep each section maintainable and reusable.
+- Use semantic HTML.
+- Ensure accessible links and keyboard interactions.
+- Follow existing naming and file organization conventions.
+- Optimize any added visual assets.
+- Respect `prefers-reduced-motion`.
+
+Do not add unnecessary dependencies.
+
+## 7. Scope Restrictions
+
+Do NOT:
+
+- Redesign the hero section.
+- Implement the industries or featured work sections.
+- Build detailed capability pages.
+- Implement backend functionality or Supabase.
+- Add invented client references, statistics, certifications, or case studies.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 8. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+

@@ -1,0 +1,304 @@
+# TASK 34 — Security Audit
+
+**Role:** Act as a Senior Application Security Engineer and Full-Stack Security Auditor.
+
+## Objective
+
+Conduct a comprehensive security audit of the Spudblocks website, including its frontend, backend, Supabase integration, authentication, admin CMS, contact inquiry system, database policies, and deployment configuration.
+
+Identify and fix security vulnerabilities without breaking existing functionality or modifying production infrastructure without authorization.
+
+## 1. Inspect Before Editing
+
+Read:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `SUPABASE_SETUP.md`
+- `DATABASE_SCHEMA.md`
+- `CONTACT_INQUIRY_SYSTEM.md`
+- `ADMIN_CMS_GUIDE.md`
+- `NOTIFICATION_LEAD_MANAGEMENT.md`
+- `SEO_IMPLEMENTATION.md`
+- `PERFORMANCE_OPTIMIZATION.md`
+- `ACCESSIBILITY_RESPONSIVE_QA.md`
+
+Inspect the entire application, including:
+
+- Frontend routes and components.
+- API endpoints.
+- Server-side functions.
+- Authentication and authorization.
+- Supabase clients.
+- Database migrations and RLS policies.
+- Storage permissions.
+- Environment variables.
+- Dependencies.
+- Admin functionality.
+- Contact inquiry handling.
+- Notification workflows.
+
+Perform a read-only security review first.
+
+## 2. Authentication & Authorization
+
+Audit administrator authentication and access controls.
+
+Verify:
+
+- Admin routes are protected server-side.
+- Every privileged operation checks administrator permissions.
+- Client-side role checks are never treated as security controls.
+- Sessions are handled securely.
+- Logout invalidates the appropriate session.
+- Unauthorized requests are rejected.
+- Public registration cannot create administrators.
+- Privilege escalation is prevented.
+
+Fix any vulnerabilities found.
+
+Do not invent administrator accounts or credentials.
+
+## 3. Supabase & Database Security
+
+Audit:
+
+- RLS enabled on application tables.
+- SELECT, INSERT, UPDATE, and DELETE policies.
+- Anonymous access restrictions.
+- Administrator access controls.
+- Public article visibility.
+- Draft and unpublished content protection.
+- Contact inquiry privacy.
+- Internal administrative notes.
+- Storage bucket permissions.
+- Server-only privileged access.
+
+Verify that:
+
+- Anonymous visitors cannot read private inquiries.
+- Public users cannot modify administrative records.
+- Draft content cannot be retrieved through public routes or APIs.
+- Unauthorized users cannot upload, replace, or delete protected media.
+- Service-role credentials never reach the browser.
+
+Fix policy weaknesses through reviewed migrations where necessary.
+
+Never disable RLS as a workaround.
+
+## 4. API & Input Security
+
+Audit all server-side endpoints.
+
+Check:
+
+- Server-side validation.
+- Input normalization.
+- Request size limits.
+- Unexpected request fields.
+- SQL injection risks.
+- Cross-site scripting (XSS).
+- Unsafe HTML rendering.
+- Path traversal.
+- Insecure direct object references.
+- Rate limiting.
+- Error information leakage.
+- HTTP method restrictions.
+
+Pay particular attention to:
+
+- Contact inquiry submissions.
+- Admin login.
+- Article creation and editing.
+- Publication and deletion.
+- Media uploads.
+- Inquiry status changes.
+- Notification processing.
+
+Fix verified vulnerabilities without unnecessarily changing existing behavior.
+
+## 5. Authentication & Session Protection
+
+Review:
+
+- Cookie security.
+- Secure and HttpOnly flags where appropriate.
+- SameSite configuration.
+- Session expiration.
+- CSRF protection where applicable.
+- Password or OTP handling if implemented.
+- Login rate limiting.
+- Session invalidation.
+- Authorization checks on server-side actions.
+
+Do not introduce authentication mechanisms that conflict with the approved architecture.
+
+## 6. Secrets & Environment Security
+
+Search the codebase for:
+
+- Hardcoded credentials.
+- Exposed API keys.
+- Supabase service-role keys.
+- Private tokens.
+- Database connection strings.
+- Sensitive configuration.
+- Secrets accidentally included in frontend bundles.
+
+Requirements:
+
+- Keep secrets server-side.
+- Ensure `.env` files are ignored by Git.
+- Keep `.env.example` limited to placeholders.
+- Avoid logging secrets.
+- Remove exposed secrets from source code if found.
+
+If an actual secret has already been exposed, document that it requires rotation. Do not claim it has been rotated unless authorized and verified.
+
+## 7. Dependency Security
+
+Audit dependencies using the package manager and existing security tools.
+
+Check:
+
+- Known vulnerabilities.
+- Outdated critical dependencies.
+- Unnecessary packages.
+- Suspicious or abandoned packages.
+- Lockfile consistency.
+
+Update vulnerable dependencies only when compatible with the existing architecture.
+
+Avoid unnecessary major-version upgrades.
+
+## 8. Security Headers & Browser Protection
+
+Inspect existing HTTP security headers.
+
+Where appropriate, configure:
+
+- Content-Security-Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Frame protection through CSP.
+- Permissions-Policy.
+
+Ensure headers do not break:
+
+- Website animations.
+- Fonts.
+- Images.
+- Supabase functionality.
+- Admin workflows.
+- API requests.
+
+Do not weaken security policies just to suppress browser errors.
+
+## 9. File Upload Security
+
+If media uploads are implemented, verify:
+
+- Allowed MIME types.
+- File extension validation.
+- File size restrictions.
+- Safe filenames.
+- Storage authorization.
+- Upload path restrictions.
+- Public versus private storage rules.
+- Protection against executable uploads.
+
+Do not trust browser-provided file metadata alone.
+
+## 10. Logging & Error Handling
+
+Ensure:
+
+- Sensitive information is not logged.
+- Private inquiry content is not unnecessarily exposed.
+- Stack traces are not returned to public users.
+- Authentication errors do not reveal sensitive account information.
+- Administrative operations have appropriate audit records where supported.
+
+Do not expose internal infrastructure details through public error responses.
+
+## 11. Security Testing
+
+Perform appropriate safe tests for:
+
+- Unauthorized admin access.
+- Privilege escalation.
+- Anonymous database access.
+- RLS policy bypass attempts.
+- Draft article exposure.
+- Inquiry data exposure.
+- Invalid API inputs.
+- Rate-limit bypass attempts.
+- XSS payload handling.
+- CSRF protections.
+- Unsafe file uploads.
+- Secret exposure in frontend bundles.
+- Dependency vulnerabilities.
+
+Do not perform destructive penetration tests against production.
+
+Use local or authorized test environments.
+
+## 12. Security Documentation
+
+Create `SECURITY_AUDIT.md` containing:
+
+- Audit scope.
+- Security architecture reviewed.
+- Findings and severity.
+- Vulnerabilities discovered.
+- Fixes implemented.
+- Migration changes.
+- Dependency updates.
+- Remaining risks.
+- Required secret rotations.
+- Recommended future security controls.
+
+Classify findings as:
+
+- Critical
+- High
+- Medium
+- Low
+- Informational
+
+Do not claim a system is completely secure.
+
+## 13. Verification
+
+Run available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+- Automated tests.
+- Dependency audits.
+- Database policy validation.
+- Security-focused tests.
+
+Verify that security fixes do not break public pages, admin functionality, contact submissions, or notifications.
+
+## 14. Scope Restrictions
+
+Do NOT:
+
+- Perform destructive production testing.
+- Reset the production database.
+- Disable security controls.
+- Expose credentials.
+- Rotate secrets without authorization.
+- Change production DNS or infrastructure.
+- Introduce unapproved third-party security services.
+- Perform unrelated redesigns.
+- Claim external penetration testing or certification without evidence.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+

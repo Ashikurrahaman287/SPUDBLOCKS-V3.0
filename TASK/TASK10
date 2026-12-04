@@ -1,0 +1,102 @@
+# TASK 10 — Responsive Layout Foundation
+
+**Role:** Act as a Senior Frontend Engineer and Responsive UI Architect.
+
+## Objective
+Build the responsive layout foundation for the Spudblocks website so all future pages share consistent page structure, spacing, and responsive behavior.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `ARCHITECTURE_DECISION.md`
+- `SITEMAP.md`
+- `animation.skill.md`
+
+Inspect the existing application, design tokens, and components created in Tasks 05–09.
+
+Reuse existing implementations. Do not rebuild or duplicate them.
+
+## 2. Establish Responsive Layout Rules
+
+Implement a consistent responsive system covering:
+
+- Mobile-first layout behavior.
+- Maximum content widths.
+- Horizontal page padding.
+- Responsive section spacing.
+- Grid and column behavior.
+- Consistent vertical rhythm.
+- Responsive typography behavior where needed.
+- Overflow prevention.
+- Responsive media containers.
+
+Use the breakpoints defined in the approved design system. If no exact breakpoint values exist, establish sensible values and document them.
+
+## 3. Build Reusable Layout Utilities
+
+Create or refine reusable layout primitives where needed:
+
+- PageContainer
+- PageLayout
+- ResponsiveGrid
+- Stack
+- Cluster
+- SplitLayout
+
+Use the existing Container and Section components where appropriate.
+
+Do not create components merely to wrap a single element without providing reusable value.
+
+## 4. Responsive Behavior
+
+Ensure the foundation works properly across:
+
+- Small mobile devices.
+- Large mobile devices.
+- Tablets.
+- Small laptops.
+- Desktop monitors.
+- Wide desktop screens.
+
+Check for horizontal scrolling, clipped content, inconsistent spacing, and broken grid behavior.
+
+## 5. Internal Verification
+
+If an internal design preview exists, extend it to demonstrate:
+
+- Container widths.
+- Responsive grids.
+- Split layouts.
+- Section spacing.
+- Mobile and desktop behavior.
+
+Do not introduce Storybook or another dependency unless already approved.
+
+## 6. Scope Restrictions
+
+Do NOT:
+
+- Build the homepage or corporate pages.
+- Implement navigation or footer.
+- Add page-specific content or sections.
+- Add complex animations.
+- Integrate Supabase, databases, APIs, or authentication.
+- Configure production deployment or DNS.
+- Modify or remove existing project documentation.
+- Modify or remove anything inside the `TASK/` directory.
+
+## 7. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task. Do not conceal unrelated existing errors.
+

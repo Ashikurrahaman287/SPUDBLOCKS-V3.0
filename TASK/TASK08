@@ -1,0 +1,158 @@
+# TASK 08 — VISUAL DESIGN FOUNDATION
+
+**Role:** Senior UI/UX Designer and Frontend Engineer  
+**Project:** Spudblocks Corporate Website  
+**Repository:** `E:\SPUDBLOCKS\SPUDBLOCKS-Website-V3\SPUDBLOCKS-V3.0`
+
+## Objective
+
+Establish the reusable visual foundation of the Spudblocks website before building individual pages.
+
+The design direction is:
+
+**Design A — Modern Enterprise as the foundation, with selected elements from Design B — Futuristic Technology.**
+
+The website must look premium, trustworthy, modern, and technically sophisticated without sacrificing clarity or usability.
+
+## 1. Inspect Existing Foundation
+
+Read:
+
+- `AGENTS.md`
+- `DESIGN.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing application, brand assets, design tokens, and typography configuration.
+
+Reuse the existing foundation. Do not recreate work already completed in Task 06 or Task 07.
+
+## 2. Establish Visual Language
+
+Implement the foundational visual rules for:
+
+- Page backgrounds and surface layers.
+- Content containers and maximum widths.
+- Section spacing.
+- Grid systems.
+- Border and divider treatments.
+- Card surfaces.
+- Corner radii.
+- Shadows and depth.
+- Brand gradient usage.
+- Visual hierarchy.
+- Responsive layout principles.
+
+Follow the approved colors and typography from `DESIGN.md`.
+
+## 3. Establish Component Visual Patterns
+
+Define reusable visual patterns for:
+
+- Primary and secondary buttons.
+- Text links.
+- Cards.
+- Section headings.
+- Eyebrows and labels.
+- Badges.
+- Form fields.
+- Content containers.
+- Image and media frames.
+
+These patterns should be visually consistent and ready for implementation as shared components in Task 09.
+
+Do not build the full component library yet.
+
+## 4. Enterprise + Futuristic Visual Direction
+
+Use:
+
+- Clean enterprise layouts.
+- Strong typography and whitespace.
+- Subtle gradients.
+- Refined borders and depth.
+- Technology-inspired visual details.
+- Carefully controlled glow effects.
+- Geometric and modular design motifs inspired by the brand.
+
+Avoid:
+
+- Excessive neon.
+- Generic AI-themed stock visuals.
+- Overloaded glassmorphism.
+- Excessive gradients.
+- Random floating elements.
+- Unnecessary 3D effects.
+- Visual effects that reduce readability.
+
+## 5. Responsive Visual Rules
+
+Define visual behavior for:
+
+- Large desktop.
+- Standard desktop.
+- Tablet.
+- Mobile.
+
+Ensure consistent content alignment, spacing, typography, and component proportions.
+
+## 6. Design Preview
+
+Create a temporary internal design-preview page or equivalent development-only visual reference, if supported by the approved architecture.
+
+It should demonstrate:
+
+- Color palette.
+- Typography hierarchy.
+- Buttons.
+- Cards.
+- Form controls.
+- Section headings.
+- Surface treatments.
+- Responsive behavior.
+
+Keep this preview isolated from the public website experience. Do not invent company content.
+
+## 7. Restrictions
+
+- Do not build the homepage.
+- Do not build About, Services, Contact, or other website pages.
+- Do not create the full shared component library.
+- Do not implement complex animations.
+- Do not introduce unapproved brand colors or fonts.
+- Do not recreate or alter the official logo.
+- Do not connect Supabase.
+- Do not configure production deployment.
+- Do not modify existing project documentation.
+- Preserve all files inside `TASK/`.
+
+## 8. Verification
+
+Verify:
+
+- Visual patterns use centralized design tokens.
+- Typography and colors are consistent.
+- Responsive layouts work.
+- Design preview works if implemented.
+- No unnecessary dependencies were added.
+- Application starts and production build succeeds.
+
+## Expected Result
+
+A consistent, reusable visual design foundation ready for shared component development.
+
+## Final Report
+
+Report:
+
+1. Visual foundation implemented.
+2. Layout and spacing rules.
+3. Component visual patterns established.
+4. Responsive design decisions.
+5. Design preview location, if created.
+6. Files created or modified.
+7. Build and verification results.
+8. Any unresolved issues.
+

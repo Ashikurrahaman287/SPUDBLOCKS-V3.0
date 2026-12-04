@@ -1,0 +1,127 @@
+# TASK 14 — Industries & Featured Work Sections
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer.
+
+## Objective
+Implement the homepage sections introducing the industries Spudblocks aims to serve and presenting its featured work / portfolio area.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage, Tasks 11–13, shared components, and responsive layout system.
+
+Reuse existing implementations. Do not rebuild or duplicate them.
+
+## 2. Industries Section
+
+Create an industry-focused section that communicates Spudblocks' ability to apply intelligent engineering across different business environments.
+
+Use relevant industry categories such as:
+
+- Financial Services
+- Healthcare
+- Education
+- E-commerce & Retail
+- Technology & SaaS
+- Enterprise & Professional Services
+
+For each category:
+
+- Provide a concise, meaningful description of relevant technology challenges or opportunities.
+- Connect the industry naturally to Spudblocks' three technology pillars.
+- Use a consistent visual treatment.
+- Use an appropriate icon or abstract visual where useful.
+
+These are target industry categories, not claims of existing clients or completed industry projects.
+
+Do not imply that Spudblocks has delivered projects for these industries unless verified information exists in the repository.
+
+## 3. Featured Work / Portfolio Section
+
+Create a premium featured-work section that introduces the future Spudblocks portfolio.
+
+Requirements:
+
+- Establish a clear section heading and supporting description.
+- Create a visually appealing project-card structure.
+- Include project title, category, short description, and optional technology labels only when real project data exists.
+- Link to the portfolio route if it exists in the approved sitemap.
+- Make the section easy to connect to a future CMS or portfolio data source.
+
+**Important:** Do not invent completed projects, clients, screenshots, project outcomes, testimonials, or metrics.
+
+If verified portfolio projects are unavailable, create an honest portfolio introduction with a clear placeholder state such as:
+
+"Selected work and engineering projects will be featured here."
+
+Do not publish fake case studies or fabricated project cards.
+
+## 4. Visual Direction
+
+Follow the approved Modern Enterprise + Futuristic Technology direction.
+
+Use:
+
+- Strong editorial typography.
+- Clean grids and consistent spacing.
+- Brand navy, blue, purple, and neutral surfaces.
+- Subtle geometric or technology-inspired details.
+- High-quality visual hierarchy.
+- Restrained hover interactions.
+
+Avoid generic stock images, fake product screenshots, excessive gradients, and decorative clutter.
+
+## 5. Responsive Requirements
+
+Ensure both sections work across mobile, tablet, laptop, and desktop.
+
+- Use responsive grids.
+- Stack cards appropriately.
+- Maintain readable descriptions.
+- Prevent horizontal overflow.
+- Preserve visual balance at all breakpoints.
+
+## 6. Technical Requirements
+
+- Reuse existing shared components.
+- Keep sections reusable and maintainable.
+- Use semantic HTML.
+- Ensure accessible links and keyboard focus.
+- Use data-driven structures where appropriate.
+- Optimize any added assets.
+- Respect `prefers-reduced-motion`.
+- Avoid unnecessary dependencies.
+
+## 7. Scope Restrictions
+
+Do NOT:
+
+- Redesign previously completed homepage sections.
+- Implement the engineering approach, insights, or final CTA sections.
+- Build individual industry pages or case study pages.
+- Add fake portfolio content.
+- Integrate Supabase, APIs, or backend functionality.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 8. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+

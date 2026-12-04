@@ -1,0 +1,123 @@
+# TASK 26 — Supabase Integration
+
+**Role:** Act as a Senior Full-Stack Engineer and Supabase Architect.
+
+## Objective
+Integrate Supabase into the existing Spudblocks application, establishing a secure and maintainable connection between the frontend and Supabase services in preparation for database, contact inquiry, and content management functionality.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `TASK_ROADMAP.md`
+
+Inspect the existing application, package configuration, environment handling, deployment assumptions, and current backend structure.
+
+Follow the approved architecture. Do not independently replace the existing framework or backend approach.
+
+## 2. Supabase Project Configuration
+
+Prepare the application for connection to the approved Spudblocks Supabase project.
+
+Requirements:
+
+- Use the official Supabase JavaScript client compatible with the approved architecture.
+- Configure the Supabase project URL and public client key through environment variables.
+- Create a centralized Supabase client module.
+- Keep environment-specific configuration separate from application code.
+- Provide an `.env.example` file containing placeholder values only.
+- Document the required environment variables.
+
+Never hardcode credentials or expose private keys.
+
+**Important:** Do not create a new Supabase project or modify existing production infrastructure without explicit authorization.
+
+If project credentials or access are unavailable, implement the integration structure and document the exact configuration still required.
+
+## 3. Environment Variable Security
+
+Establish clear separation between public and server-only environment variables.
+
+Requirements:
+
+- Public Supabase configuration may contain only the publishable/anonymous client key and project URL.
+- Secret keys and service-role credentials must remain server-side.
+- Never expose service-role credentials through frontend bundles.
+- Never commit `.env` or actual secrets.
+- Ensure environment validation produces clear, safe errors.
+- Do not print secrets in logs.
+
+Follow the environment variable naming conventions of the approved framework.
+
+## 4. Client and Server Architecture
+
+Where supported by the approved stack, establish separate modules for:
+
+- Browser-side Supabase client.
+- Server-side Supabase client.
+- Server-only administrative access, only if genuinely required.
+
+Do not create unnecessary clients or duplicate initialization logic.
+
+Ensure server-only credentials cannot accidentally be imported into browser code.
+
+## 5. Connection Verification
+
+Implement a safe way to verify the Supabase connection.
+
+Requirements:
+
+- Use a lightweight connection check.
+- Do not expose database records or sensitive information.
+- Do not create unnecessary public health endpoints.
+- Handle missing configuration and connection failures gracefully.
+- Avoid making the entire public website dependent on Supabase availability.
+
+## 6. Documentation
+
+Create or update `SUPABASE_SETUP.md` containing:
+
+- Required environment variables.
+- Supabase project connection instructions.
+- Local development configuration.
+- Vercel environment configuration guidance.
+- Public versus server-only credential rules.
+- Safe connection verification instructions.
+
+Do not include real secrets or credentials.
+
+## 7. Scope Restrictions
+
+Do NOT:
+
+- Create database tables or migrations (Task 27).
+- Implement RLS policies or database triggers.
+- Build contact form submission functionality (Task 28).
+- Build CMS or admin functionality.
+- Add authentication unless required by the approved architecture.
+- Modify existing production data.
+- Create a new Supabase project.
+- Deploy or change production environment variables.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+
+## 8. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Verify that:
+- The application works when Supabase configuration is available.
+- Missing configuration does not break unrelated public pages.
+- No private credentials appear in client-side bundles.
+- Environment examples contain placeholders only.
+
+Fix issues introduced by this task.

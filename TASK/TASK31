@@ -1,0 +1,229 @@
+# TASK 31 — SEO & Search Visibility
+
+**Role:** Act as a Senior Technical SEO Specialist and Frontend Engineer.
+
+## Objective
+
+Implement a comprehensive SEO foundation across the Spudblocks website to improve search engine discoverability, indexing, social sharing, and search result presentation.
+
+The implementation must follow the existing architecture and preserve the approved Spudblocks brand identity.
+
+## 1. Inspect Before Editing
+
+Read:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+
+Inspect all existing public routes, metadata, page content, article publishing logic, image handling, and rendering architecture.
+
+Do not duplicate existing SEO functionality.
+
+## 2. Global Metadata
+
+Implement consistent global metadata:
+
+- Website title.
+- Default meta description.
+- Canonical URL configuration.
+- Open Graph defaults.
+- Social sharing metadata.
+- Brand identity metadata.
+
+Use the official domain:
+
+`https://spudblocks.com`
+
+Ensure metadata is unique and appropriate for each public page.
+
+Do not expose admin routes, private records, or unpublished content through public metadata.
+
+## 3. Page-Level SEO
+
+Implement relevant metadata for:
+
+- Homepage.
+- About.
+- AI & Automation.
+- Software Engineering.
+- Cybersecurity.
+- Industries.
+- Portfolio.
+- Case Studies.
+- Insights.
+- Individual articles.
+- Careers.
+- Contact.
+
+Requirements:
+
+- Unique page titles.
+- Relevant meta descriptions.
+- Canonical URLs.
+- Appropriate Open Graph titles and descriptions.
+- Correct indexing directives.
+
+Use meaningful descriptions based on approved page content.
+
+Do not keyword-stuff or make unsupported business claims.
+
+## 4. Dynamic Article SEO
+
+Connect article metadata to the existing content management system.
+
+Requirements:
+
+- Use article title and approved SEO title.
+- Use article description or approved SEO description.
+- Generate canonical URLs from valid slugs.
+- Use article cover images when available.
+- Include publication and modification dates only when real.
+- Ensure only published articles are indexable.
+- Prevent draft and unpublished articles from appearing in search results.
+
+Handle missing article metadata gracefully.
+
+## 5. Structured Data
+
+Implement appropriate JSON-LD structured data where supported by actual website content.
+
+Consider:
+
+- Organization.
+- WebSite.
+- WebPage.
+- BreadcrumbList.
+- Article or BlogPosting.
+- Service, only where its properties can be supported.
+
+Requirements:
+
+- Use accurate business information only.
+- Do not invent office addresses, telephone numbers, social profiles, ratings, or founders.
+- Ensure structured data matches visible page content.
+- Avoid duplicate or conflicting schema.
+- Validate generated JSON-LD.
+
+## 6. Sitemap
+
+Create or improve the XML sitemap.
+
+Requirements:
+
+- Include valid public pages.
+- Include published articles.
+- Exclude admin routes.
+- Exclude drafts and unpublished content.
+- Exclude private or non-indexable routes.
+- Use canonical production URLs.
+- Update dynamically when content changes, where supported by the architecture.
+
+Do not include fabricated publication dates.
+
+## 7. Robots.txt
+
+Create or update `robots.txt`.
+
+Requirements:
+
+- Allow crawling of appropriate public content.
+- Disallow administrative routes where appropriate.
+- Reference the XML sitemap.
+- Avoid blocking important assets required for rendering.
+
+Remember: robots.txt is not an access-control mechanism. Private routes must remain protected by authentication and authorization.
+
+## 8. Social Sharing
+
+Improve social sharing previews.
+
+Requirements:
+
+- Open Graph metadata.
+- Appropriate social preview images.
+- Article-specific sharing images where available.
+- Sensible fallbacks using verified brand assets.
+- Correct image dimensions and metadata.
+
+Do not generate fake project or customer images and present them as real work.
+
+## 9. Technical SEO
+
+Inspect and improve:
+
+- Semantic HTML structure.
+- Heading hierarchy.
+- Internal linking.
+- Image alt text.
+- Descriptive URLs.
+- Redirect behavior where necessary.
+- Broken internal links.
+- Duplicate metadata.
+- Canonical URL consistency.
+- Indexing behavior.
+
+Preserve the existing visual design.
+
+## 10. Performance & Rendering Considerations
+
+Ensure search engines can discover public content through the approved rendering architecture.
+
+- Avoid unnecessary client-only metadata generation.
+- Ensure important page content is accessible to crawlers.
+- Prevent private content from entering static output.
+- Avoid generating duplicate pages for the same canonical URL.
+
+Do not introduce a framework migration.
+
+## 11. Documentation
+
+Create or update `SEO_IMPLEMENTATION.md` documenting:
+
+- Global and page-level metadata.
+- Canonical URL rules.
+- Structured data.
+- Sitemap behavior.
+- Robots.txt rules.
+- Article SEO integration.
+- Social sharing configuration.
+- Search engine verification steps.
+
+Do not claim that the website has been indexed or ranked unless verified.
+
+## 12. Verification
+
+Run available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+- Sitemap validation.
+- Robots.txt validation.
+- Structured data validation.
+- Metadata checks across public routes.
+- Internal link checks.
+
+Verify that unpublished content and administrative pages are not publicly indexed or exposed.
+
+Fix issues introduced by this task.
+
+## 13. Scope Restrictions
+
+Do NOT:
+
+- Redesign website pages.
+- Invent business information or credentials.
+- Add fake testimonials, ratings, or project claims.
+- Expose unpublished articles.
+- Configure paid SEO services.
+- Modify DNS or production deployment settings.
+- Claim guaranteed rankings or search engine indexing.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+

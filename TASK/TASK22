@@ -1,0 +1,150 @@
+# TASK 22 — Individual Case Study Pages
+
+**Role:** Act as a Senior UI/UX Designer, Frontend Architect, and Senior Frontend Engineer.
+
+## Objective
+Build a reusable individual case study page system for Spudblocks, allowing verified projects to be presented through detailed, professional project stories.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing Portfolio listing page, routing structure, shared components, design tokens, and project data structure.
+
+Reuse existing implementations. Do not duplicate components or styles.
+
+## 2. Case Study Page Structure
+
+Create a reusable case study template containing:
+
+### A. Project Hero
+- Project title.
+- Project category.
+- Short project summary.
+- Featured project image or visual.
+- Optional client name, only when verified and approved for publication.
+
+### B. Project Overview
+Explain:
+- What the project is.
+- The business context.
+- The problem or opportunity.
+- The intended purpose of the solution.
+
+### C. The Challenge
+Describe the actual problem the project aimed to address.
+
+### D. The Solution
+Explain the engineering approach and the solution delivered.
+
+### E. Engineering & Technology
+Present relevant information such as:
+- AI and automation components.
+- Software architecture.
+- Security considerations.
+- Verified technology stack.
+- Integrations.
+
+Only display information supported by actual project records.
+
+### F. Project Results
+Support verified outcomes with:
+- Measurable results, if documented.
+- Qualitative improvements, if supported.
+- Relevant project deliverables.
+
+Never invent statistics, performance improvements, revenue figures, or client feedback.
+
+### G. Related Projects
+Show links to other published case studies when available.
+
+### H. Final CTA
+**Headline:** Have a Similar Challenge?
+
+**CTA:** Discuss Your Project
+
+Link to the Contact route.
+
+## 3. Dynamic Routing & Data Structure
+
+Follow the approved architecture and routing conventions.
+
+Create a reusable case study template and a maintainable project data structure.
+
+Requirements:
+- Support unique project slugs.
+- Generate individual case study routes.
+- Handle unknown or unpublished slugs gracefully.
+- Keep unpublished projects inaccessible through public listing and navigation.
+- Prepare the structure for future CMS integration.
+- Avoid hardcoding project-specific content inside the template.
+
+Do not introduce a database or CMS in this task.
+
+## 4. Content Integrity
+
+Do not create fabricated case studies.
+
+If no verified projects exist:
+- Build the reusable template.
+- Use clearly identified internal development fixtures only if required for testing.
+- Do not expose fictional projects publicly.
+- Keep the public Portfolio page's honest empty state intact.
+
+## 5. Visual Direction
+
+Follow the approved Spudblocks identity:
+
+- Modern Enterprise foundation.
+- Selected futuristic technology elements.
+- Premium editorial layouts.
+- Strong typography and whitespace.
+- Brand navy, blue, purple, and neutral surfaces.
+- High-quality project media presentation.
+- Subtle, purposeful motion.
+
+Avoid fake project screenshots, fabricated client logos, and unsupported claims.
+
+## 6. Responsive & Accessibility Requirements
+
+- Support mobile, tablet, and desktop.
+- Make project media responsive.
+- Use semantic headings and content structure.
+- Ensure accessible links and keyboard focus.
+- Maintain readable typography and contrast.
+- Respect `prefers-reduced-motion`.
+
+## 7. Scope Restrictions
+
+Do NOT:
+
+- Add fictional public projects.
+- Redesign the Portfolio listing page unnecessarily.
+- Build the Insights section or article pages.
+- Implement a CMS or admin panel.
+- Integrate Supabase or backend APIs.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 8. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Verify that unknown and unpublished project slugs do not expose content.
+
+Fix issues introduced by this task.
+

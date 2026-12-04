@@ -1,0 +1,159 @@
+# TASK 17 — AI & Automation Service Page
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer specializing in technology websites.
+
+## Objective
+Design and implement the Spudblocks AI & Automation service page, clearly explaining its capabilities, business applications, and approach.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the homepage, About page, routing structure, shared components, and design system.
+
+Reuse existing components and visual patterns. Do not duplicate implementations.
+
+## 2. Page Structure
+
+### A. Service Hero
+
+**Eyebrow:** AI & AUTOMATION
+
+**Headline:** Turn Intelligence Into Action.
+
+**Description:**
+We engineer intelligent solutions and automation systems that help businesses streamline operations, improve workflows, and unlock new possibilities.
+
+**Primary CTA:** Discuss Your Project
+
+Link to the approved Contact route.
+
+**Secondary CTA:** Explore Our Capabilities
+
+Link to the capabilities section or route.
+
+Create a distinctive technology-inspired visual using abstract AI, connected systems, data flows, or modular geometric elements.
+
+### B. Introduction
+
+Explain how AI and automation can help organizations reduce repetitive work, improve operational efficiency, and make better use of their data and processes.
+
+Keep the explanation practical and business-focused.
+
+### C. AI & Automation Capabilities
+
+Present relevant capability categories:
+
+1. **AI-Powered Applications** — Intelligent application experiences designed around real business needs.
+2. **Workflow Automation** — Automation of repetitive processes and connected business workflows.
+3. **AI Integration** — Integrating AI capabilities into existing software and business systems.
+4. **Intelligent Data Solutions** — Using data-driven systems to support analysis and operational decisions.
+5. **Custom AI Solutions** — Purpose-built intelligent solutions for specific business challenges.
+
+Describe these as areas of capability, not proof of completed projects.
+
+### D. Business Applications
+
+Explain potential applications such as:
+
+- Operational workflow automation.
+- Customer support assistance.
+- Document and information processing.
+- Business process optimization.
+- Data analysis and reporting.
+- Intelligent internal tools.
+
+Do not claim that Spudblocks has already deployed these solutions for clients.
+
+### E. Our Engineering Approach
+
+Present a concise process:
+
+1. Understand the problem.
+2. Identify suitable AI opportunities.
+3. Design the solution.
+4. Engineer and integrate.
+5. Test, refine, and improve.
+
+### F. Related Capabilities
+
+Introduce links to:
+
+- Software Engineering.
+- Cybersecurity.
+
+Explain that intelligent solutions also require reliable software foundations and security-conscious engineering.
+
+### G. Final CTA
+
+**Headline:** Have an Idea Worth Automating?
+
+**Description:** Let's explore how intelligent engineering can help solve your business challenges.
+
+**CTA:** Start a Conversation
+
+Link to the Contact route.
+
+## 3. Visual Direction
+
+Follow the approved Spudblocks identity:
+
+- Modern Enterprise foundation.
+- Selected futuristic technology elements.
+- Brand navy, blue, and purple.
+- Strong editorial typography.
+- Clean layouts and meaningful whitespace.
+- Abstract data-flow and connected-system visuals.
+- Restrained animations.
+
+Avoid generic AI stock imagery, excessive neon, fake dashboards, fabricated metrics, and unsupported performance claims.
+
+## 4. Responsive & Accessibility Requirements
+
+- Support mobile, tablet, and desktop.
+- Prevent horizontal overflow.
+- Use semantic HTML.
+- Ensure accessible links and keyboard focus.
+- Maintain readable typography and contrast.
+- Respect `prefers-reduced-motion`.
+
+## 5. Technical Requirements
+
+- Reuse shared components and layout utilities.
+- Keep sections modular and maintainable.
+- Follow existing route conventions.
+- Optimize visual assets.
+- Avoid unnecessary dependencies.
+- Do not introduce backend functionality.
+
+## 6. Scope Restrictions
+
+Do NOT:
+
+- Redesign existing homepage or About sections.
+- Build Software Engineering or Cybersecurity pages.
+- Add fake client projects, case studies, or testimonials.
+- Integrate Supabase, APIs, or authentication.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 7. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+

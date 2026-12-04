@@ -1,0 +1,76 @@
+# TASK 09 — Shared UI Components
+
+**Role:** Act as a Senior Frontend Engineer and Design Systems Engineer.
+
+## Objective
+Build a reusable foundational UI component library for the Spudblocks website, following the approved project architecture and design system.
+
+## Instructions
+
+### 1. Inspect Before Editing
+Read and follow:
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing application, styling system, design tokens, and Task 08 design foundation. Reuse existing implementations where appropriate. Do not duplicate existing components or styles.
+
+### 2. Implement Shared Components
+
+Create reusable, well-structured components for:
+
+- **Button:** Primary, secondary, outline, and text variants; appropriate sizes; disabled and loading states.
+- **Container:** Consistent maximum width and horizontal spacing.
+- **Section:** Reusable section wrapper with spacing and background options.
+- **SectionHeading:** Consistent heading, optional description, and alignment.
+- **Card:** Reusable content surface with consistent borders, radius, and shadows.
+- **Badge:** Small status and category labels.
+- **TextLink:** Consistent link styling and interaction states.
+- **FormField:** Reusable field wrapper with label, helper text, and error message.
+- **Input, Textarea, Select:** Consistent form controls with focus, disabled, and validation states.
+
+Add other foundational components only when clearly necessary.
+
+### 3. Design Requirements
+- Follow `DESIGN.md` and the existing design tokens exactly.
+- Maintain the Modern Enterprise visual direction with restrained futuristic details.
+- Use consistent spacing, typography, radii, borders, and interaction states.
+- Ensure responsive behavior.
+- Avoid excessive gradients, neon effects, glassmorphism, and decorative complexity.
+- Do not introduce unnecessary dependencies.
+
+### 4. Accessibility
+- Use semantic HTML.
+- Support keyboard navigation.
+- Provide visible focus indicators.
+- Associate form labels with their controls.
+- Support accessible disabled, loading, and error states.
+- Use appropriate ARIA attributes only when necessary.
+
+### 5. Component Organization
+Organize components using the approved architecture. Keep components reusable, maintainable, and appropriately separated from page-specific code.
+
+If an internal design preview already exists from Task 08, extend it to demonstrate the new components. Otherwise, create a simple internal preview without adding an unnecessary dependency or exposing it as a public website page.
+
+### 6. Scope Restrictions
+Do NOT:
+- Build the homepage or any corporate page.
+- Build the main navigation or footer.
+- Implement page-specific sections or content.
+- Add complex animations.
+- Integrate Supabase, databases, APIs, or authentication.
+- Configure deployment, DNS, or production infrastructure.
+- Modify or remove existing project documentation.
+- Modify or remove anything inside the `TASK/` directory.
+
+### 7. Verification
+Run the available:
+- Production build
+- TypeScript checks
+- Lint checks
+
+Fix issues introduced by this task. Do not conceal existing unrelated errors.
+

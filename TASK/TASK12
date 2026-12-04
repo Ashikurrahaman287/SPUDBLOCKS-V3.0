@@ -1,0 +1,130 @@
+# TASK 12 — Homepage Hero Section
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer.
+
+## Objective
+Design and implement the complete Spudblocks homepage hero section. This is the primary visual introduction to the company and must communicate its identity, positioning, and technological capabilities immediately.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage structure, brand assets, design tokens, shared components, and responsive layout foundation.
+
+Reuse existing implementations. Do not rebuild them.
+
+## 2. Hero Content
+
+Use the following approved brand messaging:
+
+**Eyebrow:** INTELLIGENCE. ENGINEERING. SECURITY.
+
+**Main headline:**
+Engineering the Future.
+
+**Supporting description:**
+We engineer intelligent software, AI-powered solutions, and secure digital infrastructure that help businesses solve complex challenges and move forward with confidence.
+
+**Primary CTA:** Explore Our Capabilities
+
+Link to the capabilities section or approved capabilities route.
+
+**Secondary CTA:** Let's Talk
+
+Link to the contact page or contact section, depending on the existing sitemap.
+
+Do not invent additional company claims, statistics, clients, awards, or performance figures.
+
+## 3. Visual Direction
+
+Create a premium, distinctive hero using:
+
+- Modern Enterprise design as the foundation.
+- Selected futuristic technology elements.
+- Strong typography and carefully controlled spacing.
+- Brand navy background where appropriate.
+- Brand blue-to-purple gradient accents.
+- Subtle lighting and depth.
+- A sophisticated technology-inspired visual element.
+
+The visual should communicate intelligent engineering, software innovation, and security.
+
+Avoid generic AI stock imagery, excessive neon, excessive glassmorphism, and overcrowded layouts.
+
+## 4. Hero Visual / Animation
+
+Create a unique visual composition inspired by the Spudblocks brand identity.
+
+Possible elements:
+
+- Abstract geometric structures.
+- Modular blocks and connected nodes.
+- Subtle data-flow lines.
+- Layered geometric shapes.
+- Restrained 3D depth.
+- Carefully controlled ambient movement.
+
+Preserve the official logo geometry and gradient. Never distort or recreate the logo.
+
+Follow `animation.skill.md` for motion principles.
+
+Animations must be lightweight, smooth, and respectful of `prefers-reduced-motion`.
+
+Do not add heavy 3D dependencies unless already approved in the architecture.
+
+## 5. Responsive Implementation
+
+Ensure the hero works across mobile, tablet, laptop, and wide desktop screens.
+
+On mobile:
+
+- Maintain readable headline sizing.
+- Stack CTA buttons appropriately.
+- Prevent horizontal overflow.
+- Keep the visual composition attractive without overwhelming the text.
+- Avoid unnecessary animation or rendering costs.
+
+## 6. Technical Requirements
+
+- Use existing shared components.
+- Keep the hero isolated in a maintainable component.
+- Use semantic HTML.
+- Ensure accessible CTA labels and keyboard focus.
+- Optimize visual assets.
+- Avoid unnecessary dependencies.
+- Do not duplicate design tokens or styles.
+
+## 7. Scope Restrictions
+
+Do NOT:
+
+- Redesign the other homepage sections.
+- Build navigation or footer.
+- Implement About or service detail pages.
+- Add backend functionality or Supabase.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 8. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+
+## Completion
+
+The homepage hero must be fully implemented, responsive, accessible, and consistent with the approved Spudblocks identity.
+

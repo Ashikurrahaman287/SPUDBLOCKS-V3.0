@@ -1,0 +1,174 @@
+# TASK 23 — Insights Listing Page
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer specializing in editorial and technology publishing websites.
+
+## Objective
+Design and implement the Spudblocks Insights listing page, creating a professional editorial experience for publishing technology articles, engineering perspectives, and company insights.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage, corporate pages, Portfolio page, case study system, routing structure, shared components, and design tokens.
+
+Reuse existing implementations. Do not duplicate components or styles.
+
+## 2. Page Structure
+
+### A. Insights Hero
+
+**Eyebrow:** SPUDBLOCKS INSIGHTS
+
+**Headline:** Ideas. Insights. Engineering.
+
+**Description:**
+Perspectives, ideas, and practical thinking on artificial intelligence, software engineering, cybersecurity, and the technologies shaping tomorrow.
+
+Create a premium editorial-style hero consistent with the Spudblocks identity.
+
+### B. Featured Article Area
+
+Create a reusable featured article presentation supporting:
+
+- Article title.
+- Short excerpt.
+- Category.
+- Cover image.
+- Author.
+- Publication date.
+- Reading time.
+
+Display these fields only when verified article data exists.
+
+Do not fabricate published articles, authors, dates, or reading times.
+
+If no published articles exist, show a polished empty state introducing the upcoming Insights publication.
+
+### C. Article Categories
+
+Prepare category filters for:
+
+- All Articles
+- AI & Automation
+- Software Engineering
+- Cybersecurity
+- Technology & Innovation
+
+Requirements:
+- Filters must work with available article data.
+- Show the active category clearly.
+- Support keyboard interaction.
+- Use accessible controls.
+- Avoid unnecessary dependencies.
+
+### D. Article Listing Grid
+
+Create a reusable article-card component supporting:
+
+- Cover image.
+- Category.
+- Title.
+- Short excerpt.
+- Author.
+- Publication date.
+- Reading time.
+- Link to the article detail page.
+
+Use a maintainable, data-driven structure.
+
+### E. Newsletter / Updates Area
+
+Create a visually consistent editorial subscription placeholder only if it can be implemented honestly.
+
+Do not create a non-functional email subscription form or imply that subscriptions are active.
+
+If newsletter functionality is not yet available, use a simple editorial message inviting visitors to return for future insights.
+
+### F. Final CTA
+
+**Headline:** Let's Explore What's Possible.
+
+**Description:** Have a technology challenge or an idea worth discussing? We'd like to hear about it.
+
+**CTA:** Start a Conversation
+
+Link to the Contact route.
+
+## 3. Content Integrity
+
+- Do not generate fake published articles.
+- Do not invent authors or publication dates.
+- Do not use fabricated research findings.
+- Do not expose unpublished drafts publicly.
+- Keep article content separate from presentation components.
+- Prepare the structure for future CMS integration.
+
+## 4. Visual Direction
+
+Follow the approved Spudblocks design:
+
+- Modern Enterprise foundation.
+- Premium editorial typography.
+- Brand navy, blue, purple, and neutral surfaces.
+- Clean article grids.
+- High-quality image presentation.
+- Generous whitespace.
+- Subtle hover and transition effects.
+
+The page should feel like a credible technology publication, not a generic blog template.
+
+## 5. Responsive & Accessibility Requirements
+
+- Support mobile, tablet, and desktop.
+- Use responsive article grids.
+- Prevent horizontal overflow.
+- Use semantic article elements and headings.
+- Provide meaningful image alt text.
+- Ensure accessible filters and keyboard focus.
+- Respect `prefers-reduced-motion`.
+
+## 6. Technical Requirements
+
+- Reuse shared components and layout utilities.
+- Follow existing routing conventions.
+- Keep article cards and data structures reusable.
+- Prepare for future CMS integration without implementing one.
+- Optimize article images.
+- Avoid unnecessary dependencies.
+- Do not introduce backend functionality.
+
+## 7. Scope Restrictions
+
+Do NOT:
+
+- Build individual article detail pages (Task 24).
+- Implement newsletter backend or email subscriptions.
+- Create fake articles or author profiles.
+- Implement a CMS or admin panel.
+- Integrate Supabase or APIs.
+- Redesign existing homepage or corporate pages.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 8. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Verify that unpublished content is not displayed publicly.
+
+Fix issues introduced by this task.
+

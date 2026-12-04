@@ -1,0 +1,161 @@
+# TASK 27 — Database Schema & Security
+
+**Role:** Act as a Senior Database Architect and Supabase Security Engineer.
+
+## Objective
+
+Design and implement the initial Spudblocks database schema in Supabase, with secure access controls and a migration-based structure that supports future contact inquiries, content management, and administrative workflows.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `SUPABASE_SETUP.md`
+- `TASK_ROADMAP.md`
+
+Inspect the existing Supabase integration, database configuration, migrations, and application data requirements.
+
+Do not assume that no database objects exist. Inspect the current schema before proposing changes.
+
+## 2. Database Design
+
+Create a minimal, extensible schema based on the approved project requirements.
+
+Prepare the database foundation for:
+
+### A. Contact Inquiries
+
+Create a `contact_inquiries` table with fields for:
+
+- Unique ID.
+- Full name.
+- Work email.
+- Company (optional).
+- Project type.
+- Budget (optional).
+- Project message.
+- Inquiry status.
+- Created timestamp.
+- Updated timestamp.
+
+Use appropriate data types, constraints, defaults, and indexes.
+
+### B. Content Management Foundation
+
+Only implement the minimum approved foundation needed for future content management.
+
+If the approved architecture requires content tables now, define a structured foundation for:
+
+- Articles.
+- Categories.
+- Authors or administrator ownership.
+- Publication status.
+- Slugs.
+- SEO metadata.
+- Created and updated timestamps.
+
+Avoid implementing unnecessary CMS features or speculative tables.
+
+## 3. Database Security
+
+Implement Row Level Security (RLS) on all application tables.
+
+Requirements:
+
+- Enable RLS explicitly.
+- Default to denying access.
+- Do not expose private inquiry records to anonymous visitors.
+- Do not allow public users to read administrative or unpublished content.
+- Do not allow anonymous users to update or delete inquiry records.
+- Ensure administrative access is restricted to trusted server-side operations.
+- Never rely on frontend-only role checks as database security.
+
+Only add policies that are necessary and supported by the approved architecture.
+
+## 4. Database Integrity
+
+Implement:
+
+- Primary keys.
+- Foreign keys where applicable.
+- Appropriate unique constraints.
+- Required-field constraints.
+- Safe default values.
+- Useful indexes.
+- Updated-at timestamp handling where needed.
+
+Avoid excessive indexing or unnecessary database triggers.
+
+## 5. Migration Management
+
+- Use version-controlled Supabase SQL migrations.
+- Make migrations clear and maintainable.
+- Follow the existing migration naming convention.
+- Ensure migrations can be reviewed before execution.
+- Avoid destructive changes.
+- Never reset or overwrite the existing database.
+- Do not execute production migrations without explicit authorization.
+
+If a Supabase connection is unavailable, prepare and validate migration files locally without claiming they have been applied.
+
+## 6. Type Safety
+
+Where supported by the existing architecture:
+
+- Generate or prepare TypeScript database types.
+- Keep database types centralized.
+- Avoid duplicating database interfaces across components.
+- Ensure future backend features can reuse the types.
+
+## 7. Documentation
+
+Create or update `DATABASE_SCHEMA.md` documenting:
+
+- Tables and their purposes.
+- Columns and relationships.
+- Constraints and indexes.
+- RLS policies.
+- Access rules.
+- Migration instructions.
+- Any remaining setup requirements.
+
+## 8. Scope Restrictions
+
+Do NOT:
+
+- Build the contact form backend (Task 28).
+- Build the CMS or admin interface (Task 29).
+- Implement lead notifications (Task 30).
+- Add fabricated user records or sample production data.
+- Disable RLS for convenience.
+- Expose service-role credentials.
+- Perform destructive database operations.
+- Apply unapproved production migrations.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+
+## 9. Verification
+
+Run available:
+
+- Migration syntax checks or local Supabase validation.
+- TypeScript checks.
+- Production build.
+- Lint checks.
+
+Verify that:
+
+- RLS is enabled on every newly created application table.
+- Anonymous access cannot expose private inquiries.
+- Unpublished content is not publicly readable.
+- Migration files are consistent with the documented schema.
+- No production data has been modified unexpectedly.
+
+Fix issues introduced by this task.
+
+=

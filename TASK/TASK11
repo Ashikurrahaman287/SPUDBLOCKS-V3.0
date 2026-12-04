@@ -1,0 +1,109 @@
+# TASK 11 — Homepage Structure
+
+**Role:** Act as a Senior Frontend Engineer and UI/UX Implementation Specialist.
+
+## Objective
+Build the complete structural foundation of the Spudblocks homepage using the approved sitemap, requirements, design system, and responsive layout foundation.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `SITEMAP_REVIEW.md`
+- `ARCHITECTURE_DECISION.md`
+- `TASK_ROADMAP.md`
+- `animation.skill.md`
+
+Inspect the existing application and components from Tasks 05–10.
+
+Reuse existing components. Do not duplicate existing implementations.
+
+## 2. Homepage Structure
+
+Create the homepage route with the following section order:
+
+1. Header / Navigation placeholder
+2. Hero section placeholder
+3. Company introduction
+4. Core technology capabilities
+5. Industries served
+6. Featured work / Portfolio
+7. Engineering approach
+8. Insights / Latest articles
+9. Final call-to-action
+10. Footer placeholder
+
+These are structural sections only. Detailed visual implementation and content refinement will happen in subsequent tasks.
+
+## 3. Structural Requirements
+
+- Use reusable components created in previous tasks.
+- Establish clear semantic HTML section structure.
+- Give each section a meaningful ID for navigation and future integration.
+- Maintain consistent section spacing and container widths.
+- Establish a clear visual hierarchy.
+- Ensure the structure supports future responsive layouts.
+- Keep components separated into maintainable files where appropriate.
+- Use realistic placeholder content only where actual copy has not yet been approved.
+
+## 4. Content Rules
+
+Follow `CONTENT_GUIDELINES.md`.
+
+Spudblocks positioning:
+
+**Engineering the Future.**
+
+Intelligence. Engineering. Security.
+
+Core capabilities:
+
+- AI & Automation
+- Software Engineering
+- Cybersecurity
+
+Do not invent clients, projects, testimonials, awards, certifications, statistics, office locations, or company history.
+
+Clearly distinguish placeholder content from verified company information.
+
+## 5. Visual Direction
+
+Follow the approved direction:
+
+- Modern Enterprise as the foundation.
+- Selected futuristic technology elements.
+- Premium, professional, trustworthy presentation.
+- Clear typography and visual hierarchy.
+- Restrained use of gradients and decorative effects.
+
+Do not attempt to complete the detailed hero design or complex animations in this task.
+
+## 6. Scope Restrictions
+
+Do NOT:
+
+- Implement the detailed hero design (Task 12).
+- Finalize company introduction or capabilities sections (Task 13).
+- Build detailed portfolio or industry sections (Task 14).
+- Implement engineering approach, insights, or final CTA design (Task 15).
+- Build the About or other corporate pages.
+- Implement Supabase, APIs, or backend functionality.
+- Configure production deployment.
+- Modify or remove existing documentation or anything inside `TASK/`.
+
+## 7. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+

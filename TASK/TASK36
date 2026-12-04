@@ -1,0 +1,322 @@
+# TASK 36 — Final Verification & Project Handover
+
+**Role:** Act as a Senior Software Engineer, QA Lead, DevOps Engineer, and Technical Documentation Specialist.
+
+## Objective
+
+Perform the final verification of the Spudblocks website and prepare a complete project handover.
+
+Ensure the website, backend, database, admin system, security controls, SEO, and production deployment are functioning as intended.
+
+This is the final task in the 36-task development roadmap.
+
+## 1. Inspect Project Documentation
+
+Read all existing project documentation, including:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `SITEMAP_REVIEW.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `TASK_ROADMAP.md`
+- `animation.skill.md`
+- `SUPABASE_SETUP.md`
+- `DATABASE_SCHEMA.md`
+- `CONTACT_INQUIRY_SYSTEM.md`
+- `ADMIN_CMS_GUIDE.md`
+- `NOTIFICATION_LEAD_MANAGEMENT.md`
+- `SEO_IMPLEMENTATION.md`
+- `PERFORMANCE_OPTIMIZATION.md`
+- `ACCESSIBILITY_RESPONSIVE_QA.md`
+- `SECURITY_AUDIT.md`
+- `PRODUCTION_DEPLOYMENT.md`
+
+Also inspect all source code, migrations, configuration files, and existing test suites.
+
+Preserve all historical documentation and existing task files.
+
+## 2. Final Functional Verification
+
+Verify every major feature.
+
+### Public Website
+
+- Homepage.
+- About page.
+- AI & Automation.
+- Software Engineering.
+- Cybersecurity.
+- Industries.
+- Portfolio.
+- Case studies.
+- Insights listing.
+- Article detail pages.
+- Careers.
+- Contact.
+
+### Contact System
+
+- Form validation.
+- Server-side submission.
+- Supabase persistence.
+- Spam protection.
+- Duplicate submission handling.
+- Success and failure messages.
+
+### Admin System
+
+- Admin authentication.
+- Authorization.
+- Dashboard.
+- Article creation.
+- Article editing.
+- Draft management.
+- Publishing and unpublishing.
+- Slug validation.
+- Media management, if configured.
+- Inquiry management.
+- Status updates.
+- Internal notes, if implemented.
+
+### Notifications
+
+- New inquiry notification trigger.
+- Email delivery, if configured.
+- Failure handling.
+- Duplicate prevention.
+- Notification privacy.
+
+Do not mark an unavailable or unconfigured feature as complete.
+
+## 3. Final Technical Verification
+
+Run:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+- Automated tests.
+- Database migration validation.
+- RLS policy checks.
+- Dependency security audit.
+- SEO validation.
+- Accessibility checks.
+
+Fix all verified issues that can be safely resolved within the approved architecture.
+
+Do not introduce unnecessary redesigns or architectural changes during final verification.
+
+## 4. Production Verification
+
+If production deployment exists, verify:
+
+- Official domain accessibility.
+- HTTPS.
+- Canonical redirects.
+- Public route availability.
+- Contact inquiry workflow.
+- Admin access protection.
+- Supabase connectivity.
+- Static asset delivery.
+- Sitemap and robots.txt.
+- Browser errors.
+
+Do not modify production infrastructure without authorization.
+
+If production access is unavailable, document the unverified items clearly.
+
+## 5. Responsive & Visual Verification
+
+Inspect major pages across:
+
+- Mobile.
+- Tablet.
+- Laptop.
+- Desktop.
+- Large desktop.
+
+Verify:
+
+- Layout consistency.
+- Typography.
+- Image quality.
+- Navigation.
+- Forms.
+- Cards.
+- Animations.
+- Footer.
+- No horizontal overflow.
+
+Preserve the approved Modern Enterprise + Futuristic Technology design direction.
+
+## 6. Security Verification
+
+Confirm:
+
+- No secrets committed.
+- No private credentials exposed in frontend bundles.
+- Admin authorization enforced server-side.
+- RLS enabled on protected tables.
+- Inquiry data remains private.
+- Draft content remains private.
+- Storage permissions are correct.
+- Public APIs expose only approved data.
+
+List unresolved security risks rather than hiding them.
+
+## 7. SEO & Performance Verification
+
+Confirm:
+
+- Page metadata.
+- Canonical URLs.
+- Sitemap.
+- Robots.txt.
+- Structured data.
+- Social sharing previews.
+- Image optimization.
+- Font loading.
+- Core Web Vitals assessment where measurement tools are available.
+
+Do not invent measurements or claim search engine rankings.
+
+## 8. Project Documentation Cleanup
+
+Review documentation for:
+
+- Outdated instructions.
+- Conflicting architecture descriptions.
+- Incorrect environment variable names.
+- Missing setup instructions.
+- Incorrect route references.
+- Duplicate or contradictory information.
+
+Update documentation only where necessary.
+
+Do not delete historical decisions or completed task records.
+
+## 9. Create Final Handover Document
+
+Create:
+
+`PROJECT_HANDOVER.md`
+
+Include the following sections:
+
+### A. Project Overview
+- Project name.
+- Official domain.
+- Technology stack.
+- Architecture overview.
+
+### B. Website Features
+- Completed public pages.
+- Backend functionality.
+- Admin capabilities.
+- Contact inquiry workflow.
+- Notification functionality.
+
+### C. Infrastructure
+- Hosting provider.
+- Repository.
+- Supabase project configuration.
+- Database structure.
+- Storage configuration.
+- Domain configuration.
+
+### D. Environment Variables
+List required variable names and explain their purposes.
+
+Never include actual secret values.
+
+### E. Local Development
+Provide exact instructions for:
+
+- Installing dependencies.
+- Configuring environment variables.
+- Running development mode.
+- Running tests.
+- Building production output.
+
+### F. Deployment
+Document:
+
+- Production deployment process.
+- Branch configuration.
+- Vercel settings.
+- Environment configuration.
+- Domain requirements.
+- Rollback process.
+
+### G. Administration
+Explain:
+
+- Admin login.
+- Administrator provisioning.
+- Article management.
+- Inquiry management.
+- Notification configuration.
+
+### H. Security
+Summarize:
+
+- Authentication.
+- Authorization.
+- RLS.
+- Secret management.
+- Remaining risks.
+
+### I. Verification Results
+Include actual results from the final checks.
+
+### J. Outstanding Work
+List:
+
+- Missing credentials.
+- Unconfigured integrations.
+- Unverified production behavior.
+- Known bugs.
+- Recommended future improvements.
+
+Clearly distinguish completed, partially completed, and unverified functionality.
+
+## 10. Final Repository State
+
+Inspect Git status.
+
+Requirements:
+
+- Preserve user changes.
+- Preserve the existing repository and branch.
+- Do not force-push.
+- Do not delete branches.
+- Do not remove anything inside `TASK/`.
+- Do not commit secrets.
+- Do not create unnecessary files.
+
+Do not create a new task roadmap or begin another development phase.
+
+## Completion
+
+Complete Task 36 only.
+
+Deliver a verified Spudblocks project with:
+
+1. Working public website.
+2. Secure backend and database.
+3. Functional admin system.
+4. Contact inquiry workflow.
+5. Notification integration where configured.
+6. SEO foundation.
+7. Performance and accessibility improvements.
+8. Security audit documentation.
+9. Production deployment documentation.
+10. Complete `PROJECT_HANDOVER.md`.
+
+Provide a concise final report with actual verification results, outstanding issues, and deployment status.
+

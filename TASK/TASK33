@@ -1,0 +1,236 @@
+# TASK 33 — Accessibility & Responsive QA
+
+**Role:** Act as a Senior Accessibility Engineer, Responsive UI Specialist, and Quality Assurance Engineer.
+
+## Objective
+
+Conduct a comprehensive accessibility and responsive quality audit of the Spudblocks website. Identify and fix usability issues across devices, screen sizes, keyboard navigation, and assistive technologies.
+
+Preserve the approved visual identity, functionality, content, and animations.
+
+## 1. Inspect Before Editing
+
+Read:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `SEO_IMPLEMENTATION.md`
+- `PERFORMANCE_OPTIMIZATION.md`
+- `animation.skill.md`
+
+Inspect all public pages, shared components, forms, navigation, dialogs, animations, and admin interfaces.
+
+Do not redesign the entire website.
+
+## 2. Responsive Testing
+
+Test the website across these viewport categories:
+
+| Device | Target viewport |
+|---|---|
+| Small mobile | 320 × 568 |
+| Standard mobile | 375 × 812 |
+| Large mobile | 430 × 932 |
+| Tablet | 768 × 1024 |
+| Laptop | 1366 × 768 |
+| Desktop | 1440 × 900 |
+| Large desktop | 1920 × 1080 |
+
+Verify:
+
+- Navigation and mobile menu.
+- Hero sections.
+- Typography and text wrapping.
+- Image proportions.
+- Cards and grids.
+- Buttons and forms.
+- Footer layout.
+- Admin dashboard usability.
+- Article reading experience.
+- Modals and dropdowns.
+
+Fix:
+
+- Horizontal overflow.
+- Overlapping elements.
+- Clipped text.
+- Unusable buttons.
+- Broken layouts.
+- Excessive spacing.
+- Inconsistent responsive behavior.
+
+## 3. Keyboard Accessibility
+
+Ensure all interactive elements work with a keyboard.
+
+Test:
+
+- Tab navigation.
+- Shift + Tab navigation.
+- Enter and Space activation.
+- Escape behavior for dialogs and menus.
+- Visible focus indicators.
+- Logical focus order.
+- Focus management when opening and closing dialogs.
+
+Do not introduce keyboard traps.
+
+## 4. Screen Reader Accessibility
+
+Review:
+
+- Semantic HTML.
+- Heading hierarchy.
+- Navigation landmarks.
+- Main content landmarks.
+- Button and link names.
+- Form labels.
+- Input descriptions.
+- Error announcements.
+- Image alternative text.
+- Dynamic content announcements.
+
+Use ARIA only when necessary. Prefer correct native HTML semantics.
+
+## 5. Color Contrast & Typography
+
+Verify readable contrast for:
+
+- Body text.
+- Secondary text.
+- Buttons.
+- Links.
+- Form labels.
+- Placeholder text.
+- Error messages.
+- Focus indicators.
+
+Target WCAG 2.2 AA requirements where applicable.
+
+Ensure text remains readable at browser zoom levels up to 200%.
+
+Preserve the approved Spudblocks color system while correcting accessibility failures.
+
+## 6. Motion & Animation Accessibility
+
+Review all motion effects.
+
+Requirements:
+
+- Respect `prefers-reduced-motion`.
+- Provide reduced-motion alternatives.
+- Avoid unnecessary continuous movement.
+- Avoid flashing content.
+- Ensure important information is not communicated through animation alone.
+- Preserve usability when animations are disabled.
+
+Follow `animation.skill.md`.
+
+## 7. Forms & Interactive Components
+
+Audit:
+
+- Contact form.
+- Admin login.
+- Article editor.
+- Inquiry management.
+- Search and filters.
+- Dropdowns.
+- Dialogs.
+- Navigation menus.
+
+Ensure:
+
+- Inputs have accessible labels.
+- Required fields are clearly identified.
+- Validation errors are understandable.
+- Error messages are associated with their fields.
+- Loading and disabled states are communicated.
+- Success and failure messages are accessible.
+- Controls have appropriate touch target sizes.
+
+Do not change backend business logic unless a genuine accessibility issue requires a coordinated fix.
+
+## 8. Automated Accessibility Testing
+
+Use available tools such as:
+
+- axe-core.
+- Lighthouse accessibility audit.
+- Playwright accessibility checks.
+- Existing project test utilities.
+
+Do not install unnecessary tools if equivalent tooling already exists.
+
+Fix meaningful accessibility violations rather than suppressing warnings.
+
+## 9. Cross-Browser Checks
+
+Where testing environments are available, verify:
+
+- Chrome.
+- Firefox.
+- Edge.
+- Safari or WebKit.
+
+Focus on layout, navigation, forms, fonts, animations, and interactive behavior.
+
+Clearly document browsers that could not be tested.
+
+## 10. Documentation
+
+Create or update `ACCESSIBILITY_RESPONSIVE_QA.md` documenting:
+
+- Devices and viewport sizes tested.
+- Accessibility findings.
+- Responsive issues discovered.
+- Fixes implemented.
+- Automated test results.
+- Browser coverage.
+- Remaining limitations.
+
+Do not claim WCAG certification.
+
+## 11. Final Verification
+
+Run available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+- Automated tests.
+- Accessibility audits.
+- Responsive viewport tests.
+
+Recheck all major public routes and admin interfaces after fixes.
+
+Ensure no existing functionality has been broken.
+
+## 12. Scope Restrictions
+
+Do NOT:
+
+- Redesign the entire website.
+- Change the approved brand identity.
+- Remove approved functionality.
+- Weaken security.
+- Disable animations globally as a shortcut.
+- Hide accessibility errors without fixing them.
+- Modify production deployment settings.
+- Claim unverified compliance.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+
+## Completion
+
+Complete Task 33 only.
+
+Deliver a responsive, keyboard-accessible, screen-reader-friendly Spudblocks website with documented QA results.
+
+Do not begin Task 34 or any subsequent task.

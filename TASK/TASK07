@@ -1,0 +1,155 @@
+# TASK 07 — COLOR & TYPOGRAPHY SYSTEM
+
+**Role:** Senior UI Engineer and Design Systems Specialist  
+**Project:** Spudblocks Corporate Website  
+**Repository:** `E:\SPUDBLOCKS\SPUDBLOCKS-Website-V3\SPUDBLOCKS-V3.0`
+
+## Objective
+
+Implement the official Spudblocks color palette, typography system, and foundational design tokens in the application.
+
+Follow `DESIGN.md` as the primary visual reference.
+
+## 1. Inspect Before Implementation
+
+Read:
+
+- `AGENTS.md`
+- `DESIGN.md`
+- `PROJECT_OVERVIEW.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the current application styles and existing dependencies.
+
+Do not replace or introduce a different design direction.
+
+## 2. Implement Brand Colors
+
+Use the approved design tokens:
+
+| Token | Color |
+|---|---|
+| Primary Navy | `#09182D` |
+| Brand Blue | `#2589F5` |
+| Brand Purple | `#7135F5` |
+| Light Background | `#F7F9FC` |
+| White | `#FFFFFF` |
+| Main Text | `#111827` |
+| Secondary Text | `#64748B` |
+| Border | `#E5EAF1` |
+
+Brand gradient:
+
+```css
+linear-gradient(135deg, #2589F5 0%, #7135F5 100%)
+```
+
+Create centralized, reusable color variables using the approved styling architecture.
+
+Include appropriate semantic tokens for:
+
+- Backgrounds.
+- Foregrounds and text.
+- Primary and secondary actions.
+- Borders.
+- Muted surfaces.
+- Brand accents.
+- Focus states.
+
+Do not invent an unrelated color palette.
+
+## 3. Implement Typography
+
+Approved fonts:
+
+- **Sora:** Display headings and prominent brand typography.
+- **Inter:** Body text, interface elements, labels, and navigation.
+
+Configure font loading using the framework-approved approach.
+
+Define reusable typography styles for:
+
+- Display headings.
+- H1.
+- H2.
+- H3.
+- H4.
+- Body large.
+- Body regular.
+- Body small.
+- Labels.
+- Buttons.
+- Navigation.
+
+Use responsive typography scaling where appropriate.
+
+Avoid unnecessary font weights and font files.
+
+## 4. Design Tokens
+
+Establish centralized tokens for:
+
+- Colors.
+- Typography.
+- Font weights.
+- Line heights.
+- Letter spacing.
+- Spacing.
+- Border radius.
+- Shadows.
+- Container widths.
+- Responsive breakpoints.
+
+Only establish foundational tokens. Do not build full components or page layouts.
+
+## 5. Accessibility
+
+Ensure:
+
+- Text contrast is appropriate.
+- Interactive elements have visible focus states.
+- Typography remains readable on mobile.
+- Color is not the only way to communicate meaning.
+- Font loading does not leave the page unreadable.
+
+## 6. Restrictions
+
+- Do not build homepage sections.
+- Do not create navigation or footer components.
+- Do not implement the full component library.
+- Do not add animation effects.
+- Do not introduce additional brand colors without approval.
+- Do not modify official logo assets.
+- Do not connect Supabase.
+- Do not configure deployment.
+- Do not modify existing project documentation.
+- Preserve all files inside `TASK/`.
+
+## 7. Verification
+
+Verify:
+
+- All design tokens are accessible.
+- Sora and Inter load correctly.
+- Responsive typography works.
+- No conflicting global styles exist.
+- Application development startup succeeds.
+- Production build succeeds.
+
+## Expected Result
+
+A reusable Spudblocks design-token foundation containing the approved colors, typography, and foundational styling variables.
+
+## Final Report
+
+Report:
+
+1. Color tokens implemented.
+2. Typography configuration.
+3. Font loading method.
+4. Spacing and other design tokens.
+5. Files created or modified.
+6. Accessibility considerations.
+7. Build and verification results.
+8. Any unresolved issues.

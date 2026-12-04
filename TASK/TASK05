@@ -1,0 +1,118 @@
+# TASK 05 — PROJECT INITIALIZATION
+
+**Role:** Senior Full-Stack Engineer  
+**Project:** Spudblocks Corporate Website  
+**Repository:** `E:\SPUDBLOCKS\SPUDBLOCKS-Website-V3\SPUDBLOCKS-V3.0`
+
+## Objective
+
+Initialize the Spudblocks website application using the technology stack approved in `ARCHITECTURE_DECISION.md`.
+
+This task establishes the application foundation only. Do not begin building website pages or visual sections.
+
+## 1. Pre-Initialization Checks
+
+Read:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `ARCHITECTURE_DECISION.md`
+- `TASK_ROADMAP.md`
+
+Before proceeding:
+
+- Confirm that `ARCHITECTURE_DECISION.md` exists.
+- Identify the approved framework, language, package manager, styling solution, and build tools.
+- Check the current Git branch and working tree.
+- Inspect existing files and directories.
+
+**If the architecture decision is missing, incomplete, or ambiguous, stop and report what needs approval. Do not choose a stack independently.**
+
+## 2. Initialize the Application
+
+Using only the approved architecture:
+
+- Initialize the application in the existing repository root.
+- Configure the approved framework and TypeScript.
+- Configure the approved package manager.
+- Create the initial application source structure.
+- Configure the approved styling solution.
+- Add only essential dependencies.
+- Configure development and production build scripts.
+- Configure linting and type checking if specified by the approved architecture.
+- Add appropriate configuration and ignore files.
+
+Do not create a nested project directory.
+
+## 3. Development Foundation
+
+Establish only the minimum foundation needed to run the application:
+
+- Application entry point.
+- Root layout or equivalent.
+- Basic application page.
+- Global stylesheet.
+- Basic metadata configuration.
+- Basic error handling where appropriate.
+
+Use a simple temporary development page. Do not build the actual Spudblocks homepage yet.
+
+## 4. Code Quality
+
+Ensure:
+
+- TypeScript configuration is valid.
+- Imports and aliases work if configured.
+- Source directories follow the approved architecture.
+- No unnecessary packages are installed.
+- No secrets or credentials are added.
+- No invented company content is introduced.
+
+## 5. Verification
+
+Run the applicable commands:
+
+- Dependency installation.
+- Development server startup.
+- Production build.
+- Type checking.
+- Linting.
+
+Resolve initialization-related errors before completing the task.
+
+## 6. Restrictions
+
+- Do not build the homepage.
+- Do not create navigation or footer components.
+- Do not integrate the official logo or brand assets yet.
+- Do not implement animations.
+- Do not connect Supabase.
+- Do not create database tables or migrations.
+- Do not configure Vercel or production deployment.
+- Do not modify DNS, domain, or email settings.
+- Do not delete or rewrite existing project documentation.
+- Preserve all existing files inside `TASK/`, including untracked files.
+- Do not modify Git branches or rewrite Git history.
+
+## Expected Result
+
+A working, clean application foundation in the existing repository.
+
+The task should create or modify only the files required for project initialization.
+
+## Final Report
+
+Report:
+
+1. Approved technology stack used.
+2. Application structure created.
+3. Dependencies installed.
+4. Configuration files created.
+5. Commands executed and their results.
+6. Development server status.
+7. Production build status.
+8. Type-check and lint results.
+9. Any unresolved issues.
+10. Confirmation that existing documentation and `TASK/` files were preserved.

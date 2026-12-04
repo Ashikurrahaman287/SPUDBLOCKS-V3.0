@@ -1,0 +1,248 @@
+# TASK 35 — Production Deployment
+
+**Role:** Act as a Senior DevOps Engineer and Production Deployment Specialist.
+
+## Objective
+
+Prepare and deploy the Spudblocks website to its official production domain:
+
+**https://spudblocks.com**
+
+Use the existing approved hosting architecture and deployment project. The goal is to launch the website safely without creating duplicate infrastructure or disrupting existing services.
+
+## 1. Inspect Before Editing
+
+Read:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `SUPABASE_SETUP.md`
+- `DATABASE_SCHEMA.md`
+- `CONTACT_INQUIRY_SYSTEM.md`
+- `ADMIN_CMS_GUIDE.md`
+- `NOTIFICATION_LEAD_MANAGEMENT.md`
+- `SEO_IMPLEMENTATION.md`
+- `PERFORMANCE_OPTIMIZATION.md`
+- `ACCESSIBILITY_RESPONSIVE_QA.md`
+- `SECURITY_AUDIT.md`
+
+Inspect:
+
+- Git branch and working tree.
+- Current deployment configuration.
+- Existing Vercel project.
+- Build configuration.
+- Environment variables.
+- Supabase connectivity.
+- Domain and DNS configuration.
+- Production build output.
+
+Do not assume infrastructure is already configured.
+
+## 2. Deployment Readiness
+
+Before deployment, verify:
+
+- Production build succeeds.
+- TypeScript checks pass.
+- Lint checks pass.
+- Automated tests pass where available.
+- No critical unresolved security findings remain.
+- No secrets are committed.
+- Environment variable requirements are documented.
+- Public routes work.
+- Admin routes are protected.
+- Contact inquiry submission works if production backend configuration is available.
+- Notifications behave honestly according to provider configuration.
+
+If critical issues exist, fix them before proceeding.
+
+## 3. Git & Source Control
+
+Inspect the current Git state.
+
+Requirements:
+
+- Preserve the existing repository.
+- Preserve the approved production branch.
+- Do not overwrite uncommitted user work.
+- Do not force-push.
+- Do not delete branches.
+- Do not commit secrets or environment files.
+
+Do not create a new repository or replace the existing project.
+
+If deployment requires a commit or merge, follow the established repository workflow.
+
+## 4. Vercel Deployment
+
+Use the existing approved Vercel project if it is already connected.
+
+Requirements:
+
+- Verify the correct Git repository.
+- Verify the production branch.
+- Verify the framework and build settings.
+- Verify the root directory.
+- Verify the output configuration.
+- Configure environment variables through the approved secure mechanism.
+- Deploy the production build.
+
+Do not create a duplicate Vercel project unless explicitly authorized.
+
+If Vercel access is unavailable, prepare the deployment configuration and provide exact manual steps rather than claiming deployment succeeded.
+
+## 5. Environment Configuration
+
+Verify all required production environment variables.
+
+Include only variables actually used by the application, such as:
+
+- Supabase project URL.
+- Public Supabase publishable/anonymous key.
+- Server-only Supabase credentials where required.
+- Email provider credentials where configured.
+- Notification recipient configuration.
+- Application base URL.
+
+Requirements:
+
+- Keep private values server-side.
+- Never print secrets.
+- Never commit `.env`.
+- Do not invent credentials.
+- Do not expose service-role keys to frontend bundles.
+
+If a required value is missing, stop the affected deployment step and document the exact requirement.
+
+## 6. Domain Configuration
+
+Configure the official domain only if authorized and existing DNS access is available.
+
+Target:
+
+- `spudblocks.com`
+- `www.spudblocks.com`
+
+Requirements:
+
+- Configure the primary canonical domain.
+- Redirect the secondary domain appropriately.
+- Verify HTTPS.
+- Verify canonical URL behavior.
+- Verify DNS records against the hosting provider's actual instructions.
+
+Do not invent DNS records.
+
+Do not change nameservers or delete existing DNS records without explicit authorization.
+
+Preserve existing email-related DNS records, including MX, SPF, DKIM, and DMARC.
+
+If Cloudflare is used, inspect its proxy configuration and follow the hosting provider's requirements. Do not blindly change proxy settings.
+
+## 7. Supabase Production Configuration
+
+Verify that the production application connects to the correct approved Supabase project.
+
+Check:
+
+- Environment variables.
+- Database connectivity.
+- RLS policies.
+- Authentication configuration.
+- Storage permissions.
+- Production URL and redirect settings where applicable.
+
+Do not reset the database or execute destructive migrations.
+
+Only apply reviewed, pending migrations when explicitly authorized.
+
+## 8. Production Smoke Tests
+
+After deployment, verify:
+
+### Public Website
+- Homepage.
+- About.
+- AI & Automation.
+- Software Engineering.
+- Cybersecurity.
+- Industries.
+- Portfolio.
+- Case studies.
+- Insights.
+- Article details.
+- Careers.
+- Contact.
+
+### Backend
+- Contact inquiry submission.
+- Inquiry persistence.
+- Admin authentication.
+- Admin dashboard.
+- Article publication.
+- Inquiry management.
+- Notifications, if configured.
+
+### Technical
+- HTTPS.
+- Redirects.
+- Sitemap.
+- Robots.txt.
+- Canonical metadata.
+- Static assets.
+- Image loading.
+- Responsive navigation.
+- Browser console errors.
+
+Do not send real customer notifications or create misleading production records during testing.
+
+## 9. Rollback Preparation
+
+Before changing production, identify the previous working deployment.
+
+Document:
+
+- Current production deployment.
+- Previous stable deployment.
+- Rollback procedure.
+- Environment variable recovery considerations.
+
+Do not perform a rollback unless necessary and authorized.
+
+## 10. Deployment Documentation
+
+Create `PRODUCTION_DEPLOYMENT.md` documenting:
+
+- Hosting architecture.
+- Vercel project configuration.
+- Production branch.
+- Domain configuration.
+- Environment variables by name, never by secret value.
+- Supabase production configuration.
+- Deployment procedure.
+- Smoke test results.
+- Rollback instructions.
+- Outstanding manual requirements.
+
+## 11. Scope Restrictions
+
+Do NOT:
+
+- Create a new Vercel project unnecessarily.
+- Create a new GitHub repository.
+- Change the official domain.
+- Replace the approved production branch.
+- Delete existing DNS records.
+- Modify email DNS records without authorization.
+- Expose secrets.
+- Reset production databases.
+- Apply destructive migrations.
+- Disable security controls.
+- Claim successful deployment without verification.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+

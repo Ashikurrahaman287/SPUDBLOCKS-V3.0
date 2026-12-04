@@ -1,0 +1,128 @@
+# TASK 16 — About Page
+
+**Role:** Act as a Senior UI/UX Designer, Frontend Architect, and Senior Frontend Engineer.
+
+## Objective
+Design and implement the complete Spudblocks About page, communicating the company's identity, mission, vision, values, and engineering philosophy.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `SITEMAP_REVIEW.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage, shared components, layout foundation, and routing structure.
+
+Reuse existing implementations. Do not duplicate components or styles.
+
+## 2. About Page Structure
+
+Implement the following sections:
+
+### A. About Hero
+**Eyebrow:** ABOUT SPUDBLOCKS
+
+**Headline:** Engineering Technology with Purpose.
+
+**Description:**
+Spudblocks is a technology company focused on intelligent engineering, software innovation, and secure digital solutions that help businesses move forward.
+
+Create a visually distinctive hero consistent with the homepage identity.
+
+### B. Who We Are
+Explain that Spudblocks brings together intelligence, engineering, and security to develop practical technology solutions.
+
+Keep the language credible, clear, and business-focused.
+
+### C. Mission
+**Our Mission**
+
+To engineer intelligent, reliable, and secure technology that enables businesses to solve meaningful problems and move forward with confidence.
+
+### D. Vision
+**Our Vision**
+
+To become a globally trusted technology company shaping the future through intelligent engineering, software innovation, and security.
+
+### E. Core Values
+
+Present these six values:
+
+1. Innovation
+2. Engineering Excellence
+3. Security by Design
+4. Integrity
+5. Continuous Learning
+6. Global Mindset
+
+Give each value a concise, meaningful explanation.
+
+### F. Our Technology Philosophy
+Explain the relationship between the three core pillars:
+
+- AI & Automation
+- Software Engineering
+- Cybersecurity
+
+Show how these disciplines work together to create useful, dependable technology.
+
+### G. Closing CTA
+**Headline:** Let's Build What Comes Next.
+
+**CTA:** Start a Conversation
+
+Link to the approved Contact route.
+
+## 3. Visual Direction
+
+- Follow the approved Modern Enterprise foundation.
+- Incorporate selected futuristic technology elements.
+- Use the official Spudblocks color system.
+- Maintain strong typography and generous whitespace.
+- Use abstract geometric visuals where useful.
+- Preserve the official logo without modification.
+- Use subtle, purposeful animation only.
+
+Avoid fabricated team photographs, office images, company history, awards, certifications, client logos, and unsupported statistics.
+
+## 4. Technical Requirements
+
+- Follow the existing routing and component architecture.
+- Reuse shared UI components.
+- Keep About page sections modular.
+- Use semantic HTML and accessible interactions.
+- Implement responsive layouts.
+- Optimize any visual assets.
+- Respect `prefers-reduced-motion`.
+- Avoid unnecessary dependencies.
+
+## 5. Scope Restrictions
+
+Do NOT:
+
+- Redesign the homepage.
+- Build individual service pages.
+- Create fake company history or team profiles.
+- Integrate Supabase or backend functionality.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 6. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+

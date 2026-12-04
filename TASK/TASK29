@@ -1,0 +1,239 @@
+# TASK 29 — Content Management & Admin System
+
+**Role:** Act as a Senior Full-Stack Engineer, CMS Architect, and Application Security Engineer.
+
+## Objective
+
+Build a secure administrative system for Spudblocks that allows authorized administrators to manage website content, articles, and contact inquiries without directly editing application source code.
+
+Use the existing architecture, Supabase integration, database schema, and security policies.
+
+## 1. Inspect Before Editing
+
+Read:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `SUPABASE_SETUP.md`
+- `DATABASE_SCHEMA.md`
+- `CONTACT_INQUIRY_SYSTEM.md`
+- `SITEMAP.md`
+- `CONTENT_GUIDELINES.md`
+- `DESIGN.md`
+
+Inspect the existing application, authentication setup, database tables, RLS policies, content pages, and contact inquiry workflow.
+
+Do not assume authentication or database functionality exists without verifying it.
+
+## 2. Admin Authentication
+
+Implement secure administrator authentication using the approved architecture.
+
+Requirements:
+
+- Provide a dedicated admin login route.
+- Only authorized administrators may access the admin system.
+- Protect admin routes on the server, not only through frontend navigation.
+- Verify administrator permissions on every privileged server-side operation.
+- Use secure session handling.
+- Protect against unauthorized access and privilege escalation.
+- Provide logout functionality.
+- Do not allow public registration to create administrator accounts.
+
+If an administrator provisioning method has not been approved, document the required setup instead of creating an insecure default account.
+
+Never hardcode administrator passwords or credentials.
+
+## 3. Admin Dashboard
+
+Create a professional dashboard showing useful operational information:
+
+- Total published articles.
+- Total draft articles.
+- Total contact inquiries.
+- New or unread inquiries.
+- Recently updated content.
+
+Only display metrics supported by real database records.
+
+Do not create fake statistics or sample production data.
+
+## 4. Content Management
+
+Implement management functionality for the existing approved content schema.
+
+Administrators should be able to:
+
+- View content records.
+- Create articles.
+- Edit existing articles.
+- Save drafts.
+- Publish articles.
+- Unpublish articles.
+- Delete content with an appropriate confirmation.
+- Manage article slugs.
+- Manage categories.
+- Manage SEO title and description.
+- Preview content before publication.
+
+Use the existing article detail template and content structure.
+
+Support the content blocks already approved for the public article pages, including:
+
+- Paragraphs.
+- Headings.
+- Lists.
+- Quotes.
+- Images.
+- Code blocks.
+- Links.
+- Tables.
+
+Do not introduce an unnecessarily complex page builder.
+
+## 5. Content Publication Rules
+
+Implement reliable publication behavior:
+
+- Draft content must never appear publicly.
+- Unpublished content must not be publicly accessible through direct URLs.
+- Only published content should appear in public article listings.
+- Publishing or unpublishing must update public visibility correctly.
+- Slugs must be unique.
+- Invalid or duplicate slugs must be rejected safely.
+
+Apply these rules at the server and database access layers.
+
+## 6. Contact Inquiry Management
+
+Create an admin interface for the inquiries stored by Task 28.
+
+Administrators should be able to:
+
+- View inquiries.
+- Open inquiry details.
+- Search inquiries.
+- Filter by status.
+- Filter by project type.
+- View submission dates.
+- Update inquiry status.
+- Add internal administrative notes if supported by the approved schema.
+
+Suggested statuses:
+
+- New
+- In Review
+- Contacted
+- Qualified
+- Closed
+
+Do not expose internal notes or inquiry information to public visitors.
+
+If internal notes require a schema change, create a reviewed migration and maintain the existing security model.
+
+## 7. Media Management
+
+Inspect the existing storage architecture.
+
+If Supabase Storage is already approved and configured, implement a basic media upload workflow for article images.
+
+Requirements:
+
+- Validate file types.
+- Enforce reasonable file-size limits.
+- Use safe file naming.
+- Restrict upload permissions to administrators.
+- Prevent unauthorized deletion or replacement.
+- Store media references consistently.
+
+If storage is not configured, prepare the integration structure and document the required configuration. Do not invent storage credentials or create a new production bucket without authorization.
+
+## 8. Admin UI & Experience
+
+Create a consistent administrative interface with:
+
+- Dashboard navigation.
+- Content management.
+- Article editor.
+- Inquiry management.
+- Responsive layout.
+- Loading states.
+- Empty states.
+- Error handling.
+- Confirmation dialogs for destructive actions.
+
+Keep the admin interface visually consistent with Spudblocks while prioritizing usability and clarity.
+
+## 9. Security Requirements
+
+- Enforce administrator authorization server-side.
+- Preserve RLS on all protected tables.
+- Never trust client-supplied role information.
+- Never expose service-role credentials.
+- Validate all privileged operations.
+- Protect against unauthorized content modification.
+- Protect inquiry records and internal notes.
+- Use safe error messages.
+- Avoid storing secrets in source code.
+- Do not create a public admin registration route.
+
+## 10. Documentation
+
+Create or update `ADMIN_CMS_GUIDE.md` documenting:
+
+- Admin login and authorization.
+- Administrator provisioning.
+- Dashboard functionality.
+- Article creation and publication.
+- Inquiry management.
+- Media upload configuration.
+- Required environment variables.
+- Security architecture.
+- Operational instructions.
+
+Do not include actual secrets or passwords.
+
+## 11. Testing & Verification
+
+Test:
+
+- Unauthorized admin access.
+- Valid administrator login.
+- Logout and session expiration.
+- Article creation and editing.
+- Draft visibility.
+- Publishing and unpublishing.
+- Duplicate slug handling.
+- Article deletion.
+- Inquiry listing and filtering.
+- Inquiry status updates.
+- Internal note privacy.
+- Media upload permissions, if implemented.
+- Public access restrictions.
+
+Run available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+- Relevant automated tests.
+
+Fix issues introduced by this task.
+
+## 12. Scope Restrictions
+
+Do NOT:
+
+- Implement email or lead notifications (Task 30).
+- Build unrelated business management modules.
+- Add public user registration.
+- Invent administrator accounts.
+- Weaken RLS or authentication security.
+- Modify unrelated public page designs.
+- Deploy unapproved production changes.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+

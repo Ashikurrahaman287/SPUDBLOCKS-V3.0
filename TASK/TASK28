@@ -1,0 +1,179 @@
+# TASK 28 — Contact & Project Inquiry System
+
+**Role:** Act as a Senior Full-Stack Engineer specializing in secure web applications, Supabase, and backend API development.
+
+## Objective
+
+Connect the existing Spudblocks Contact page to a real, secure backend so visitors can submit project inquiries and the business can store and manage those inquiries safely.
+
+This task implements the complete contact inquiry submission workflow, using the existing frontend form and approved database schema.
+
+## 1. Inspect Before Editing
+
+Read:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `SUPABASE_SETUP.md`
+- `DATABASE_SCHEMA.md`
+- `CONTENT_GUIDELINES.md`
+
+Inspect the existing Contact page, form components, Supabase clients, database migrations, RLS policies, and server-side architecture.
+
+Reuse existing implementations wherever possible. Do not rebuild the Contact page unnecessarily.
+
+## 2. Backend Submission Endpoint
+
+Implement a secure server-side endpoint for project inquiry submissions.
+
+Requirements:
+
+- Accept only the approved contact form fields.
+- Validate all submitted data on the server.
+- Reject missing or invalid required fields.
+- Validate email format.
+- Enforce reasonable maximum lengths.
+- Validate project type and budget against approved options.
+- Reject unexpected fields where appropriate.
+- Normalize and sanitize input safely.
+- Return consistent success and error responses.
+- Never expose database credentials or internal errors.
+
+Use the backend approach approved in `ARCHITECTURE_DECISION.md`.
+
+## 3. Supabase Database Integration
+
+Connect the submission endpoint to the existing `contact_inquiries` table.
+
+Requirements:
+
+- Store valid inquiries in Supabase.
+- Use server-side credentials only where privileged database access is required.
+- Never expose the service-role key to the browser.
+- Preserve the existing RLS security model.
+- Store inquiry status using the approved database defaults.
+- Handle database failures safely.
+- Prevent accidental duplicate submissions where practical.
+
+Do not change the database schema unless a genuine requirement is discovered. If a schema change is necessary, create a separate migration and document its reason.
+
+## 4. Spam & Abuse Protection
+
+Implement practical protections appropriate to the approved architecture:
+
+- Server-side rate limiting.
+- Honeypot field or equivalent bot detection.
+- Request size limits.
+- Input validation.
+- Safe error handling.
+
+Do not add external CAPTCHA services requiring unapproved accounts or credentials.
+
+Do not claim that the system is fully spam-proof.
+
+## 5. Contact Form Frontend Integration
+
+Connect the existing form to the real backend endpoint.
+
+Implement:
+
+- Submission loading state.
+- Disabled submit button while submitting.
+- Clear field validation feedback.
+- Accessible error messages.
+- Successful submission confirmation only after the server confirms that the inquiry was saved.
+- Recoverable error state if submission fails.
+- Protection against repeated clicks and accidental duplicate submissions.
+
+After successful submission, clear the form appropriately.
+
+Do not expose database errors or technical implementation details to visitors.
+
+## 6. User Experience
+
+Use clear, professional messaging.
+
+Suggested success message:
+
+**"Thank you for reaching out. Your project inquiry has been received."**
+
+Suggested general error message:
+
+**"We couldn't submit your inquiry right now. Please try again shortly."**
+
+Do not promise a response time or follow-up schedule unless officially approved.
+
+## 7. Privacy & Data Handling
+
+- Collect only the fields approved in `PROJECT_REQUIREMENTS.md`.
+- Do not log full inquiry messages or personal information unnecessarily.
+- Do not expose inquiry records through public queries.
+- Do not add public inquiry listing endpoints.
+- Keep all administrative access server-side.
+- Follow the existing RLS policies.
+- Do not invent privacy policy claims.
+
+## 8. Documentation
+
+Create or update `CONTACT_INQUIRY_SYSTEM.md` documenting:
+
+- Submission architecture.
+- API endpoint and request structure.
+- Validation rules.
+- Database storage behavior.
+- Spam protection.
+- Required environment variables.
+- Error handling.
+- Local testing instructions.
+
+Never include real secrets.
+
+## 9. Testing
+
+Test:
+
+- Valid inquiry submission.
+- Missing required fields.
+- Invalid email.
+- Invalid project type.
+- Invalid budget.
+- Excessively long input.
+- Unexpected request fields.
+- Spam/honeypot detection.
+- Rate limiting.
+- Supabase connection failure.
+- Repeated submission attempts.
+- Successful form confirmation.
+- Failed submission recovery.
+
+Verify that anonymous visitors can submit inquiries but cannot read, modify, or delete stored inquiry records.
+
+## 10. Scope Restrictions
+
+Do NOT:
+
+- Build the administrative inquiry dashboard (Task 29).
+- Build the CMS.
+- Implement email notifications or lead management (Task 30).
+- Add public access to inquiry records.
+- Expose privileged Supabase credentials.
+- Modify unrelated corporate pages.
+- Deploy unapproved production changes.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+
+## 11. Final Verification
+
+Run available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+- Relevant automated tests.
+
+Fix issues introduced by this task.
+
+## Completion

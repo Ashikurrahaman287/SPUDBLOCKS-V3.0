@@ -1,0 +1,125 @@
+# TASK 06 — BRAND ASSET INTEGRATION
+
+**Role:** Senior Frontend Engineer and Brand Implementation Specialist  
+**Project:** Spudblocks Corporate Website  
+**Repository:** `E:\SPUDBLOCKS\SPUDBLOCKS-Website-V3\SPUDBLOCKS-V3.0`
+
+## Objective
+
+Integrate Spudblocks' official brand assets into the initialized application while preserving the original brand identity.
+
+This task focuses exclusively on asset organization and integration. Do not begin designing website sections.
+
+## 1. Inspect Existing Assets
+
+Inspect the repository for:
+
+- Official Spudblocks logo.
+- Logo variations.
+- SVG files.
+- PNG files.
+- Transparent logo versions.
+- Favicon assets.
+- Brand illustrations.
+- Existing image assets.
+
+Also inspect the application structure and read `DESIGN.md` and `PROJECT_OVERVIEW.md`.
+
+**Important:** If the official logo files are unavailable, do not recreate or approximate the logo. Report the missing assets and stop the logo integration portion.
+
+## 2. Logo Integration
+
+If official assets are available:
+
+- Preserve the original logo geometry.
+- Preserve its blue-to-purple gradient.
+- Do not distort, recolor, crop, or modify the logo unnecessarily.
+- Identify appropriate logo variants for light and dark backgrounds.
+- Integrate the correct logo into the application's public asset directory.
+- Preserve original source files where practical.
+
+## 3. Asset Organization
+
+Organize available assets into a clean, maintainable structure.
+
+Suggested structure:
+
+```text
+public/
+├── brand/
+│   ├── logo/
+│   ├── icons/
+│   └── illustrations/
+├── images/
+└── favicon/
+```
+
+Adapt this structure to the approved architecture rather than forcing it.
+
+## 4. Favicon and Metadata Assets
+
+If official favicon assets are available:
+
+- Integrate them using the framework's approved conventions.
+- Configure appropriate favicon references.
+- Support the relevant browser icon formats.
+- Avoid generating unofficial brand variations.
+
+Do not create a new social sharing image or marketing artwork in this task.
+
+## 5. Asset Quality
+
+Verify:
+
+- Image dimensions and formats.
+- SVG validity, if applicable.
+- Transparent backgrounds.
+- Appropriate file sizes.
+- Correct asset paths.
+- No broken asset references.
+
+Optimize assets only when doing so does not compromise brand quality.
+
+## 6. Restrictions
+
+- Do not redesign the logo.
+- Do not generate replacement brand assets.
+- Do not build the navigation or footer.
+- Do not create homepage sections.
+- Do not implement design tokens yet.
+- Do not add animations.
+- Do not install unnecessary dependencies.
+- Do not connect Supabase.
+- Do not configure deployment or production infrastructure.
+- Do not delete existing assets or documentation.
+- Preserve all files inside `TASK/`.
+
+## 7. Verification
+
+Verify that:
+
+- Integrated logo files are accessible.
+- Asset paths resolve correctly.
+- The application still starts.
+- Production build succeeds.
+- No existing assets were unintentionally overwritten.
+
+## Expected Result
+
+Official Spudblocks brand assets are correctly organized and integrated into the application.
+
+If assets are missing, document exactly which files are needed instead of inventing replacements.
+
+## Final Report
+
+Report:
+
+1. Assets discovered.
+2. Assets integrated.
+3. Asset directory structure.
+4. Logo variants available.
+5. Favicon status.
+6. Optimization performed.
+7. Build verification results.
+8. Missing assets requiring owner input.
+9. Confirmation that unrelated files were not modified.

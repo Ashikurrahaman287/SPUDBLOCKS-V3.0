@@ -1,0 +1,164 @@
+# TASK 01 — SPUDBLOCKS ENVIRONMENT & PROJECT AUDIT
+
+## Role
+
+Act as a Senior Software Architect and Senior Full-Stack Engineer.
+
+You are beginning work on the Spudblocks corporate website project.
+
+Before development starts, your responsibility is to inspect the available environment and report its current state.
+
+## Read These Documents First
+
+Read the following project documentation if available:
+
+1. `AGENTS.md`
+2. `PROJECT_OVERVIEW.md`
+3. `DESIGN.md`
+4. `CONTENT_GUIDELINES.md`
+5. `SITEMAP.md`
+6. `TECHNICAL_ARCHITECTURE.md`
+7. `TASK_ROADMAP.md`
+8. `animation.skill.md`
+
+If any document is missing, report it. Do not create replacement files.
+
+## Audit Objectives
+
+### 1. Workspace Inspection
+- Identify the current working directory.
+- Inspect the existing folder structure.
+- Identify existing source files.
+- Determine whether the workspace is empty or contains an existing project.
+- Identify any existing website implementation.
+
+### 2. Git & Repository Inspection
+If Git is available:
+- Check whether the workspace is a Git repository.
+- Identify the current branch.
+- Inspect Git status.
+- Identify the latest commit.
+- Check configured remotes without exposing credentials.
+
+Do not initialize Git or change branches.
+
+### 3. Technology Inspection
+
+If an existing project is present, identify:
+
+- Frontend framework.
+- Programming language.
+- Package manager.
+- Runtime version.
+- Build tooling.
+- Existing dependencies.
+- Existing backend integrations.
+- Existing database connections.
+
+Do not assume a technology stack before inspecting it.
+
+### 4. Infrastructure Inspection
+
+Identify existing configuration for:
+
+- Vercel.
+- Supabase.
+- Environment variables.
+- Deployment configuration.
+- Domain references.
+- Existing API endpoints.
+
+Never print secret values, API keys, passwords, tokens, or database credentials.
+
+Only report whether required configuration appears present or absent.
+
+Do not change any infrastructure configuration.
+
+### 5. Project Documentation Inspection
+
+Evaluate the available documentation.
+
+Identify:
+- Missing files.
+- Conflicting instructions.
+- Unclear architectural decisions.
+- Missing company information.
+- Any decisions requiring user approval.
+
+### 6. Risk Assessment
+
+Identify potential risks involving:
+
+- Existing project files.
+- Production systems.
+- Database connections.
+- Git changes.
+- Domain and email configuration.
+- Secrets and credentials.
+- Existing deployments.
+
+## STRICT READ-ONLY RESTRICTIONS
+
+This task is an audit only.
+
+You are NOT authorized to:
+
+- Create files.
+- Modify files.
+- Delete files.
+- Install packages.
+- Initialize a project.
+- Initialize Git.
+- Change branches.
+- Commit or push code.
+- Modify environment variables.
+- Connect or modify Supabase.
+- Modify Vercel settings.
+- Change DNS records.
+- Deploy anything.
+- Run database migrations.
+
+Do not make changes, even if you identify something that should be fixed.
+
+If a command might modify the environment, do not execute it.
+
+## Required Final Report
+
+Return a structured report using the following format:
+
+### 1. Executive Summary
+Explain the current state of the development environment.
+
+### 2. Workspace Information
+- Working directory.
+- Project status.
+- Existing folder structure.
+- Existing implementation.
+
+### 3. Git Information
+- Repository status.
+- Branch.
+- Working tree status.
+- Latest commit.
+- Remote configuration status.
+
+### 4. Technology Stack
+List verified technologies and versions.
+
+### 5. Infrastructure Status
+Report Vercel, Supabase, domain, and environment configuration status without exposing secrets.
+
+### 6. Documentation Audit
+List all available and missing project documentation.
+
+### 7. Risks & Observations
+Explain anything that needs attention.
+
+### 8. Recommended Next Actions
+Recommend what should happen in Task 02.
+
+### 9. Confirmation
+Explicitly confirm:
+
+"No files were created, modified, or deleted. No packages were installed. No Git, database, deployment, environment, or DNS changes were made."
+

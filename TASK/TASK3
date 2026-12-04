@@ -1,0 +1,153 @@
+# TASK 03 — SITEMAP & INFORMATION ARCHITECTURE REVIEW
+
+Act as a Senior UX Architect, Information Architect, and Corporate Website Strategist.
+
+You are working on the Spudblocks corporate website.
+
+Project directory:
+`E:\SPUDBLOCKS\SPUDBLOCKS-Website-V3\SPUDBLOCKS-V3.0`
+
+## Objective
+
+Conduct a comprehensive review of the existing website sitemap and information architecture.
+
+Your task is to evaluate the current `SITEMAP.md` against:
+
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `TASK_ROADMAP.md`
+- `AGENTS.md`
+
+The goal is to produce a clear, logical, scalable website structure that supports Spudblocks' positioning as a global technology company.
+
+## 1. Inspect Before Making Decisions
+
+Read all relevant documentation.
+
+Evaluate:
+
+- Existing page hierarchy.
+- Main navigation structure.
+- Footer navigation.
+- URL and slug conventions.
+- Parent-child page relationships.
+- User journeys.
+- Call-to-action placement.
+- Content discoverability.
+- SEO implications.
+- MVP versus future pages.
+
+Do not assume the existing sitemap is correct.
+
+## 2. Evaluate the Proposed Website Structure
+
+Consider the following potential sections:
+
+- Home
+- About
+- Capabilities
+  - AI & Automation
+  - Software Engineering
+  - Cybersecurity
+- Industries
+- Work / Portfolio
+- Insights
+- Careers
+- Contact
+
+These are candidates for evaluation, not mandatory instructions to include every section in the MVP.
+
+Determine which pages genuinely support the initial launch and which should be deferred.
+
+## 3. Define the Navigation Architecture
+
+Recommend:
+
+- Primary desktop navigation.
+- Capabilities dropdown or mega-menu structure.
+- Mobile navigation hierarchy.
+- Footer navigation groups.
+- Primary and secondary CTA destinations.
+- Breadcrumb requirements where appropriate.
+
+Avoid unnecessarily complicated navigation.
+
+## 4. Define the Page Hierarchy and URL Structure
+
+For every recommended page, specify:
+
+- Page name.
+- Proposed URL.
+- Parent page, if applicable.
+- Purpose.
+- Primary audience.
+- Main content sections.
+- Primary CTA.
+- Release phase: MVP, Phase 2, or Future.
+
+Use consistent lowercase, descriptive, hyphen-separated URLs.
+
+## 5. Review Visitor Journeys
+
+Map the main journeys:
+
+- First-time visitor to company understanding.
+- Prospective client to project inquiry.
+- Visitor to capability discovery.
+- Business partner to contact.
+- Job applicant to application route.
+- Visitor to Insights content discovery.
+
+Identify unnecessary navigation steps and opportunities to improve conversion.
+
+## 6. Deliverable
+
+Create a new document in the repository root:
+
+`SITEMAP_REVIEW.md`
+
+It must contain:
+
+1. Executive assessment of the current sitemap.
+2. Problems, inconsistencies, and improvement opportunities.
+3. Recommended sitemap.
+4. Desktop navigation structure.
+5. Mobile navigation structure.
+6. Footer architecture.
+7. Page-by-page hierarchy and URL recommendations.
+8. Visitor journey analysis.
+9. MVP, Phase 2, and Future classification.
+10. Open questions and decisions requiring my approval.
+
+Include a Mermaid diagram showing the recommended website hierarchy.
+
+## 7. Strict Restrictions
+
+- Do not modify the existing `SITEMAP.md`.
+- Do not modify `PROJECT_REQUIREMENTS.md` or any other existing document.
+- Do not initialize a framework.
+- Do not write application code.
+- Do not install packages.
+- Do not modify Git branches, commits, or repository configuration.
+- Do not configure Vercel, Supabase, DNS, domain, email, or deployment.
+- Do not invent company information, projects, clients, testimonials, or contact details.
+- Preserve all existing untracked files inside `TASK/`.
+
+This task is an information architecture review only.
+
+## 8. Final Report
+
+After completing the review, report:
+
+- Whether the current sitemap was suitable.
+- The major improvements recommended.
+- The proposed MVP page structure.
+- Pages recommended for later phases.
+- Any conflicts with `PROJECT_REQUIREMENTS.md`.
+- Decisions requiring my approval.
+- Confirmation that `SITEMAP_REVIEW.md` was created.
+- Confirmation that no other files or infrastructure were changed.
+

@@ -1,0 +1,168 @@
+# TASK 30 — Notifications & Lead Management
+
+**Role:** Act as a Senior Full-Stack Engineer and Backend Automation Architect.
+
+## Objective
+
+Implement a reliable notification and lead management workflow for Spudblocks so that new project inquiries are surfaced to administrators and can be tracked through their lifecycle.
+
+Use the existing Contact Inquiry System, Supabase database, and Admin CMS developed in previous tasks.
+
+## 1. Inspect Before Editing
+
+Read:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `ARCHITECTURE_DECISION.md`
+- `SUPABASE_SETUP.md`
+- `DATABASE_SCHEMA.md`
+- `CONTACT_INQUIRY_SYSTEM.md`
+- `ADMIN_CMS_GUIDE.md`
+
+Inspect the existing contact submission endpoint, inquiry database schema, admin authentication, inquiry management interface, and environment configuration.
+
+Reuse existing infrastructure. Do not rebuild completed features.
+
+## 2. New Inquiry Notifications
+
+Implement an administrator notification whenever a valid new project inquiry is successfully stored.
+
+Requirements:
+
+- Trigger notifications only after successful database persistence.
+- Include the inquiry reference ID.
+- Include the project type and submission timestamp.
+- Provide a secure link or route to the admin inquiry details.
+- Do not include the full inquiry message or unnecessary personal information in notification content.
+- Never expose private inquiry information to unauthorized recipients.
+
+## 3. Email Notification Integration
+
+Inspect the existing project configuration for an approved email provider.
+
+If an email provider and credentials are already configured, implement notification delivery using that provider.
+
+If no provider is configured:
+
+- Design a provider-independent notification service.
+- Document the required provider configuration.
+- Use environment variables for credentials.
+- Do not invent API keys, sender addresses, or email accounts.
+- Do not claim notifications are active until delivery is configured and verified.
+
+Create a professional notification email template consistent with Spudblocks branding.
+
+Suggested subject:
+
+**New Project Inquiry — Spudblocks**
+
+## 4. Lead Management Improvements
+
+Improve the existing admin inquiry workflow.
+
+Support:
+
+- New inquiry identification.
+- Inquiry status tracking.
+- Status change timestamps where appropriate.
+- Search and filtering.
+- Inquiry detail access.
+- Internal administrative notes, if already supported.
+- Clear visual distinction between new and previously reviewed inquiries.
+
+Preserve existing statuses unless a justified improvement is required.
+
+Do not create a duplicate inquiry management system.
+
+## 5. Notification Reliability
+
+Implement safe notification behavior:
+
+- Prevent notification attempts before inquiry persistence.
+- Handle provider failures gracefully.
+- Log delivery outcomes without logging sensitive inquiry content.
+- Avoid duplicate notifications during retries.
+- Do not fail a successfully stored inquiry because email delivery fails.
+- Use a reliable retry strategy if supported by the existing infrastructure.
+- Make notification failures visible to authorized administrators where practical.
+
+If a notification queue or delivery log requires additional database tables, create reviewed migrations and preserve RLS.
+
+## 6. Security
+
+- Keep email credentials server-side.
+- Never expose provider API keys to browser code.
+- Restrict notification configuration to trusted server-side environments.
+- Prevent unauthorized users from viewing notification logs.
+- Avoid exposing recipient addresses or private inquiry details publicly.
+- Validate notification-related inputs.
+- Protect against duplicate processing.
+
+## 7. Configuration
+
+Document environment variables required by the selected provider, such as:
+
+- Provider API key.
+- Verified sender address.
+- Notification recipient address.
+- Application base URL.
+
+Use placeholders in `.env.example`.
+
+Do not commit actual credentials.
+
+## 8. Documentation
+
+Create or update `NOTIFICATION_LEAD_MANAGEMENT.md` documenting:
+
+- Notification architecture.
+- Email provider integration.
+- Trigger behavior.
+- Delivery and retry behavior.
+- Failure handling.
+- Lead status lifecycle.
+- Environment configuration.
+- Testing instructions.
+- Any configuration still requiring authorization.
+
+## 9. Testing
+
+Test:
+
+- New inquiry successfully saved.
+- Notification triggered after successful persistence.
+- Database failure prevents notification.
+- Email provider failure does not lose an inquiry.
+- Duplicate processing does not send duplicate notifications.
+- Unauthorized users cannot access notification logs.
+- Inquiry status updates.
+- Search and filtering.
+- Missing email configuration.
+- Safe handling of provider errors.
+
+Run available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+- Relevant automated tests.
+
+Fix issues introduced by this task.
+
+## 10. Scope Restrictions
+
+Do NOT:
+
+- Introduce an unapproved paid email provider.
+- Invent sender or recipient email addresses.
+- Send test emails to real recipients without authorization.
+- Expose API credentials.
+- Rebuild the Contact page or Admin CMS.
+- Add unrelated CRM or sales functionality.
+- Modify production infrastructure without authorization.
+- Modify or remove existing documentation unnecessarily.
+- Modify or remove anything inside `TASK/`.
+

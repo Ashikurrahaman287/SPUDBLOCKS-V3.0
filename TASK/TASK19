@@ -1,0 +1,167 @@
+# TASK 19 — Cybersecurity Service Page
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer specializing in cybersecurity and enterprise technology websites.
+
+## Objective
+Design and implement the Spudblocks Cybersecurity service page, communicating its security-first engineering philosophy, cybersecurity capabilities, and approach to building more secure digital environments.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage, About page, AI & Automation page, Software Engineering page, routing structure, shared components, and design system.
+
+Reuse existing implementations. Do not duplicate components or styles.
+
+## 2. Page Structure
+
+### A. Service Hero
+
+**Eyebrow:** CYBERSECURITY
+
+**Headline:** Security at the Core of Every Solution.
+
+**Description:**
+We focus on building and strengthening secure digital environments through security-conscious engineering and technology practices.
+
+**Primary CTA:** Discuss Your Security Needs
+
+Link to the approved Contact route.
+
+**Secondary CTA:** Explore Our Capabilities
+
+Link to the capabilities section or route.
+
+Create a sophisticated visual representing digital trust, secure architecture, interconnected systems, or protected infrastructure.
+
+### B. Introduction
+
+Explain why security must be considered throughout the technology lifecycle rather than treated as an afterthought.
+
+Communicate the importance of protecting digital systems, reducing avoidable risks, and building dependable technology.
+
+Avoid fear-based marketing.
+
+### C. Cybersecurity Capabilities
+
+Present the following capability categories:
+
+1. **Application Security** — Security-conscious practices for designing, developing, and maintaining applications.
+2. **Security Assessment** — Identifying potential weaknesses and reviewing security risks within digital systems.
+3. **Infrastructure Security** — Improving the security posture of application and infrastructure environments.
+4. **Secure Software Engineering** — Integrating security considerations into software architecture and development.
+5. **Security Monitoring & Readiness** — Supporting visibility, preparedness, and continuous attention to security risks.
+6. **Security Consulting** — Helping organizations understand security challenges and identify practical improvement priorities.
+
+Present these as capability areas, not proof of completed security engagements or certifications.
+
+Do not claim penetration-testing certifications, compliance certifications, regulatory approvals, or guaranteed protection unless verified information exists.
+
+### D. Security Principles
+
+Present these principles:
+
+- **Security by Design:** Consider security from the beginning.
+- **Least Privilege:** Limit access to what is necessary.
+- **Defense in Depth:** Avoid relying on a single security control.
+- **Continuous Improvement:** Revisit security as systems and threats evolve.
+- **Privacy & Integrity:** Treat data protection and system integrity as essential engineering concerns.
+
+### E. Our Security Approach
+
+Present a clear sequence:
+
+1. Understand the environment and requirements.
+2. Identify potential risks.
+3. Prioritize security improvements.
+4. Engineer appropriate safeguards.
+5. Review and improve over time.
+
+Avoid presenting this as a certified framework or guaranteed security process.
+
+### F. Related Capabilities
+
+Introduce links to:
+
+- AI & Automation.
+- Software Engineering.
+
+Explain how intelligent systems and software products need security-conscious engineering foundations.
+
+### G. Final CTA
+
+**Headline:** Build With Security in Mind.
+
+**Description:** Let's discuss how security-conscious engineering can strengthen your digital environment and support your business goals.
+
+**CTA:** Start a Conversation
+
+Link to the Contact route.
+
+## 3. Visual Direction
+
+Follow the approved Spudblocks identity:
+
+- Modern Enterprise foundation.
+- Selected futuristic technology elements.
+- Brand navy, blue, and purple.
+- Strong editorial typography.
+- Clean layouts and meaningful whitespace.
+- Abstract security architecture, connected nodes, and subtle protection-inspired graphics.
+- Restrained animation and transitions.
+
+Avoid cliché hacker imagery, hooded figures, glowing padlocks everywhere, fear-based visuals, excessive neon, and fake security dashboards.
+
+## 4. Responsive & Accessibility Requirements
+
+- Support mobile, tablet, and desktop.
+- Prevent horizontal overflow.
+- Use semantic HTML.
+- Ensure accessible links and keyboard focus.
+- Maintain readable typography and sufficient contrast.
+- Respect `prefers-reduced-motion`.
+
+## 5. Technical Requirements
+
+- Reuse shared components and layout utilities.
+- Keep sections modular and maintainable.
+- Follow existing route conventions.
+- Optimize visual assets.
+- Avoid unnecessary dependencies.
+- Do not introduce backend functionality.
+
+## 6. Scope Restrictions
+
+Do NOT:
+
+- Redesign existing homepage or About sections.
+- Redesign the AI & Automation or Software Engineering pages.
+- Build the Industries page.
+- Add fabricated clients, security incidents, testimonials, metrics, or certifications.
+- Implement actual security scanning or penetration-testing tools.
+- Integrate Supabase, APIs, or authentication.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 7. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+
+
+

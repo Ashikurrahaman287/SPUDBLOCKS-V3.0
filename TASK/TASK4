@@ -1,0 +1,162 @@
+# TASK 04 — TECHNICAL ARCHITECTURE & TECHNOLOGY STACK APPROVAL
+
+**Role:** Senior Software Architect and Technology Strategist
+
+**Project:** Spudblocks Corporate Website  
+**Repository:** `E:\SPUDBLOCKS\SPUDBLOCKS-Website-V3\SPUDBLOCKS-V3.0`
+
+## Objective
+
+Evaluate and finalize the technical architecture and technology stack for the Spudblocks corporate website before any application development begins.
+
+This task is strictly for architecture planning and documentation.
+
+## 1. Read Existing Documentation
+
+Review:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `SITEMAP_REVIEW.md` (if available)
+- `TECHNICAL_ARCHITECTURE.md`
+- `TASK_ROADMAP.md`
+- `animation.skill.md`
+
+Do not assume decisions that have not been approved.
+
+## 2. Evaluate and Recommend the Technology Stack
+
+Evaluate suitable options for:
+
+**Frontend**
+- Next.js
+- React
+- TypeScript
+
+**Styling**
+- Tailwind CSS
+- CSS Modules or another justified approach
+
+**Animation**
+- Motion for React
+- CSS animations
+- Three.js / React Three Fiber only where genuinely necessary
+
+**Backend**
+- Next.js server-side capabilities or an appropriate alternative
+- Secure API architecture
+
+**Database and Backend Services**
+- Supabase
+- PostgreSQL
+- Supabase Storage, if required
+- Supabase Auth, if required
+
+**Hosting and Deployment**
+- Vercel
+- Preview and production environments
+
+Explain the advantages, disadvantages, compatibility, complexity, maintenance implications, and cost considerations of relevant choices.
+
+## 3. Define the Recommended Architecture
+
+Document:
+
+- Overall application architecture.
+- Frontend and backend boundaries.
+- Routing strategy.
+- Component architecture.
+- Design system implementation.
+- Server-side operations.
+- Database access strategy.
+- Authentication requirements for future administration.
+- Contact inquiry processing.
+- File and image management.
+- SEO and metadata architecture.
+- Error handling and logging.
+- Security boundaries.
+- Environment variable strategy.
+- Deployment architecture.
+
+Include an architecture diagram using Mermaid.
+
+## 4. Define the Proposed Project Structure
+
+Recommend a scalable folder structure for the application.
+
+Explain the purpose of important directories and files.
+
+Do not create these directories or files yet.
+
+## 5. Define Security Architecture
+
+Address:
+
+- Server-side validation.
+- Supabase Row Level Security.
+- Service-role key protection.
+- Public versus privileged database access.
+- API abuse protection and rate limiting.
+- Secure administrator authentication for future CMS.
+- Environment secret management.
+- Database migration practices.
+
+## 6. Define Development Standards
+
+Specify:
+
+- TypeScript standards.
+- Component conventions.
+- Naming conventions.
+- Code organization.
+- Error handling.
+- Form validation.
+- Accessibility standards.
+- Responsive development.
+- Animation implementation standards.
+- Testing strategy.
+- Build and deployment checks.
+
+## 7. Deliverable
+
+Create a new root-level document:
+
+`ARCHITECTURE_DECISION.md`
+
+It must include:
+
+1. Executive recommendation.
+2. Technology comparison.
+3. Final recommended technology stack.
+4. Application architecture.
+5. Frontend/backend responsibilities.
+6. Proposed folder structure.
+7. Database and Supabase strategy.
+8. Security architecture.
+9. Animation and visual implementation strategy.
+10. Development standards.
+11. Deployment strategy.
+12. Risks and trade-offs.
+13. Decisions requiring owner approval.
+
+## 8. Restrictions
+
+- Do not initialize the application.
+- Do not install dependencies.
+- Do not create source-code files.
+- Do not modify existing documentation.
+- Do not modify Git configuration or branches.
+- Do not configure Vercel, Supabase, DNS, email, or deployment.
+- Do not create databases or migrations.
+- Preserve all existing files, including untracked files inside `TASK/`.
+
+## Expected Result
+
+Only `ARCHITECTURE_DECISION.md` should be created.
+
+The document must contain a clear, technically justified recommendation rather than an unnecessarily complicated enterprise architecture.
+

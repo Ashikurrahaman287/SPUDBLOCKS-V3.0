@@ -1,0 +1,202 @@
+# TASK 25 — Careers & Contact Pages
+
+**Role:** Act as a Senior UI/UX Designer, Frontend Architect, and Senior Frontend Engineer.
+
+## Objective
+Complete the remaining core corporate pages by implementing the Spudblocks Careers and Contact pages.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `SITEMAP_REVIEW.md`
+- `ARCHITECTURE_DECISION.md`
+
+Inspect the existing homepage, About page, service pages, Industries, Portfolio, Case Studies, Insights, and article detail system.
+
+Reuse existing components, layouts, and styles. Do not duplicate implementations.
+
+# Part A — Careers Page
+
+## 2. Careers Hero
+
+**Eyebrow:** CAREERS AT SPUDBLOCKS
+
+**Headline:** Build the Future With Us.
+
+**Description:**
+We're interested in people who think deeply, build thoughtfully, and believe technology can solve meaningful problems.
+
+Create a premium, welcoming hero consistent with the Spudblocks identity.
+
+## 3. Our Culture & Values
+
+Present the working principles:
+
+- Curiosity and continuous learning.
+- Engineering excellence.
+- Ownership and accountability.
+- Collaboration and integrity.
+- Security-conscious thinking.
+- A global technology mindset.
+
+Keep descriptions realistic. Do not invent company culture policies or employee benefits.
+
+## 4. Opportunities Section
+
+Create a reusable job listing structure supporting:
+
+- Job title.
+- Department.
+- Employment type.
+- Location or remote status.
+- Short description.
+- Requirements.
+- Application link.
+
+**Important:** Do not invent open positions, salaries, employee benefits, office locations, or hiring claims.
+
+If no verified vacancies exist, show an honest empty state:
+
+**"No open positions at the moment."**
+
+Supporting text:
+
+"We're always interested in connecting with thoughtful people who share our passion for technology and engineering."
+
+Do not create a non-functional application form.
+
+## 5. Careers CTA
+
+**Headline:** Interested in Working Together?
+
+**CTA:** Contact Spudblocks
+
+Link to the Contact page.
+
+# Part B — Contact Page
+
+## 6. Contact Hero
+
+**Eyebrow:** CONTACT SPUDBLOCKS
+
+**Headline:** Let's Start a Conversation.
+
+**Description:**
+Have a project, a technical challenge, or an idea worth exploring? Tell us what you're working on. We'd like to hear from you.
+
+## 7. Contact Information
+
+Create a clean contact information section.
+
+Use only verified contact details available in the project documentation or existing approved configuration.
+
+Do not invent:
+- Phone numbers.
+- Office addresses.
+- Business hours.
+- Social media accounts.
+- Email addresses.
+
+If a contact detail has not been confirmed, omit it or clearly mark it for configuration rather than publishing fabricated information.
+
+## 8. Project Inquiry Form — Frontend Only
+
+Create the contact form interface with these fields:
+
+1. Full Name — required.
+2. Work Email — required.
+3. Company — optional.
+4. Project Type — required.
+5. Budget — optional.
+6. Project Message — required.
+
+Project Type options:
+- AI & Automation
+- Software Engineering
+- Cybersecurity
+- Technology Consulting
+- Other
+
+Budget options may include:
+- Not decided yet
+- Under $5,000
+- $5,000–$15,000
+- $15,000–$50,000
+- $50,000+
+
+Requirements:
+- Clear labels and placeholders.
+- Client-side required-field validation.
+- Email format validation.
+- Accessible error messages.
+- Submission loading state only when a real submission action exists.
+- Clear privacy-conscious messaging.
+
+**Important:** This task is frontend only. Do not create a fake success message or pretend inquiries are being delivered. If backend submission is not available, make the form clearly indicate that submission functionality will be connected in the backend phase.
+
+Keep the form ready for Task 28 backend integration.
+
+## 9. Final CTA
+
+Create a simple closing section encouraging visitors to connect with Spudblocks.
+
+Avoid unnecessary duplication of the contact form.
+
+# Part C — Design & Technical Requirements
+
+## 10. Visual Direction
+
+Follow the approved Spudblocks identity:
+
+- Modern Enterprise foundation.
+- Selected futuristic technology elements.
+- Brand navy, blue, purple, and neutral surfaces.
+- Strong typography and generous whitespace.
+- Professional form styling.
+- Subtle visual details and restrained motion.
+
+## 11. Responsive & Accessibility
+
+- Support mobile, tablet, and desktop.
+- Use responsive layouts.
+- Prevent horizontal overflow.
+- Use semantic HTML.
+- Associate labels with inputs.
+- Ensure keyboard accessibility.
+- Provide visible focus and validation states.
+- Maintain sufficient color contrast.
+- Respect `prefers-reduced-motion`.
+
+## 12. Scope Restrictions
+
+Do NOT:
+
+- Invent job vacancies or employee benefits.
+- Invent contact information.
+- Connect the contact form to a backend.
+- Integrate Supabase or APIs.
+- Implement CMS or admin functionality.
+- Redesign previously completed pages.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 13. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Verify both routes and their responsive behavior.
+
+Fix issues introduced by this task.
+

@@ -1,0 +1,159 @@
+# TASK 21 — Portfolio Listing Page
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer specializing in premium technology portfolios.
+
+## Objective
+Design and implement the Spudblocks Portfolio page, creating a professional structure for showcasing verified projects, engineering work, and future case studies.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage, About page, service pages, Industries page, shared components, and routing structure.
+
+Reuse existing implementations. Do not duplicate components or styles.
+
+## 2. Page Structure
+
+### A. Portfolio Hero
+
+**Eyebrow:** OUR WORK
+
+**Headline:** Engineering Ideas Into Digital Solutions.
+
+**Description:**
+Explore the work, ideas, and engineering projects that represent our approach to building intelligent, reliable, and secure technology.
+
+Use a premium editorial layout consistent with the Spudblocks identity.
+
+### B. Portfolio Introduction
+
+Create a short introduction explaining that the portfolio will showcase selected software, AI, automation, and security-related work.
+
+Do not imply that unpublished or hypothetical work has already been completed.
+
+### C. Portfolio Categories
+
+Prepare a filter structure for:
+
+- All Work
+- AI & Automation
+- Software Engineering
+- Cybersecurity
+
+Requirements:
+- Filters must work if real project data exists.
+- Use accessible buttons or controls.
+- Clearly show the active filter.
+- Ensure keyboard accessibility.
+- Avoid unnecessary filtering dependencies.
+
+### D. Project Listing Structure
+
+Create a reusable project-card component supporting:
+
+- Project title.
+- Short description.
+- Project category.
+- Project image or visual.
+- Technology labels, only when verified.
+- Link to the corresponding case study, when available.
+
+Use a maintainable data-driven structure.
+
+**Critical content rule:**
+
+Do not invent:
+- Client names or logos.
+- Completed projects.
+- Project screenshots.
+- Project outcomes.
+- Performance metrics.
+- Testimonials.
+- Technologies used in specific projects.
+
+If no verified portfolio projects exist, show a polished and honest empty state:
+
+**"Our selected work is coming soon."**
+
+Supporting text:
+
+"We're preparing a closer look at the ideas, engineering, and solutions behind Spudblocks."
+
+Do not populate the page with fake project cards just to fill space.
+
+### E. Project Inquiry CTA
+
+**Headline:** Have a Project in Mind?
+
+**Description:** Let's discuss your next technology challenge and explore what we can build together.
+
+**CTA:** Start a Conversation
+
+Link to the Contact route.
+
+## 3. Visual Direction
+
+Follow the approved Spudblocks design:
+
+- Modern Enterprise foundation.
+- Selected futuristic technology elements.
+- Premium editorial typography.
+- Brand navy, blue, purple, and neutral surfaces.
+- Structured project grids.
+- Subtle image treatments and hover interactions.
+- Consistent spacing and visual hierarchy.
+
+Avoid generic stock images, fabricated product screenshots, fake case studies, excessive gradients, and decorative clutter.
+
+## 4. Responsive & Accessibility Requirements
+
+- Support mobile, tablet, and desktop.
+- Use responsive project grids.
+- Prevent horizontal overflow.
+- Ensure accessible filter controls.
+- Provide visible focus states.
+- Use semantic HTML.
+- Respect `prefers-reduced-motion`.
+
+## 5. Technical Requirements
+
+- Reuse shared components and layout utilities.
+- Keep project cards and data structures reusable.
+- Follow existing route conventions.
+- Prepare the data structure for future CMS integration.
+- Optimize project images when available.
+- Avoid unnecessary dependencies.
+- Do not introduce backend functionality.
+
+## 6. Scope Restrictions
+
+Do NOT:
+
+- Build individual case study pages (Task 22).
+- Add fake portfolio projects.
+- Implement a CMS or admin panel.
+- Integrate Supabase or APIs.
+- Redesign existing homepage or corporate pages.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 7. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.

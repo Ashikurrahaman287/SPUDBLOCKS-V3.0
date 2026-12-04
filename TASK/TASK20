@@ -1,0 +1,181 @@
+# TASK 20 — Industries Page
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer specializing in corporate technology websites.
+
+## Objective
+Design and implement the Spudblocks Industries page, explaining how its technology capabilities can address challenges across different business sectors.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage, About page, three service pages, shared components, routing structure, and design system.
+
+Reuse existing implementations. Do not duplicate components or styles.
+
+## 2. Page Structure
+
+### A. Industries Hero
+
+**Eyebrow:** INDUSTRIES
+
+**Headline:** Technology for Every Ambitious Industry.
+
+**Description:**
+Different industries face different challenges. We bring together intelligent engineering, software innovation, and security-conscious thinking to help businesses explore better technology solutions.
+
+**Primary CTA:** Discuss Your Industry
+
+Link to the approved Contact route.
+
+### B. Industry Introduction
+
+Explain that Spudblocks approaches industry challenges by understanding business requirements and applying suitable technology rather than forcing the same solution everywhere.
+
+### C. Industry Categories
+
+Create dedicated, visually distinctive sections or cards for:
+
+#### 1. Financial Services
+Potential technology areas:
+- Secure financial applications.
+- Workflow automation.
+- Data processing and reporting.
+- System integration.
+
+#### 2. Healthcare
+Potential technology areas:
+- Healthcare software platforms.
+- Administrative workflow automation.
+- Secure information systems.
+- Digital service experiences.
+
+#### 3. Education
+Potential technology areas:
+- Learning platforms.
+- Education management systems.
+- Intelligent learning tools.
+- Digital administration workflows.
+
+#### 4. E-commerce & Retail
+Potential technology areas:
+- E-commerce platforms.
+- Inventory and operational systems.
+- Workflow automation.
+- Customer-facing digital experiences.
+
+#### 5. Technology & SaaS
+Potential technology areas:
+- SaaS product engineering.
+- API and system integration.
+- Cloud-oriented application architecture.
+- Software modernization.
+
+#### 6. Enterprise & Professional Services
+Potential technology areas:
+- Internal business applications.
+- Process automation.
+- Data-driven tools.
+- Secure digital infrastructure.
+
+For every industry:
+- Explain relevant challenges or opportunities.
+- Show relevant technology applications.
+- Connect naturally to one or more Spudblocks capabilities.
+- Provide a clear route to discuss a project.
+
+**Important:** These are target industry areas and illustrative applications. Do not claim existing clients, completed projects, industry experience, partnerships, or regulatory compliance without verified evidence.
+
+### D. Cross-Industry Technology Capabilities
+
+Introduce the three pillars:
+
+- AI & Automation.
+- Software Engineering.
+- Cybersecurity.
+
+Link each to its respective service page.
+
+### E. Industry Engagement Approach
+
+Present four steps:
+
+1. Understand the industry context.
+2. Identify the actual business challenge.
+3. Design an appropriate technology solution.
+4. Engineer and improve the solution.
+
+### F. Final CTA
+
+**Headline:** Let's Solve Your Industry's Next Challenge.
+
+**Description:** Tell us about your business and the technology challenges you want to solve.
+
+**CTA:** Start a Conversation
+
+Link to the Contact route.
+
+## 3. Visual Direction
+
+Follow the approved Modern Enterprise + Futuristic Technology direction.
+
+Use:
+- Brand navy, blue, purple, and neutral surfaces.
+- Strong editorial typography.
+- Clean responsive grids.
+- Industry-relevant abstract visuals.
+- Consistent iconography.
+- Restrained gradients and motion.
+
+Avoid generic corporate stock imagery, fake client logos, fabricated case studies, and excessive decoration.
+
+## 4. Responsive & Accessibility Requirements
+
+- Support mobile, tablet, and desktop.
+- Use responsive grids and layouts.
+- Prevent horizontal overflow.
+- Use semantic HTML.
+- Ensure keyboard accessibility and visible focus states.
+- Maintain sufficient color contrast.
+- Respect `prefers-reduced-motion`.
+
+## 5. Technical Requirements
+
+- Reuse shared components and layout utilities.
+- Keep industry sections modular and maintainable.
+- Follow existing route conventions.
+- Optimize added visual assets.
+- Avoid unnecessary dependencies.
+- Do not introduce backend functionality.
+
+## 6. Scope Restrictions
+
+Do NOT:
+
+- Redesign the homepage or existing service pages.
+- Build individual industry detail pages unless explicitly included in the approved sitemap.
+- Add fabricated clients, statistics, testimonials, certifications, or case studies.
+- Integrate Supabase, APIs, or authentication.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 7. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+

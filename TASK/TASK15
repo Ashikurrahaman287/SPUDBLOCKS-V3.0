@@ -1,0 +1,126 @@
+# TASK 15 — Engineering Approach, Insights & Final CTA
+
+**Role:** Act as a Senior UI/UX Designer and Senior Frontend Engineer.
+
+## Objective
+Complete the remaining homepage sections: Engineering Approach, Insights, and Final Call-to-Action.
+
+## 1. Inspect Before Editing
+
+Read and follow:
+
+- `AGENTS.md`
+- `PROJECT_OVERVIEW.md`
+- `PROJECT_REQUIREMENTS.md`
+- `DESIGN.md`
+- `CONTENT_GUIDELINES.md`
+- `SITEMAP.md`
+- `ARCHITECTURE_DECISION.md`
+- `animation.skill.md`
+
+Inspect the existing homepage and Tasks 11–14.
+
+Reuse existing components and design patterns. Do not rebuild completed sections.
+
+## 2. Engineering Approach Section
+
+Create a section explaining how Spudblocks approaches technology challenges.
+
+Use these four principles:
+
+1. **Understand** — Understand the business, its challenges, and the actual problem to solve.
+2. **Architect** — Plan the right technical approach with scalability, reliability, and security in mind.
+3. **Engineer** — Build thoughtful, maintainable solutions through disciplined engineering.
+4. **Evolve** — Improve, refine, and adapt solutions as business needs change.
+
+Requirements:
+- Present the four principles in a visually engaging sequence.
+- Use clear typography and concise descriptions.
+- Create a logical visual connection between the stages.
+- Use subtle motion or visual details where appropriate.
+- Avoid unsupported claims about formal company processes or certifications.
+
+## 3. Insights Section
+
+Create a homepage section introducing the future Spudblocks Insights / Articles area.
+
+Requirements:
+- Section heading: **Ideas. Insights. Engineering.**
+- Supporting description about sharing perspectives on AI, software engineering, cybersecurity, and technology.
+- Create a reusable article-card structure.
+- Include title, category, short description, and publication date only when verified article data exists.
+- Link to the Insights route if defined in the sitemap.
+
+Do not invent published articles, authors, dates, or research findings.
+
+If no verified articles exist, show an honest empty state introducing the upcoming Insights publication.
+
+Structure the section so real article data can be connected later.
+
+## 4. Final Call-to-Action Section
+
+Create a strong closing section that encourages visitors to start a conversation with Spudblocks.
+
+**Headline:** Have a Challenge Worth Engineering?
+
+**Description:** Let's discuss how intelligent technology, thoughtful software engineering, and security-conscious solutions can help move your business forward.
+
+**Primary CTA:** Start a Conversation
+
+Link to the approved Contact route.
+
+**Secondary CTA:** Explore Our Capabilities
+
+Link to the capabilities section or route.
+
+Requirements:
+- Strong visual hierarchy.
+- Premium brand treatment.
+- Clear CTA contrast.
+- Responsive layout.
+- Accessible interaction states.
+
+## 5. Visual Direction
+
+Follow the approved Modern Enterprise + Futuristic Technology direction.
+
+Use:
+- Brand navy, blue, purple, and neutral surfaces.
+- Strong editorial typography.
+- Consistent spacing and layout.
+- Subtle gradients and geometric accents.
+- Restrained transitions and motion.
+
+Avoid excessive neon, generic stock imagery, excessive glassmorphism, and unnecessary decoration.
+
+## 6. Responsive & Accessibility Requirements
+
+- Support mobile, tablet, and desktop.
+- Prevent horizontal overflow.
+- Maintain readable text and clear hierarchy.
+- Use semantic HTML.
+- Ensure keyboard accessibility and visible focus states.
+- Respect `prefers-reduced-motion`.
+
+## 7. Scope Restrictions
+
+Do NOT:
+- Redesign previously completed homepage sections.
+- Build detailed Insights or article pages.
+- Build the Contact page itself.
+- Add fabricated articles, authors, dates, or statistics.
+- Integrate Supabase, APIs, or backend functionality.
+- Configure production deployment.
+- Modify or remove existing documentation.
+- Modify or remove anything inside `TASK/`.
+
+## 8. Verification
+
+Run the available:
+
+- Production build.
+- TypeScript checks.
+- Lint checks.
+
+Fix issues introduced by this task.
+
