@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Reveal } from "@/components/motion/Reveal";
 
 const perspectives = [
   {
@@ -25,23 +26,27 @@ export function NewsSection() {
 
   return (
     <section className="news-section" aria-labelledby="news-title">
-      <div className="news-heading">
-        <div>
-          <p className="eyebrow">2026 Technical Perspectives</p>
-          <h2 id="news-title">Engineering questions worth working through.</h2>
+      <Reveal>
+        <div className="news-heading">
+          <div>
+            <p className="eyebrow">2026 Technical Perspectives</p>
+            <h2 id="news-title">Engineering questions worth working through.</h2>
+          </div>
+          <Link className="news-heading-note" href="/insights">Explore All Articles <span aria-hidden="true">↗</span></Link>
         </div>
-        <p className="news-heading-note">Topics from our current engineering focus</p>
-      </div>
+      </Reveal>
 
       <div className="news-list">
-        {perspectives.map((perspective) => (
-          <article className="news-item" key={perspective.number}>
-            <div className="news-content">
-              <p className="news-category"><span>{perspective.number}</span>{perspective.category}</p>
-              <h3>{perspective.title}</h3>
-              <p>{perspective.summary}</p>
-            </div>
-          </article>
+        {perspectives.map((perspective, index) => (
+          <Reveal key={perspective.number} delay={index * 0.07}>
+            <article className="news-item">
+              <div className="news-content">
+                <p className="news-category"><span>{perspective.number}</span>{perspective.category}</p>
+                <h3>{perspective.title}</h3>
+                <p>{perspective.summary}</p>
+              </div>
+            </article>
+          </Reveal>
         ))}
       </div>
       <div className="news-footer">

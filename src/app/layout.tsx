@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Sora } from "next/font/google";
 import type { ReactNode } from "react";
 import "./globals.css";
-import { Header } from "@/components/layout/Header";
-import { Footer } from "@/components/layout/Footer";
+import { MainLayout } from "@/components/layout/MainLayout";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -29,9 +28,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       className={`${inter.variable} ${sora.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
-        <Header />
-        <div className="flex-1">{children}</div>
-        <Footer />
+        <MainLayout>{children}</MainLayout>
       </body>
     </html>
   );

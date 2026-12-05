@@ -6,6 +6,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/about",
     "/capabilities",
+    "/architecture",
+    "/process",
     "/capabilities/ai-automation",
     "/capabilities/software-engineering",
     "/capabilities/cybersecurity",
@@ -14,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/insights",
     "/careers",
     "/contact",
+    "/privacy-policy",
   ];
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,

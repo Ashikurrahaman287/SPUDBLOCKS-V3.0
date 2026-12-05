@@ -25,7 +25,7 @@ const blueprints = [
   },
 ];
 
-export function ArchitectureBlueprints() {
+export function ArchitectureBlueprints({ linkCards = false }: { linkCards?: boolean }) {
   return (
     <section className="blueprints-section" id="architecture" aria-labelledby="blueprints-title">
       <div className="blueprints-heading">
@@ -46,7 +46,11 @@ export function ArchitectureBlueprints() {
                 <h3>{blueprint.title}</h3>
                 <ul>{blueprint.focus.map((item) => <li key={item}>{item}</li>)}</ul>
               </div>
-              <span className="blueprint-mark" aria-hidden="true">↗</span>
+              {linkCards ? (
+                <Link className="blueprint-mark" href="/architecture" aria-label={`View ${blueprint.title} architecture overview`}>
+                  <span aria-hidden="true">↗</span>
+                </Link>
+              ) : <span className="blueprint-mark" aria-hidden="true">↗</span>}
             </article>
           </Reveal>
         ))}

@@ -1,6 +1,7 @@
 "use client";
 
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
+import { motionPresets } from "@/components/motion/presets";
 
 const milestones = [
   { period: "2018 – 2020", title: "Founded Spudblocks as Content Creation", stage: "Foundation", position: "below" },
@@ -10,6 +11,8 @@ const milestones = [
 ];
 
 export function EvolutionRoadmap() {
+  const prefersReducedMotion = useReducedMotion();
+
   return (
     <section className="evolution-section" aria-labelledby="evolution-title">
       <div className="evolution-heading">
@@ -20,21 +23,22 @@ export function EvolutionRoadmap() {
       <div className="evolution-chart">
         <svg className="evolution-chart-line" viewBox="0 0 1000 360" fill="none" aria-hidden="true">
           <path className="evolution-grid-line" d="M40 292H960M40 202H960M40 112H960" />
+          <path className="evolution-path-static" d="M70 278L340 112L610 222L930 78" />
           <motion.path
             className="evolution-path-shadow"
             d="M70 278L340 112L610 222L930 78"
-            initial={{ pathLength: 0 }}
-            whileInView={{ pathLength: 1 }}
+            initial={prefersReducedMotion ? false : { pathLength: 0 }}
+            whileInView={prefersReducedMotion ? undefined : { pathLength: 1 }}
             viewport={{ once: true, amount: 0.45 }}
-            transition={{ duration: 1.9, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 1.9, ease: motionPresets.reveal.ease }}
           />
           <motion.path
             className="evolution-path"
             d="M70 278L340 112L610 222L930 78"
-            initial={{ pathLength: 0 }}
-            whileInView={{ pathLength: 1 }}
+            initial={prefersReducedMotion ? false : { pathLength: 0 }}
+            whileInView={prefersReducedMotion ? undefined : { pathLength: 1 }}
             viewport={{ once: true, amount: 0.45 }}
-            transition={{ duration: 1.9, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 1.9, ease: motionPresets.reveal.ease }}
           />
           <g className="evolution-axis">
             <path d="M40 292V78M40 292H960" />
@@ -47,10 +51,10 @@ export function EvolutionRoadmap() {
             <motion.article
               className={`evolution-milestone evolution-milestone-${index + 1} evolution-milestone-${milestone.position}`}
               key={milestone.period}
-              initial={{ opacity: 0, y: 16 }}
+              initial={{ opacity: 1, y: prefersReducedMotion ? 0 : 8 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.5 }}
-              transition={{ duration: 0.45, delay: 0.32 + index * 0.38, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ ...motionPresets.reveal, delay: 0.32 + index * 0.38 }}
             >
               <span className="milestone-node" aria-hidden="true" />
               <p className="milestone-period">{milestone.period}</p>

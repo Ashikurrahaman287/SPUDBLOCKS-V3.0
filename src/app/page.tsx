@@ -26,19 +26,19 @@ const capabilities = [
   {
     title: "AI & Automation",
     description: "Practical AI systems and workflow automation designed to improve how organizations operate.",
-    href: "/capabilities/ai-automation",
+    href: "/capabilities#ai",
     number: "01",
   },
   {
     title: "Software Engineering",
     description: "Maintainable software, web applications, and scalable digital platforms built for real-world needs.",
-    href: "/capabilities/software-engineering",
+    href: "/capabilities#engineering",
     number: "02",
   },
   {
     title: "Cybersecurity",
     description: "Security-focused engineering for applications, infrastructure, and responsible digital operations.",
-    href: "/capabilities/cybersecurity",
+    href: "/capabilities#security",
     number: "03",
   },
 ];
@@ -53,12 +53,12 @@ const approach = [
 
 export default function Home() {
   const industries = [
-    "Financial Services & FinTech",
-    "E-commerce & Retail",
-    "Healthcare & HealthTech",
-    "Education & EdTech",
-    "SaaS & Technology",
-    "Startups & Emerging Businesses",
+    { title: "Financial Services & FinTech", slug: "fintech" },
+    { title: "E-commerce & Retail", slug: "ecommerce" },
+    { title: "Healthcare & HealthTech", slug: "healthtech" },
+    { title: "Education & EdTech", slug: "edtech" },
+    { title: "SaaS & Technology", slug: "saas" },
+    { title: "Startups & Emerging Businesses", slug: "startups" },
   ];
 
   return (
@@ -68,15 +68,15 @@ export default function Home() {
         <div className="hero-atmosphere" aria-hidden="true" />
         <Container className="homepage-hero-inner">
           <div className="hero-copy">
-            <p className="hero-eyebrow">INTELLIGENCE. ENGINEERING. SECURITY.</p>
-            <h1 id="homepage-hero-title" className="hero-title">
+            <p className="hero-eyebrow hero-intro hero-intro-1">INTELLIGENCE. ENGINEERING. SECURITY.</p>
+            <h1 id="homepage-hero-title" className="hero-title hero-intro hero-intro-2">
               <span>Engineering the</span>
               <span className="gradient-text">Future.</span>
             </h1>
-            <p className="hero-description">
+            <p className="hero-description hero-intro hero-intro-3">
               We engineer intelligent software, AI-powered solutions, and secure digital infrastructure to help businesses move forward.
             </p>
-            <div className="hero-actions">
+            <div className="hero-actions hero-intro hero-intro-4">
               <Link href="/contact" className="hero-primary-action">
                 Start a Project
                 <span aria-hidden="true">↗</span>
@@ -151,7 +151,7 @@ export default function Home() {
 
       <TechStack />
 
-      <ArchitectureBlueprints />
+      <ArchitectureBlueprints linkCards />
 
       <section className="homepage-section homepage-section-white">
         <Container>
@@ -194,12 +194,12 @@ export default function Home() {
           </Reveal>
           <div className="industry-list">
             {industries.map((industry, index) => (
-              <Reveal key={industry} delay={index * 0.04}>
-                <div className="industry-item">
+              <Reveal key={industry.slug} delay={index * 0.04}>
+                <Link className="industry-item" href={`/industries#${industry.slug}`}>
                   <span>0{index + 1}</span>
-                  <strong>{industry}</strong>
+                  <strong>{industry.title}</strong>
                   <span aria-hidden="true">↗</span>
-                </div>
+                </Link>
               </Reveal>
             ))}
           </div>

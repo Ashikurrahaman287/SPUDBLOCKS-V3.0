@@ -5,6 +5,8 @@ import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Card } from "@/components/ui/Card";
 import { Reveal } from "@/components/motion/Reveal";
+import { EvolutionRoadmap } from "@/components/sections/EvolutionRoadmap";
+import { LeadershipSpotlight } from "@/components/sections/LeadershipSpotlight";
 
 export const metadata: Metadata = {
   title: "About Spudblocks",
@@ -46,6 +48,15 @@ export default function AboutPage() {
           </div>
         </Container>
       </Section>
+      <Section>
+        <Container>
+          <Reveal>
+            <SectionHeading eyebrow="Global presence" title="Headquartered in Dhaka. Built for global collaboration." description="Spudblocks is based in Aftabnagar, Dhaka, Bangladesh, and works with organizations across international markets." />
+          </Reveal>
+        </Container>
+      </Section>
+      <EvolutionRoadmap />
+      <LeadershipSpotlight />
     </main>
   );
 }

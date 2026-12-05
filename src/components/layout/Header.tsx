@@ -2,30 +2,33 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
-
-const capabilities = [
-  { label: "AI & Automation", href: "/capabilities/ai-automation" },
-  { label: "Software Engineering", href: "/capabilities/software-engineering" },
-  { label: "Cybersecurity", href: "/capabilities/cybersecurity" },
-];
+import { motionPresets } from "@/components/motion/presets";
 
 const navigation = [
   { label: "About", href: "/about" },
-  { label: "Capabilities", href: "/#capabilities" },
-  { label: "Architecture", href: "/#architecture" },
-  { label: "Process", href: "/#process" },
-  { label: "Industries", href: "/#industries" },
+  { label: "Capabilities", href: "/capabilities" },
+  { label: "Architecture", href: "/architecture" },
+  { label: "Process", href: "/process" },
+  { label: "Industries", href: "/industries" },
   { label: "Insights", href: "/insights" },
+  { label: "Careers", href: "/careers" },
 ];
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+
+  function isActive(href: string) {
+    return pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
+  }
 
   return (
     <header className="site-header sticky top-0 z-50">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
-        <Link href="/" className="flex items-center gap-3" aria-label="Spudblocks home">
+        <Link href="/" scroll className="flex items-center gap-3" aria-label="Spudblocks home" onClick={() => setOpen(false)}>
           <Image
             src="/brand/spudblocks-logo-white.svg"
             alt="Spudblocks"
@@ -38,9 +41,17 @@ export function Header() {
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary navigation">
           {navigation.map((item) => (
-            <Link className="text-sm font-semibold hover:text-blue" href={item.href} key={item.label}>{item.label}</Link>
+            <Link
+              className={`top-nav-link text-sm font-semibold hover:text-blue${isActive(item.href) ? " is-active" : ""}`}
+              href={item.href}
+              scroll
+              key={item.label}
+              aria-current={isActive(item.href) ? "page" : undefined}
+            >
+              {item.label}
+            </Link>
           ))}
-          <Link className="header-project-link" href="/contact">
+          <Link className="header-project-link" href="/contact" scroll aria-current={pathname === "/contact" ? "page" : undefined}>
             Start a Project
           </Link>
         </nav>
@@ -57,27 +68,37 @@ export function Header() {
         </button>
       </div>
 
+      <AnimatePresence initial={false}>
       {open ? (
-        <nav id="mobile-navigation" className="border-t border-border bg-white px-5 py-5 lg:hidden" aria-label="Mobile navigation">
+        <motion.nav
+          id="mobile-navigation"
+          className="border-t border-border bg-white px-5 py-5 lg:hidden"
+          aria-label="Mobile navigation"
+          initial={{ opacity: 0, y: -8 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -8 }}
+          transition={motionPresets.hover}
+        >
           <div className="mx-auto flex max-w-7xl flex-col gap-1">
-            {[...navigation, { label: "Home", href: "/" }].map((item) => (
-              <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className="rounded-lg px-3 py-3 text-sm font-semibold hover:bg-light">
+            {navigation.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                scroll
+                onClick={() => setOpen(false)}
+                aria-current={isActive(item.href) ? "page" : undefined}
+                className={`mobile-nav-link rounded-lg px-3 py-3 text-sm font-semibold hover:bg-light${isActive(item.href) ? " is-active" : ""}`}
+              >
                 {item.label}
               </Link>
             ))}
-            <div className="mt-2 border-t border-border pt-3">
-              {capabilities.map((item) => (
-                <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className="block rounded-lg px-3 py-2 text-sm text-secondary hover:bg-light">
-                  {item.label}
-                </Link>
-              ))}
-            </div>
-            <Link href="/contact" onClick={() => setOpen(false)} className="mt-3 flex h-12 items-center justify-center rounded-xl bg-blue text-sm font-bold text-white">
+            <Link href="/contact" scroll onClick={() => setOpen(false)} className="mt-3 flex h-12 items-center justify-center rounded-xl bg-blue text-sm font-bold text-white" aria-current={pathname === "/contact" ? "page" : undefined}>
               Start a Project
             </Link>
           </div>
-        </nav>
+        </motion.nav>
       ) : null}
+      </AnimatePresence>
     </header>
   );
 }
