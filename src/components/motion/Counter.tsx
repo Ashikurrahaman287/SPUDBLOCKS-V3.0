@@ -14,7 +14,7 @@ export function Counter({
   duration?: number;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const [displayValue, setDisplayValue] = useState(0);
+  const [displayValue, setDisplayValue] = useState(value);
 
   useEffect(() => {
     const node = ref.current;
@@ -22,10 +22,7 @@ export function Counter({
 
     let frame = 0;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduceMotion) {
-      frame = requestAnimationFrame(() => setDisplayValue(value));
-      return;
-    }
+    if (reduceMotion) return;
 
     let started = false;
 

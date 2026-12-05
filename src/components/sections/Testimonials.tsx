@@ -44,7 +44,7 @@ export function Testimonials() {
     <section className="testimonials-section" aria-labelledby="testimonials-title">
       <div className="testimonials-heading">
         <p className="eyebrow">Testimonials</p>
-        <h2 id="testimonials-title">Leadership recognized across Web3.</h2>
+        <h2 id="testimonials-title">Leadership recognized across Web3 & Enterprise.</h2>
       </div>
       <div className="testimonials-grid">
         {testimonials.map((testimonial, index) => (

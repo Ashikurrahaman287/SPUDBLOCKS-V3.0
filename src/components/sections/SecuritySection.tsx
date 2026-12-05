@@ -18,6 +18,25 @@ const principles = [
   },
 ];
 
+const standards = [
+  {
+    title: "OWASP Top 10 Hardened",
+    description: "Proactive vulnerability scanning and secure software development practices.",
+  },
+  {
+    title: "SOC 2 & ISO 27001 Aligned",
+    description: "Control design informed by audit-ready access, logging, and infrastructure hygiene.",
+  },
+  {
+    title: "GDPR & Data Privacy First",
+    description: "Privacy-conscious design with data minimization and encryption considerations.",
+  },
+  {
+    title: "100% Client IP Ownership",
+    description: "Repository, infrastructure, and intellectual-property transfer terms are defined in the engagement agreement.",
+  },
+];
+
 export function SecuritySection() {
   return (
     <section className="security-section" aria-labelledby="security-title">
@@ -43,6 +62,18 @@ export function SecuritySection() {
             </Reveal>
           ))}
         </div>
+        <div className="security-standards" aria-label="Security and governance commitments">
+          {standards.map((standard, index) => (
+            <Reveal key={standard.title} delay={index * 0.06}>
+              <article className="security-standard">
+                <span>0{index + 1}</span>
+                <h3>{standard.title}</h3>
+                <p>{standard.description}</p>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+        <p className="security-standards-note">These describe engineering practices and alignment goals, not third-party certification or audit status.</p>
       </div>
     </section>
   );

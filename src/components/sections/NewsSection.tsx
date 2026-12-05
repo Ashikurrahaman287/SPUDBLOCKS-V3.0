@@ -1,51 +1,52 @@
-import type { MediumArticle } from "@/lib/medium";
+import Link from "next/link";
 
-export function NewsSection({ articles }: { articles: MediumArticle[] }) {
-  const publication = "https://spudblocks.medium.com/";
+const perspectives = [
+  {
+    number: "01",
+    category: "Security Engineering",
+    title: "Engineering Zero-Trust APIs for High-Throughput FinTech & SaaS Platforms",
+    summary: "Identity boundaries, least-privilege access, and resilient request controls are foundational to APIs that serve sensitive workflows at scale.",
+  },
+  {
+    number: "02",
+    category: "AI & Automation",
+    title: "Practical Enterprise AI: Moving Beyond Chatbots to Deterministic Workflow Automation",
+    summary: "Reliable enterprise automation starts with bounded tasks, observable decisions, and human oversight where the workflow requires it.",
+  },
+  {
+    number: "03",
+    category: "Infrastructure",
+    title: "Lessons from Scaling 220K+ User Ecosystems: Designing Resilient Infrastructure Under Load",
+    summary: "Traffic growth calls for measured capacity planning, clear failure boundaries, and operational visibility across critical services.",
+  },
+];
+
+export function NewsSection() {
 
   return (
     <section className="news-section" aria-labelledby="news-title">
       <div className="news-heading">
         <div>
-          <p className="eyebrow">News</p>
-          <h2 id="news-title">Latest from Spudblocks.</h2>
+          <p className="eyebrow">2026 Technical Perspectives</p>
+          <h2 id="news-title">Engineering questions worth working through.</h2>
         </div>
-        <a href={publication} target="_blank" rel="noopener noreferrer" aria-label="Explore all articles on Medium — opens in a new tab">
-          Explore All Articles <span aria-hidden="true">↗</span>
-        </a>
+        <p className="news-heading-note">Topics from our current engineering focus</p>
       </div>
 
-      {articles.length ? (
-        <div className="news-list">
-          {articles.slice(0, 6).map((article) => (
-            <article className="news-item" key={article.link}>
-              {article.image ? (
-                <div className="news-image">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={article.image} alt="" loading="lazy" />
-                </div>
-              ) : (
-                <div className="news-image news-image-fallback" aria-hidden="true">
-                  <span>SPUDBLOCKS</span>
-                </div>
-              )}
-              <div className="news-content">
-                <time>{article.pubDate ? new Date(article.pubDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" }) : "Publication date unavailable"}</time>
-                <h3>{article.title}</h3>
-                {article.description ? <p>{article.description}</p> : null}
-                <a href={article.link} target="_blank" rel="noopener noreferrer" aria-label={`Read ${article.title} — opens in a new tab`}>
-                  Read article <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </article>
-          ))}
-        </div>
-      ) : (
-        <div className="news-fallback">
-          <p>Latest articles are temporarily unavailable.</p>
-          <a href={publication} target="_blank" rel="noopener noreferrer">Visit the Spudblocks Medium publication <span aria-hidden="true">↗</span></a>
-        </div>
-      )}
+      <div className="news-list">
+        {perspectives.map((perspective) => (
+          <article className="news-item" key={perspective.number}>
+            <div className="news-content">
+              <p className="news-category"><span>{perspective.number}</span>{perspective.category}</p>
+              <h3>{perspective.title}</h3>
+              <p>{perspective.summary}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+      <div className="news-footer">
+        <Link href="/contact">Discuss an engineering priority <span aria-hidden="true">↗</span></Link>
+      </div>
     </section>
   );
 }

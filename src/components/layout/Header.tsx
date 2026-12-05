@@ -10,6 +10,15 @@ const capabilities = [
   { label: "Cybersecurity", href: "/capabilities/cybersecurity" },
 ];
 
+const navigation = [
+  { label: "About", href: "/about" },
+  { label: "Capabilities", href: "/#capabilities" },
+  { label: "Architecture", href: "/#architecture" },
+  { label: "Process", href: "/#process" },
+  { label: "Industries", href: "/#industries" },
+  { label: "Insights", href: "/insights" },
+];
+
 export function Header() {
   const [open, setOpen] = useState(false);
 
@@ -28,12 +37,9 @@ export function Header() {
         </Link>
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary navigation">
-          <Link className="text-sm font-semibold hover:text-blue" href="/about">About</Link>
-          <Link className="text-sm font-semibold hover:text-blue" href="/capabilities">Capabilities</Link>
-          <Link className="text-sm font-semibold hover:text-blue" href="/industries">Industries</Link>
-          <Link className="text-sm font-semibold hover:text-blue" href="/work">Work</Link>
-          <Link className="text-sm font-semibold hover:text-blue" href="/insights">Insights</Link>
-          <Link className="text-sm font-semibold hover:text-blue" href="/careers">Careers</Link>
+          {navigation.map((item) => (
+            <Link className="text-sm font-semibold hover:text-blue" href={item.href} key={item.label}>{item.label}</Link>
+          ))}
           <Link className="header-project-link" href="/contact">
             Start a Project
           </Link>
@@ -54,9 +60,9 @@ export function Header() {
       {open ? (
         <nav id="mobile-navigation" className="border-t border-border bg-white px-5 py-5 lg:hidden" aria-label="Mobile navigation">
           <div className="mx-auto flex max-w-7xl flex-col gap-1">
-            {[["Home", "/"], ["About", "/about"], ["Capabilities", "/capabilities"], ["Industries", "/industries"], ["Work", "/work"], ["Insights", "/insights"], ["Careers", "/careers"]].map(([label, href]) => (
-              <Link key={href} href={href} onClick={() => setOpen(false)} className="rounded-lg px-3 py-3 text-sm font-semibold hover:bg-light">
-                {label}
+            {[...navigation, { label: "Home", href: "/" }].map((item) => (
+              <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className="rounded-lg px-3 py-3 text-sm font-semibold hover:bg-light">
+                {item.label}
               </Link>
             ))}
             <div className="mt-2 border-t border-border pt-3">

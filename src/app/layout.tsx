@@ -8,11 +8,13 @@ import { Footer } from "@/components/layout/Footer";
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
+  preload: false,
 });
 
 const sora = Sora({
   variable: "--font-sora",
   subsets: ["latin"],
+  preload: false,
 });
 
 export const metadata: Metadata = {

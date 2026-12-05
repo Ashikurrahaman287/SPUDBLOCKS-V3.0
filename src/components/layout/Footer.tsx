@@ -3,11 +3,12 @@ import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 
 const socialLinks = [
-  { label: "X", href: "#", placeholder: true },
-  { label: "Facebook", href: "#", placeholder: true },
-  { label: "Instagram", href: "#", placeholder: true },
-  { label: "LinkedIn", href: "#", placeholder: true },
-  { label: "Crunchbase", href: "#", placeholder: true },
+  { label: "Facebook", href: "https://www.facebook.com/spudblocks/", icon: "f", external: true },
+  { label: "Instagram", href: "https://www.instagram.com/spudblocks_com/", icon: "◎", external: true },
+  { label: "X", href: "https://x.com/superblocks", icon: "X", external: true },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/spudblocks", icon: "in", external: true },
+  { label: "Crunchbase", href: "https://www.crunchbase.com/organization/spudblocks", icon: "C", external: true },
+  { label: "Medium", href: "https://spudblocks.medium.com/", icon: "M", external: true },
 ];
 
 export function Footer() {
@@ -26,6 +27,13 @@ export function Footer() {
             <p className="mt-4 max-w-xs text-sm text-white/65">
               Intelligence. Engineering. Security.
             </p>
+            <address className="footer-contact">
+              <span>Phone: <a href="tel:+8801845278579">+880 1845-278579 (BD)</a></span>
+              <span>Phone: <a href="tel:+14099655574">+1 (409) 965-5574 (Overseas)</a></span>
+              <span>Email: <a href="mailto:business@spudblocks.com">business@spudblocks.com</a></span>
+              <span>Email: <a href="mailto:ceo@spudblocks.com">ceo@spudblocks.com</a></span>
+              <span>Location: Block A, Road 01, Aftabnagar, Dhaka, Bangladesh</span>
+            </address>
           </div>
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/50">Company</p>
@@ -47,32 +55,32 @@ export function Footer() {
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/50">Social & Community</p>
             <div className="footer-social-list">
               {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target={social.placeholder ? undefined : "_blank"}
-                  rel={social.placeholder ? undefined : "noopener noreferrer"}
-                  aria-label={`${social.label}${social.placeholder ? " — approved URL required" : " — opens in a new tab"}`}
-                >
-                  <span className="footer-social-icon" aria-hidden="true">
-                    {social.label === "LinkedIn" ? "in" : social.label === "Facebook" ? "f" : social.label === "Instagram" ? "◎" : social.label === "Crunchbase" ? "C" : "X"}
+                social.href ? (
+                  <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" aria-label={`${social.label} — opens in a new tab`}>
+                    <span className="footer-social-icon" aria-hidden="true">{social.icon}</span>
+                    {social.label}
+                  </a>
+                ) : (
+                  <span className="footer-social-unavailable" key={social.label} aria-disabled="true" aria-label={`${social.label} profile URL not supplied`}>
+                    <span className="footer-social-icon" aria-hidden="true">{social.icon}</span>
+                    <span>{social.label}</span>
+                    <small>URL needed</small>
                   </span>
-                  {social.label}
-                </a>
+                )
               ))}
             </div>
           </div>
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/50">Resources</p>
             <div className="mt-4 flex flex-col gap-3 text-sm">
-              <a href="#demo-media-kit" aria-label="Media Kit demo link — official URL required">Media Kit — Demo Link</a>
+              <span className="footer-disabled-resource" aria-disabled="true">Media Kit <span>Coming Soon</span></span>
               <Link href="/insights">Blogs</Link>
-              <a href="#privacy-policy-pending" aria-label="Privacy and Policy — URL and approved content required">Privacy &amp; Policy — Approval Required</a>
+              <Link href="/privacy-policy">Privacy Policy</Link>
             </div>
           </div>
         </div>
         <div className="flex flex-col gap-3 border-t border-white/10 py-6 text-xs text-white/55 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Spudblocks. All rights reserved.</p>
+          <p>© 2018 – 2026 Spudblocks. All Rights Reserved.</p>
           <p>Engineering the Future.</p>
         </div>
       </Container>

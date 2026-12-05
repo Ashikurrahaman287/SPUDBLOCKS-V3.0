@@ -11,7 +11,7 @@ const stages = [
 
 export function HowWeWork() {
   return (
-    <section className="how-work-section" aria-labelledby="how-work-title">
+    <section className="how-work-section" id="process" aria-labelledby="how-work-title">
       <div className="how-work-inner">
         <div className="how-work-copy">
           <Reveal>

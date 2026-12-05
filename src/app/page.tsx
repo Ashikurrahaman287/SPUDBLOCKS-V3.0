@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
@@ -10,8 +9,13 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { SecuritySection } from "@/components/sections/SecuritySection";
 import { HowWeWork } from "@/components/sections/HowWeWork";
 import { NewsSection } from "@/components/sections/NewsSection";
+import { TechStack } from "@/components/sections/TechStack";
+import { ArchitectureBlueprints } from "@/components/sections/ArchitectureBlueprints";
+import { EngagementModels } from "@/components/sections/EngagementModels";
+import { LeadershipSpotlight } from "@/components/sections/LeadershipSpotlight";
+import { EnterpriseFAQ } from "@/components/sections/EnterpriseFAQ";
+import { PartnerLogos, TrustedByLogos } from "@/components/sections/PartnerLogos";
 import { AwardsSection } from "@/components/sections/AwardsSection";
-import { getMediumArticles } from "@/lib/medium";
 
 export const metadata: Metadata = {
   title: "Spudblocks | Engineering the Future",
@@ -47,22 +51,8 @@ const approach = [
   ["Evolve", "Prepare solutions to adapt, improve, and scale responsibly."],
 ];
 
-export default async function Home() {
-  const partners = [
-  { name: "MEXC", src: "/partner-assets/mexc-logo-png-svg-vector.webp" },
-  { name: "Bybit", src: "/partner-assets/Bybit-logo_(cropped).png" },
-  { name: "BigONE", src: "/partner-assets/bigone_logo-freelogovectors.net_.png" },
-  { name: "Tapbit", src: "/partner-assets/Tapbit-Logo-1.png" },
-];
-
-const trustedPartners = [
-  "1.png", "2.png", "3.webp", "4.webp", "5.png",
-  "6.webp", "7.png", "8.svg", "9.svg",
-];
-
-  const mediumArticles = await getMediumArticles(6);
-
-const industries = [
+export default function Home() {
+  const industries = [
     "Financial Services & FinTech",
     "E-commerce & Retail",
     "Healthcare & HealthTech",
@@ -100,26 +90,7 @@ const industries = [
         </Container>
       </section>
 
-      <section className="partner-strip" aria-label="Partners">
-        <Container>
-          <div className="partner-strip-inner">
-            <p className="partner-label">Partners</p>
-            <div className="partner-list">
-              {partners.map((partner) => (
-                <div className="partner-logo" key={partner.name}>
-                  <Image
-                    src={partner.src}
-                    alt={partner.name}
-                    width={180}
-                    height={70}
-                    sizes="(max-width: 640px) 120px, 160px"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        </Container>
-      </section>
+      <PartnerLogos />
 
       <section className="homepage-proof" aria-label="Project statistics">
         <Container>
@@ -152,7 +123,9 @@ const industries = [
         </Container>
       </section>
 
-      <section className="homepage-section homepage-section-light">
+      <TrustedByLogos />
+
+      <section className="homepage-section homepage-section-light" id="capabilities">
         <Container>
           <Reveal>
             <div className="section-heading">
@@ -175,6 +148,10 @@ const industries = [
           </div>
         </Container>
       </section>
+
+      <TechStack />
+
+      <ArchitectureBlueprints />
 
       <section className="homepage-section homepage-section-white">
         <Container>
@@ -202,14 +179,16 @@ const industries = [
 
       <HowWeWork />
 
-      <section className="homepage-section homepage-section-dark">
+      <EngagementModels />
+
+      <section className="homepage-section homepage-section-dark" id="industries">
         <Container>
           <Reveal>
             <div className="industries-layout">
               <div className="section-heading section-heading-dark">
                 <p className="eyebrow">Industries</p>
                 <h2>Built for technology-driven organizations.</h2>
-              </div>
+            </div>
               <p className="industries-description">Our engineering approach applies across digital products and technology environments where reliability, security, and maintainability matter.</p>
             </div>
           </Reveal>
@@ -231,51 +210,13 @@ const industries = [
 
       <AwardsSection />
 
+      <LeadershipSpotlight />
+
       <Testimonials />
 
-      <NewsSection articles={mediumArticles} />
+      <NewsSection />
 
-      <section className="trusted-marquee" aria-label="Trusted by">
-        <Container>
-          <div className="trusted-marquee-heading">
-            <p className="eyebrow">Trusted by</p>
-          </div>
-        </Container>
-        <div className="trusted-marquee-window">
-          <div className="trusted-marquee-track">
-            {[0, 1].map((group) => (
-              <div className="trusted-marquee-group" aria-hidden={group === 1} key={group}>
-                {trustedPartners.map((fileName, index) => (
-                  <div className="trusted-logo" key={`${group}-${fileName}`}>
-                    <Image
-                      src={`/partner-assets/trusted-by/${fileName}`}
-                      alt={group === 0 ? `Trusted partner ${index + 1}` : ""}
-                      width={180}
-                      height={90}
-                      sizes="(max-width: 640px) 130px, 170px"
-                    />
-                  </div>
-                ))}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="homepage-section homepage-section-white">
-        <Container>
-          <Reveal>
-            <div className="work-panel">
-              <div>
-                <p className="eyebrow">Selected work</p>
-                <h2>Verified work will be featured here.</h2>
-                <p>We do not publish fictional projects or unsupported outcomes. Approved case studies will appear when available.</p>
-              </div>
-              <Link href="/contact" className="work-panel-link">Start a conversation <span aria-hidden="true">↗</span></Link>
-            </div>
-          </Reveal>
-        </Container>
-      </section>
+      <EnterpriseFAQ />
 
       <section className="homepage-cta">
         <div className="cta-grid-lines" aria-hidden="true" />
