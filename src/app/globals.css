@@ -11,6 +11,11 @@
   --border: #e5eaf1;
   --background: var(--white);
   --foreground: var(--text);
+  --motion-fast: 180ms;
+  --motion-standard: 320ms;
+  --motion-reveal: 480ms;
+  --motion-hero: 720ms;
+  --motion-ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @theme inline {
@@ -188,7 +193,7 @@ p {
 }
 
 .hero-intro {
-  animation: hero-copy-enter 720ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation: hero-copy-enter var(--motion-hero) var(--motion-ease) both;
 }
 
 .hero-intro-2 { animation-delay: 80ms; }
@@ -247,7 +252,7 @@ p {
   padding: 0 1.35rem;
   font-size: 0.875rem;
   font-weight: 800;
-  transition: border-color 180ms ease, background 180ms ease, color 180ms ease, transform 180ms ease;
+  transition: border-color var(--motion-fast) ease, background var(--motion-fast) ease, color var(--motion-fast) ease, transform var(--motion-fast) ease;
 }
 
 .hero-primary-action {
@@ -471,7 +476,7 @@ p {
 
 .site-header nav a:not(.header-project-link) {
   color: rgba(255, 255, 255, 0.72);
-  transition: color 180ms ease;
+  transition: color var(--motion-fast) ease;
 }
 
 .site-header nav a:not(.header-project-link):hover {
@@ -1025,7 +1030,7 @@ p {
   border-radius: 16px;
   background: var(--white);
   padding: 32px;
-  transition: transform 250ms ease, border-color 250ms ease, box-shadow 250ms ease;
+  transition: transform var(--motion-standard) ease, border-color var(--motion-standard) ease, box-shadow var(--motion-standard) ease;
 }
 
 .capability-card:hover {
@@ -1710,6 +1715,14 @@ p {
   stroke-linejoin: round;
 }
 
+.evolution-path-static {
+  stroke: #111111;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.46;
+}
+
 .evolution-path {
   stroke: #111111;
   stroke-width: 4;
@@ -1935,7 +1948,7 @@ p {
 .news-heading h2 { margin-top: 16px; }
 .news-heading > a { display: inline-flex; gap: 12px; color: #2589F5; font-size: 0.88rem; font-weight: 800; }
 .news-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; margin-top: 48px; }
-.news-item { min-width: 0; border: 1px solid var(--border); background: #FFFFFF; transition: transform 220ms ease,border-color 220ms ease; }
+.news-item { min-width: 0; border: 1px solid var(--border); background: #FFFFFF; transition: transform var(--motion-standard) ease,border-color var(--motion-standard) ease; }
 .news-item:hover { transform: translateY(-4px); border-color: rgba(37,137,245,0.35); }
 .news-image { width: 100%; aspect-ratio: 16/9; overflow: hidden; background: #F7F9FC; }
 .news-image img { width: 100%; height: 100%; object-fit: cover; }
@@ -2067,7 +2080,7 @@ p {
 
 .tech-stack-section { background: #F7F9FC; }
 .tech-stack-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 14px; margin-top: 44px; }
-.tech-stack-group { min-height: 300px; border-top: 2px solid #D9E1EA; background: #FFFFFF; padding: 24px; transition: border-color 180ms ease, transform 180ms ease; }
+.tech-stack-group { min-height: 300px; border-top: 2px solid #D9E1EA; background: #FFFFFF; padding: 24px; transition: border-color var(--motion-fast) ease, transform var(--motion-fast) ease; }
 .tech-stack-group:hover { border-color: var(--blue); transform: translateY(-3px); }
 .tech-stack-index { color: var(--blue); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.12em; }
 .tech-stack-group h3 { margin-top: 20px; font-size: 1.15rem; }
@@ -2087,7 +2100,11 @@ p {
 .blueprint-main h3 { margin-top: 10px; font-size: clamp(1.25rem,2vw,1.7rem); }
 .blueprint-main ul { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 0; padding: 0; list-style: none; color: var(--secondary); font-size: 0.82rem; }
 .blueprint-main li::before { content: "+"; margin-right: 7px; color: var(--blue); font-weight: 800; }
-.blueprint-mark { color: #AAB5C2; font-size: 1.2rem; }
+.blueprint-row { transition: border-color 200ms ease, transform 200ms ease; }
+.blueprint-row:hover { border-bottom-color: rgba(37,137,245,0.42); }
+.blueprint-mark { display: grid; width: 32px; height: 32px; place-items: center; color: #AAB5C2; font-size: 1.2rem; transition: color 180ms ease, transform 180ms ease; }
+.blueprint-row:hover .blueprint-mark { color: var(--blue); transform: translate(2px,-2px); }
+.blueprint-mark:focus-visible { outline: 3px solid rgba(37,137,245,0.5); outline-offset: 3px; }
 .blueprints-footnote { margin-top: 20px; color: var(--secondary); font-size: 0.78rem; font-style: italic; }
 
 .security-standards { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; margin-top: 68px; }
@@ -2100,7 +2117,7 @@ p {
 
 .engagement-section { background: #FFFFFF; }
 .engagement-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin-top: 42px; }
-.engagement-item { min-height: 270px; border: 1px solid var(--border); background: #FFFFFF; padding: 26px; transition: transform 200ms ease, border-color 200ms ease; }
+.engagement-item { min-height: 270px; border: 1px solid var(--border); background: #FFFFFF; padding: 26px; transition: transform var(--motion-fast) ease, border-color var(--motion-fast) ease; }
 .engagement-item:hover { transform: translateY(-4px); border-color: rgba(37,137,245,0.48); }
 .engagement-index { display: flex; justify-content: space-between; gap: 12px; color: var(--blue); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; }
 .engagement-index span { color: var(--secondary); font-weight: 600; letter-spacing: 0; }
@@ -2162,6 +2179,7 @@ p {
   .blueprints-heading { align-items: start; flex-direction: column; }
   .blueprint-row { grid-template-columns: 38px minmax(0,1fr); gap: 12px; padding: 24px 0; }
   .blueprint-mark { display: none; }
+  .network-packets circle:nth-child(n+2) { display: none; }
   .blueprint-main ul { flex-direction: column; gap: 7px; }
   .security-standard { min-height: 0; }
   .leadership-section { grid-template-columns: 1fr; gap: 28px; }

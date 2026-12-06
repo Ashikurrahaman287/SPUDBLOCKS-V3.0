@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { motionDuration } from "@/components/motion/presets";
 
 export function Counter({
   value,
   prefix = "",
   suffix = "",
-  duration = 1600,
+  duration = motionDuration.countMilliseconds,
 }: {
   value: number;
   prefix?: string;
@@ -21,13 +22,16 @@ export function Counter({
     if (!node) return;
 
     let frame = 0;
+    let resetFrame = 0;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduceMotion) return;
 
     let started = false;
+    let prepared = false;
+    let intersected = false;
 
     const start = () => {
-      if (started) return;
+      if (started || !prepared || !intersected) return;
       started = true;
       const startTime = performance.now();
 
@@ -44,6 +48,7 @@ export function Counter({
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
+          intersected = true;
           start();
           observer.disconnect();
         }
@@ -52,16 +57,22 @@ export function Counter({
     );
 
     observer.observe(node);
+    resetFrame = requestAnimationFrame(() => {
+      setDisplayValue(0);
+      prepared = true;
+      start();
+    });
 
     return () => {
       observer.disconnect();
+      cancelAnimationFrame(resetFrame);
       cancelAnimationFrame(frame);
     };
   }, [duration, value]);
 
   return (
-    <span ref={ref}>
-      {prefix}{displayValue}{suffix}
+    <span ref={ref} aria-label={`${prefix}${value}${suffix}`}>
+      <span aria-hidden="true">{prefix}{displayValue}{suffix}</span>
     </span>
   );
 }

@@ -3,6 +3,7 @@ export const motionDuration = {
   standard: 0.32,
   reveal: 0.48,
   hero: 0.72,
+  countMilliseconds: 1600,
 } as const;
 
 export const motionEasing = {

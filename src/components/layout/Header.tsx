@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useState } from "react";
 import { motionPresets } from "@/components/motion/presets";
 
@@ -20,6 +20,7 @@ const navigation = [
 export function Header() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const prefersReducedMotion = useReducedMotion();
 
   function isActive(href: string) {
     return pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
@@ -74,10 +75,10 @@ export function Header() {
           id="mobile-navigation"
           className="border-t border-border bg-white px-5 py-5 lg:hidden"
           aria-label="Mobile navigation"
-          initial={{ opacity: 0, y: -8 }}
+          initial={prefersReducedMotion ? false : { opacity: 0, y: -8 }}
           animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: -8 }}
-          transition={motionPresets.hover}
+          exit={prefersReducedMotion ? undefined : { opacity: 0, y: -8 }}
+          transition={prefersReducedMotion ? { duration: 0 } : motionPresets.hover}
         >
           <div className="mx-auto flex max-w-7xl flex-col gap-1">
             {navigation.map((item) => (
