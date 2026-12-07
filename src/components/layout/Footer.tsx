@@ -32,7 +32,10 @@ export function Footer() {
               <span>Phone: <a href="tel:+14099655574">+1 (409) 965-5574 (Overseas)</a></span>
               <span>Email: <a href="mailto:business@spudblocks.com">business@spudblocks.com</a></span>
               <span>Email: <a href="mailto:ceo@spudblocks.com">ceo@spudblocks.com</a></span>
-              <span>Location: Block A, Road 01, Aftabnagar, Dhaka, Bangladesh</span>
+              <span>Location 01: Block A, Road 01, Aftabnagar, Dhaka, Bangladesh</span>
+              <span>Location 02: 34/2 Mujib Sharok, Bylen Sostitola, Opposite of Sonali Bank, Jashore, Bangladesh </span>
+              <span>Location 03: T4N, Red Deer, Alberta, Canada </span>
+              
             </address>
           </div>
           <div>
