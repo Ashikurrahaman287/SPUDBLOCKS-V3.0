@@ -2,374 +2,258 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import {
+  siNextdotjs,
+  siPostgresql,
+  siReact,
+  siSupabase,
+  siTailwindcss,
+  siTypescript,
+  siVercel,
+} from "simple-icons";
 
-type TechnologyCategory = {
-  id: string;
+type TechnologyMark = {
   title: string;
-  technologies: string[];
+  hex: string;
+  path: string;
 };
 
-const categories: TechnologyCategory[] = [
+type Technology = {
+  name: string;
+  mark?: TechnologyMark;
+};
+
+type TechnologyDomain = {
+  id: string;
+  title: string;
+  description: string;
+  focusAreas: string[];
+  technologies: Technology[];
+};
+
+const domains: TechnologyDomain[] = [
   {
-    id: "ai-machine-learning",
-    title: "AI & Machine Learning",
-    technologies: [
-      "OpenAI",
-      "Anthropic Claude",
-      "Google Gemini",
-      "Hugging Face",
-      "LangChain",
-      "LangGraph",
-      "LlamaIndex",
-      "PyTorch",
-      "TensorFlow",
-      "Scikit-learn",
-      "Vector Databases",
-      "Retrieval-Augmented Generation (RAG)",
-      "AI Agents",
-      "Agentic Workflows",
-      "Natural Language Processing",
-      "Computer Vision",
-      "Model Fine-tuning",
-    ],
+    id: "artificial-intelligence",
+    title: "Artificial Intelligence & Machine Learning",
+    description:
+      "Building intelligent systems that help businesses automate processes, unlock insights, and create more capable digital experiences.",
+    focusAreas: ["AI-powered applications", "Intelligent workflows", "AI integrations"],
+    technologies: [],
   },
   {
     id: "software-engineering",
     title: "Software Engineering",
+    description:
+      "Engineering modern web applications, scalable software platforms, APIs, and digital products designed around business requirements.",
+    focusAreas: ["Web applications", "SaaS platforms", "APIs & backend systems"],
     technologies: [
-      "React",
-      "Next.js",
-      "Vue.js",
-      "Nuxt.js",
-      "Angular",
-      "Svelte",
-      "TypeScript",
-      "JavaScript",
-      "Tailwind CSS",
-      "Three.js",
-      "GSAP",
-      "Motion for React",
-      "Node.js",
-      "Express.js",
-      "NestJS",
-      "Python",
-      "Django",
-      "FastAPI",
-      "Go",
-      "Java",
-      "PHP",
-      "Laravel",
-      "REST APIs",
-      "GraphQL",
-      "WebSockets",
-      "Microservices",
+      { name: "React", mark: siReact },
+      { name: "Next.js", mark: siNextdotjs },
+      { name: "TypeScript", mark: siTypescript },
+      { name: "Tailwind CSS", mark: siTailwindcss },
+      { name: "Motion for React" },
     ],
   },
   {
     id: "cloud-infrastructure",
     title: "Cloud & Infrastructure",
-    technologies: [
-      "AWS",
-      "Microsoft Azure",
-      "Google Cloud Platform",
-      "Cloudflare",
-      "Vercel",
-      "Netlify",
-      "DigitalOcean",
-      "Docker",
-      "Kubernetes",
-      "Terraform",
-      "Linux",
-      "Nginx",
-      "CDN",
-      "Serverless Architecture",
-      "Edge Computing",
-      "Infrastructure as Code",
-    ],
+    description:
+      "Designing and managing reliable infrastructure that supports modern applications, business operations, and growing digital platforms.",
+    focusAreas: ["Reliable infrastructure", "Modern applications", "Growing digital platforms"],
+    technologies: [{ name: "Vercel", mark: siVercel }],
   },
   {
     id: "cybersecurity",
     title: "Cybersecurity",
-    technologies: [
-      "OWASP",
-      "Burp Suite",
-      "OWASP ZAP",
-      "Nmap",
-      "Wireshark",
-      "Metasploit",
-      "Snyk",
-      "Semgrep",
-      "Trivy",
-      "SonarQube",
-      "Cloudflare Security",
-      "Web Application Firewall",
-      "API Security",
-      "Penetration Testing",
-      "Vulnerability Assessment",
-      "Identity & Access Management",
-      "OAuth 2.0",
-      "OpenID Connect",
-      "Zero Trust Architecture",
-      "Security Monitoring",
-    ],
+    description:
+      "Integrating security-focused engineering practices to help protect applications, infrastructure, information, and digital operations.",
+    focusAreas: ["Application security", "Secure architecture", "Security assessments"],
+    technologies: [],
   },
   {
     id: "blockchain-web3",
     title: "Blockchain & Web3",
-    technologies: [
-      "Ethereum",
-      "Solana",
-      "Polygon",
-      "BNB Chain",
-      "Arbitrum",
-      "Optimism",
-      "Base",
-      "Avalanche",
-      "Bitcoin",
-      "Solidity",
-      "Rust",
-      "Hardhat",
-      "Foundry",
-      "OpenZeppelin",
-      "Ethers.js",
-      "Viem",
-      "Wagmi",
-      "Web3.js",
-      "The Graph",
-      "Chainlink",
-      "IPFS",
-      "WalletConnect",
-      "Smart Contracts",
-      "DeFi Infrastructure",
-      "dApp Development",
-      "Blockchain Indexing",
-    ],
+    description:
+      "Developing blockchain-powered applications, smart contracts, and Web3 infrastructure for emerging digital economies.",
+    focusAreas: ["Blockchain applications", "Smart contracts", "Web3 infrastructure"],
+    technologies: [],
   },
   {
     id: "data-database-engineering",
     title: "Data & Database Engineering",
+    description:
+      "Building reliable data foundations that support modern applications, intelligent systems, analytics, and business operations.",
+    focusAreas: ["Data foundations", "Analytics", "Business operations"],
     technologies: [
-      "PostgreSQL",
-      "MySQL",
-      "MongoDB",
-      "Redis",
-      "Supabase",
-      "Firebase",
-      "SQLite",
-      "Elasticsearch",
-      "ClickHouse",
-      "DynamoDB",
-      "Pinecone",
-      "Weaviate",
-      "Qdrant",
-      "Prisma",
-      "Drizzle ORM",
-      "SQLAlchemy",
-      "Data Engineering",
-      "Data Analytics",
-      "Data Pipelines",
+      { name: "PostgreSQL", mark: siPostgresql },
+      { name: "Supabase", mark: siSupabase },
     ],
   },
   {
     id: "automation-integrations",
     title: "Automation & Integrations",
-    technologies: [
-      "n8n",
-      "Zapier",
-      "Make",
-      "Pipedream",
-      "Temporal",
-      "Apache Airflow",
-      "Webhooks",
-      "API Automation",
-      "Workflow Orchestration",
-      "Telegram Bots",
-      "Discord Bots",
-      "Python Automation",
-      "Browser Automation",
-      "Payment Gateway Integration",
-      "CRM Integrations",
-      "ERP Integrations",
-      "Third-party API Integrations",
-    ],
+    description:
+      "Connecting systems and automating repetitive workflows to improve operational efficiency and reduce manual processes.",
+    focusAreas: ["Workflow automation", "System integrations", "Operational efficiency"],
+    technologies: [],
   },
   {
     id: "product-design-quality",
     title: "Product Design & Quality Engineering",
-    technologies: [
-      "Figma",
-      "Adobe Photoshop",
-      "Adobe Illustrator",
-      "Adobe After Effects",
-      "Framer",
-      "Webflow",
-      "Rive",
-      "Lottie",
-      "Blender",
-      "Spline",
-      "UI/UX Design",
-      "Design Systems",
-      "Prototyping",
-      "Motion Design",
-      "Jest",
-      "Vitest",
-      "Playwright",
-      "Cypress",
-      "Selenium",
-      "Puppeteer",
-      "Postman",
-      "k6",
-      "JMeter",
-      "Storybook",
-      "Automated Testing",
-      "End-to-End Testing",
-      "Performance Testing",
-      "Quality Assurance",
-    ],
-  },
-];
-
-const websiteStack = new Set([
-  "Next.js",
-  "React",
-  "TypeScript",
-  "Motion for React",
-  "Vercel",
-  "Supabase",
-]);
-
-const classifications = [
-  {
-    title: "Website Stack",
-    description: "Verified technologies used to build this website.",
-    status: "Published",
-  },
-  {
-    title: "Project Experience",
-    description: "Published only when supported by approved project evidence.",
-    status: "Awaiting verification",
-  },
-  {
-    title: "Technology Ecosystem",
-    description: "Mapped technologies are not presented as proven expertise.",
-    status: "Not listed as experience",
+    description:
+      "Combining thoughtful product design, modern interfaces, and rigorous testing to deliver polished and dependable digital experiences.",
+    focusAreas: ["Product design", "Modern interfaces", "Quality testing"],
+    technologies: [],
   },
 ];
 
 export function TechStack() {
-  const [activeCategoryId, setActiveCategoryId] = useState(categories[1].id);
+  const [activeDomainId, setActiveDomainId] = useState("software-engineering");
   const [search, setSearch] = useState("");
-  const activeCategory =
-    categories.find((category) => category.id === activeCategoryId) ?? categories[1];
+  const activeDomain =
+    domains.find((domain) => domain.id === activeDomainId) ?? domains[1];
+  const activeDomainIndex = domains.findIndex((domain) => domain.id === activeDomain.id);
   const normalizedSearch = search.trim().toLowerCase();
-  const visibleTechnologies = activeCategory.technologies.filter((technology) =>
-    technology.toLowerCase().includes(normalizedSearch)
+  const visibleFocusAreas = activeDomain.focusAreas.filter((focusArea) =>
+    focusArea.toLowerCase().includes(normalizedSearch)
+  );
+  const visibleTechnologies = activeDomain.technologies.filter((technology) =>
+    technology.name.toLowerCase().includes(normalizedSearch)
   );
 
-  const selectCategory = (categoryId: string) => {
-    setActiveCategoryId(categoryId);
+  const selectDomain = (domainId: string) => {
+    setActiveDomainId(domainId);
     setSearch("");
   };
 
   return (
     <section
-      className="tech-stack-section"
+      className="tech-stack-section tech-expertise"
       id="built-with"
       aria-labelledby="tech-stack-title"
     >
-        <header className="tech-stack-heading">
-          <p className="eyebrow">Technology & Expertise</p>
+      <header className="tech-expertise-intro">
+        <div>
+          <p className="tech-expertise-eyebrow">Technology &amp; Expertise</p>
           <h2 id="tech-stack-title">Built on the technologies shaping tomorrow.</h2>
+        </div>
+        <div className="tech-expertise-description">
           <p>
-            An evolving ecosystem of technologies, platforms, and engineering
-            tools we use to design, build, secure, and scale digital solutions.
+            We bring together modern technologies, powerful platforms, and proven
+            engineering tools to build intelligent software, automate business
+            operations, and create secure digital infrastructure.
           </p>
+          <p>
+            Our technology expertise spans AI, software engineering, cloud
+            infrastructure, cybersecurity, blockchain, and data-driven solutions.
+          </p>
+        </div>
+      </header>
+
+      <nav className="tech-domain-nav" aria-label="Technology domains">
+        {domains.map((domain, index) => (
+          <button
+            aria-controls="technology-domain-panel"
+            aria-pressed={domain.id === activeDomain.id}
+            className={`tech-domain-button${domain.id === activeDomain.id ? " is-active" : ""}`}
+            key={domain.id}
+            onClick={() => selectDomain(domain.id)}
+            type="button"
+          >
+            <span className="tech-domain-index">0{index + 1}</span>
+            <span className="tech-domain-name">{domain.title}</span>
+            <span className="tech-domain-arrow" aria-hidden="true">↗</span>
+          </button>
+        ))}
+      </nav>
+
+      <section
+        aria-labelledby="technology-domain-title"
+        className="tech-domain-panel"
+        id="technology-domain-panel"
+        aria-live="polite"
+      >
+        <header className="tech-domain-panel-heading">
+          <span className="tech-domain-large-index" aria-hidden="true">
+            0{activeDomainIndex + 1}
+          </span>
+          <div className="tech-domain-copy">
+            <p className="tech-domain-kicker">
+              Domain 0{activeDomainIndex + 1} <span>/</span> 08
+            </p>
+            <h3 id="technology-domain-title">{activeDomain.title}</h3>
+            <p>{activeDomain.description}</p>
+          </div>
+          <label className="tech-domain-search">
+            <span>Search this domain</span>
+            <input
+              type="search"
+              value={search}
+              onChange={(event) => setSearch(event.target.value)}
+              placeholder="Search technologies or focus areas"
+            />
+          </label>
         </header>
 
-        <div className="tech-classification-list" aria-label="Technology evidence classifications">
-          {classifications.map((classification) => (
-            <article className="tech-classification" key={classification.title}>
-              <div>
-                <h3>{classification.title}</h3>
-                <p>{classification.description}</p>
-              </div>
-              <span>{classification.status}</span>
-            </article>
-          ))}
-        </div>
-
-        <div className="tech-ecosystem-browser">
-          <nav className="tech-category-nav" aria-label="Technology categories">
-            {categories.map((category, index) => (
-              <button
-                aria-controls="technology-category-panel"
-                aria-pressed={category.id === activeCategory.id}
-                className={`tech-category-button${category.id === activeCategory.id ? " is-active" : ""}`}
-                key={category.id}
-                onClick={() => selectCategory(category.id)}
-                type="button"
-              >
-                <span>0{index + 1}</span>
-                {category.title}
-              </button>
-            ))}
-          </nav>
-
-          <section
-            aria-labelledby="technology-category-title"
-            className="tech-category-panel"
-            id="technology-category-panel"
-          >
-            <div className="tech-category-heading">
-              <div>
-                <p className="eyebrow">Technology ecosystem</p>
-                <h3 id="technology-category-title">{activeCategory.title}</h3>
-              </div>
-              <label className="tech-search">
-                <span>Search this category</span>
-                <input
-                  type="search"
-                  value={search}
-                  onChange={(event) => setSearch(event.target.value)}
-                  placeholder="Search technologies"
-                />
-              </label>
+        <div className="tech-domain-content">
+          {visibleFocusAreas.length > 0 && (
+            <div className="tech-focus-block">
+              <h4>Solution focus</h4>
+              <ul className="tech-focus-list">
+                {visibleFocusAreas.map((focusArea) => (
+                  <li key={focusArea}>{focusArea}</li>
+                ))}
+              </ul>
             </div>
+          )}
 
-            {visibleTechnologies.length > 0 ? (
-              <ul className="tech-verified-list" aria-live="polite">
+          {visibleTechnologies.length > 0 && (
+            <div className="tech-logo-block">
+              <h4>Technologies &amp; platforms</h4>
+              <ul className="tech-logo-list">
                 {visibleTechnologies.map((technology) => (
-                  <li
-                    className={`tech-verified-item${websiteStack.has(technology) ? " is-featured" : ""}`}
-                    key={technology}
-                  >
-                    <h4>{technology}</h4>
-                    <span>{websiteStack.has(technology) ? "Website stack" : "Ecosystem"}</span>
+                  <li className="tech-logo-item" key={technology.name}>
+                    {technology.mark && (
+                      <svg
+                        aria-hidden="true"
+                        className="tech-brand-icon"
+                        fill="currentColor"
+                        style={{ color: `#${technology.mark.hex}` }}
+                        viewBox="0 0 24 24"
+                      >
+                        <path d={technology.mark.path} />
+                      </svg>
+                    )}
+                    <span>{technology.name}</span>
                   </li>
                 ))}
               </ul>
-            ) : (
-              <p className="tech-empty-state" role="status">
-                {normalizedSearch
-                  ? `No technologies in ${activeCategory.title} match “${search.trim()}”.`
-                  : `No technologies are currently listed for ${activeCategory.title}.`}
-              </p>
-            )}
+            </div>
+          )}
 
-            <p className="tech-evidence-note">
-              Website-stack technologies are identified. Other entries map the
-              broader technology ecosystem and are not, by themselves, claims
-              of verified project experience or expertise.
+          {visibleFocusAreas.length === 0 && visibleTechnologies.length === 0 && (
+            <p className="tech-domain-empty" role="status">
+              No matches in this domain. Try another search.
             </p>
-          </section>
+          )}
         </div>
+      </section>
 
-        <footer className="tech-stack-footer">
-          <p>The right technology. The right architecture. Engineered for what comes next.</p>
-          <Link href="/capabilities" className="tech-stack-cta">
-            Explore Our Capabilities <span aria-hidden="true">↗</span>
-          </Link>
-        </footer>
+      <footer className="tech-expertise-footer">
+        <div>
+          <p className="tech-expertise-footer-title">
+            The right technology. The right architecture. Engineered for what comes next.
+          </p>
+          <p className="tech-expertise-footer-copy">
+            From intelligent automation to secure digital infrastructure, we bring the
+            engineering capabilities needed to turn complex challenges into practical
+            technology solutions.
+          </p>
+        </div>
+        <Link href="/capabilities" className="tech-expertise-cta">
+          Explore Our Capabilities <span aria-hidden="true">↗</span>
+        </Link>
+      </footer>
     </section>
   );
 }
