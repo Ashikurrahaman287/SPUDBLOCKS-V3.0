@@ -13,7 +13,11 @@
 ## Outstanding
 
 - Supabase project credentials were not available.
-- RLS has not been executed or tested against a live database.
+- RLS has not been executed or tested against an approved database. Apply all
+	pending migrations in development and verify anon/authenticated access before
+	release.
+- The new admin-profile hardening migration has not been applied; verify that
+	authenticated users cannot insert or modify their own admin profile role.
 - In-memory rate limiting is process-local and not suitable as the only distributed abuse control.
 - No approved notification integration exists.
 - Dependency and browser security audit require live runtime and production configuration.

@@ -1,62 +1,36 @@
+const networkNodes: [number, number][] = [
+  [42, 454], [126, 330], [196, 500], [280, 390], [344, 220],
+  [426, 345], [510, 155], [594, 415], [682, 280], [758, 500],
+  [842, 352], [916, 180], [1004, 420], [1088, 260], [1174, 488],
+  [1262, 330], [1360, 170], [1440, 410], [224, 120], [738, 82],
+];
+
 export function NetworkHeroVisual() {
   return (
-    <div className="network-hero" role="img" aria-label="Interconnected blockchain infrastructure network">
-      <svg className="network-hero-svg" viewBox="0 0 1440 680" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs>
-          <linearGradient id="chain-accent" x1="0" y1="0" x2="1440" y2="680" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#111111" stopOpacity="0.9" />
-            <stop offset="0.72" stopColor="#4A4A4A" stopOpacity="0.58" />
-            <stop offset="1" stopColor="#7135F5" stopOpacity="0.22" />
-          </linearGradient>
-          <filter id="chain-glow" x="-40%" y="-40%" width="180%" height="180%">
-            <feGaussianBlur stdDeviation="7" />
-          </filter>
-        </defs>
-
-        <g className="network-grid">
-          {[0,80,160,240,320,400,480,560,640,720,800,880,960,1040,1120,1200,1280,1360].map((x) => (
-            <path key={`v-${x}`} d={`M${x} 0V680`} />
-          ))}
-          {[80,160,240,320,400,480,560,640].map((y) => (
-            <path key={`h-${y}`} d={`M0 ${y}H1440`} />
-          ))}
-        </g>
-
+    <div className="network-hero" aria-hidden="true">
+      <svg className="network-hero-svg" viewBox="0 0 1440 680" fill="none" preserveAspectRatio="none">
         <g className="network-lines">
-          <path d="M-80 520L130 390L330 470L520 318L735 408L920 248L1125 352L1520 174" />
-          <path d="M-50 610L180 470L410 550L620 390L820 490L1040 320L1250 420L1510 260" />
-          <path d="M40 210L250 310L440 170L650 276L860 120L1060 224L1260 105L1490 204" />
-          <path d="M220 680L250 310L520 318L620 390L735 408L920 248L1040 320L1125 352L1260 105" />
-          <path d="M130 390L440 170L735 408L1060 224L1260 420" />
-        </g>
-
-        <g className="chain-network">
-          <g className="chain-link chain-link-one" transform="translate(210 420) rotate(-18)">
-            <rect x="-98" y="-38" width="196" height="76" rx="38" /><rect x="-78" y="-20" width="156" height="40" rx="20" /><path d="M-78 0H78" />
-          </g>
-          <g className="chain-link chain-link-two" transform="translate(520 330) rotate(-8)">
-            <rect x="-112" y="-42" width="224" height="84" rx="42" /><rect x="-88" y="-22" width="176" height="44" rx="22" /><path d="M-88 0H88" />
-          </g>
-          <g className="chain-link chain-link-three" transform="translate(830 260) rotate(-16)">
-            <rect x="-108" y="-40" width="216" height="80" rx="40" /><rect x="-84" y="-20" width="168" height="40" rx="20" /><path d="M-84 0H84" />
-          </g>
-          <g className="chain-link chain-link-four" transform="translate(1115 330) rotate(-24)">
-            <rect x="-118" y="-44" width="236" height="88" rx="44" /><rect x="-92" y="-22" width="184" height="44" rx="22" /><path d="M-92 0H92" />
-          </g>
+          <path d="M-40 500L42 454L126 330L196 500L280 390L344 220L426 345L510 155L594 415L682 280L758 500L842 352L916 180L1004 420L1088 260L1174 488L1262 330L1360 170L1480 410" />
+          <path d="M-20 240L126 330L224 120L344 220L426 345L510 155L682 280L738 82L916 180L1088 260L1262 330L1360 170L1470 220" />
+          <path d="M42 454L196 500L280 390L426 345L594 415L758 500L842 352L1004 420L1174 488L1262 330L1440 410" />
+          <path d="M224 120L280 390L510 155L594 415L738 82L842 352L916 180L1004 420L1088 260L1174 488" />
+          <path d="M126 330L344 220L510 155L682 280L916 180L1088 260L1360 170" />
+          <path d="M196 500L426 345L682 280L842 352L1088 260L1262 330L1440 410" />
         </g>
 
         <g className="network-nodes">
-          {[[130,390],[330,470],[520,318],[735,408],[920,248],[1125,352],[250,310],[620,390],[1060,224],[1260,420]].map(([cx, cy], index) => (
+          {networkNodes.map(([cx, cy], index) => (
             <g className={`network-node network-node-${index + 1}`} key={`${cx}-${cy}`}>
-              <circle cx={cx} cy={cy} r="12" className="network-node-halo" /><circle cx={cx} cy={cy} r="4" />
+              <circle cx={cx} cy={cy} r={index % 4 === 0 ? 8 : 5} className="network-node-halo" />
+              <circle cx={cx} cy={cy} r={index % 4 === 0 ? 3.5 : 2.5} />
             </g>
           ))}
         </g>
 
         <g className="network-packets">
-          <circle r="3"><animateMotion dur="7.5s" repeatCount="indefinite" path="M-80 520L130 390L330 470L520 318L735 408L920 248L1125 352L1520 174" /></circle>
-          <circle r="2.5"><animateMotion dur="8.8s" begin="-3s" repeatCount="indefinite" path="M-50 610L180 470L410 550L620 390L820 490L1040 320L1250 420L1510 260" /></circle>
-          <circle r="2.5"><animateMotion dur="9.4s" begin="-5s" repeatCount="indefinite" path="M40 210L250 310L440 170L650 276L860 120L1060 224L1260 105L1490 204" /></circle>
+          <circle r="3"><animateMotion dur="11s" repeatCount="indefinite" path="M-40 500L42 454L126 330L196 500L280 390L344 220L426 345L510 155L594 415L682 280L758 500L842 352L916 180L1004 420L1088 260L1174 488L1262 330L1360 170L1480 410" /></circle>
+          <circle r="2.5"><animateMotion dur="14s" begin="-4s" repeatCount="indefinite" path="M-20 240L126 330L224 120L344 220L426 345L510 155L682 280L738 82L916 180L1088 260L1262 330L1360 170L1470 220" /></circle>
+          <circle r="2"><animateMotion dur="16s" begin="-9s" repeatCount="indefinite" path="M42 454L196 500L280 390L426 345L594 415L758 500L842 352L1004 420L1174 488L1262 330L1440 410" /></circle>
         </g>
       </svg>
     </div>

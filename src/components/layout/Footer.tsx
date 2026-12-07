@@ -71,10 +71,11 @@ export function Footer() {
             </div>
           </div>
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/50">Resources</p>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/50">Explore</p>
             <div className="mt-4 flex flex-col gap-3 text-sm">
-              <span className="footer-disabled-resource" aria-disabled="true">Media Kit <span>Coming Soon</span></span>
-              <Link href="/insights">Blogs</Link>
+              <Link href="/industries">Industries</Link>
+              <Link href="/work">Work</Link>
+              <Link href="/insights">Insights</Link>
               <Link href="/privacy-policy">Privacy Policy</Link>
             </div>
           </div>

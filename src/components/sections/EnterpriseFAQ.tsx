@@ -1,9 +1,11 @@
 const questions = [
-  ["Who owns the intellectual property and source code?", "Under the proposed engagement terms, project-specific intellectual property and source code transfer to the client upon milestone completion, as defined in the signed NDA and MSA."],
-  ["How do you handle security and compliance during development?", "Security is considered throughout delivery, from threat modeling and role-based access control architecture to automated OWASP testing before deployment. Specific compliance obligations are agreed per engagement."],
-  ["What time zones and communication workflows do you support?", "Spudblocks is based in Dhaka and can arrange US/EU overlap hours. The proposed workflow is async-first, using agreed tools such as Slack, Linear or Jira, and GitHub, with weekly sprint demos where appropriate."],
-  ["Can you audit or scale an existing codebase rather than building from scratch?", "Yes. Engagements can cover architecture reviews, security remediation, and performance refactoring for existing SaaS and FinTech systems."],
-  ["What happens after deployment?", "Post-launch support can include agreed maintenance, infrastructure monitoring, and iterative feature work. Scope and any service-level commitments are defined in the engagement agreement."],
+  ["What services does SPUDBLOCKS provide?", "SPUDBLOCKS focuses on AI and automation, software engineering, and cybersecurity. The right scope depends on the goals and requirements of each project."],
+  ["What industries does SPUDBLOCKS work with?", "The website identifies potential target sectors, including financial services, retail, healthcare, education, SaaS, and startups. These are not claims of established client experience."],
+  ["How does a typical project engagement work?", "The process starts by understanding the challenge, then shaping strategy and architecture, engineering the solution, testing it, and discussing launch and ongoing improvement."],
+  ["Can SPUDBLOCKS work with existing products and infrastructure?", "That can be explored during an initial project discussion. The appropriate approach depends on the existing product, technical context, and agreed scope."],
+  ["How does SPUDBLOCKS approach security?", "Security-conscious design, responsible data handling, and system reliability are treated as engineering considerations. Specific controls and obligations should be agreed for each engagement."],
+  ["Is ongoing technical support available?", "Support requirements can be discussed as part of project scoping. Availability and service commitments should be confirmed for each engagement."],
+  ["How can a business discuss a project or partnership?", "Use the contact page to start a conversation about a project, technical need, or potential partnership."],
 ] as const;
 
 export function EnterpriseFAQ() {

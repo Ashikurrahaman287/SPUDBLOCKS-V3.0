@@ -11,22 +11,23 @@ Copy `.env.example` to `.env.local` and provide approved values:
 
 Never expose `SUPABASE_SERVICE_ROLE_KEY` to browser code.
 
-## Migration
+## Migrations
 
-The initial schema migration is located at:
-
-`supabase/migrations/20261204000000_initial_spudblocks.sql`
-
-Run it in a development Supabase project only after owner approval.
+Database migrations are ordered in `supabase/migrations/`. Apply all pending
+migrations to an approved development Supabase project first. The admin
+profile hardening migration removes client-side profile writes; provision
+administrator profiles only through a trusted database or server-side process.
+Do not apply migrations to production without explicit owner approval.
 
 ## Provisioning
 
 1. Create or select an approved Supabase project.
 2. Configure the environment variables.
-3. Apply the migration.
+3. Apply all pending migrations in order.
 4. Create an initial authenticated administrator.
 5. Insert the matching `admin_profiles` record.
-6. Verify RLS with anon and authenticated test users.
+6. Verify RLS with anon and authenticated test users, including that an
+	authenticated user cannot insert or change their own admin profile role.
 
 ## Status
 

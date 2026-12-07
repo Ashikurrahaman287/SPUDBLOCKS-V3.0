@@ -22,17 +22,16 @@ export function Counter({
     if (!node) return;
 
     let frame = 0;
-    let resetFrame = 0;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduceMotion) return;
 
     let started = false;
-    let prepared = false;
     let intersected = false;
 
     const start = () => {
-      if (started || !prepared || !intersected) return;
+      if (started || !intersected) return;
       started = true;
+      setDisplayValue(0);
       const startTime = performance.now();
 
       const tick = (now: number) => {
@@ -57,15 +56,9 @@ export function Counter({
     );
 
     observer.observe(node);
-    resetFrame = requestAnimationFrame(() => {
-      setDisplayValue(0);
-      prepared = true;
-      start();
-    });
 
     return () => {
       observer.disconnect();
-      cancelAnimationFrame(resetFrame);
       cancelAnimationFrame(frame);
     };
   }, [duration, value]);
