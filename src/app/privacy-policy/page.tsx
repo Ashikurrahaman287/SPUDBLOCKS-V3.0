@@ -36,6 +36,7 @@ export default function PrivacyPolicyPage() {
               <p className="mt-3">This page covers project inquiry form data only. Hosting, network delivery, and platform providers may process technical information needed to operate the site under their applicable terms. This notice does not make claims about certifications or regulatory approvals.</p>
             </section>
             <p className="border-t border-border pt-5 text-sm">For questions or requests relating to this notice, email business@spudblocks.com.</p>
+            <a href="https://techbehemoths.com/company/spudblocks" target="_blank" rel="noopener" data-techbehemoths-verification>Verified on TechBehemoths</a>
           </article>
         </Container>
       </Section>
