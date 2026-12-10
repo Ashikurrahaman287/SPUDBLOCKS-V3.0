@@ -9,6 +9,7 @@ const socialLinks = [
   { label: "LinkedIn", href: "https://www.linkedin.com/company/spudblocks", icon: "in", external: true },
   { label: "Crunchbase", href: "https://www.crunchbase.com/organization/spudblocks", icon: "C", external: true },
   { label: "Medium", href: "https://spudblocks.medium.com/", icon: "M", external: true },
+  { label: "Brand" , href: "https://brandfetch.com/spudblocks.com/", icon: "B", external: true},
 ];
 
 export function Footer() {
@@ -80,6 +81,7 @@ export function Footer() {
               <Link href="/work">Work</Link>
               <Link href="/insights">Insights</Link>
               <Link href="/privacy-policy">Privacy Policy</Link>
+            
             </div>
           </div>
         </div>
